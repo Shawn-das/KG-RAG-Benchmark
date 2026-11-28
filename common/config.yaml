@@ -1,0 +1,48 @@
+# Shared settings for all three pipelines.
+# All paths are relative to the project root.
+
+project:
+  name: KG-RAG-Benchmark
+  seed: 42
+
+llm:
+  base_model: "qwen2.5:14b"          # model that Ollama downloads
+  model: "qwen2.5-14b-16k"           # name the pipelines call
+  host: "127.0.0.1"
+  port: 8000
+  base_url: "http://127.0.0.1:8000/v1"
+  api_key: "ollama"                  # dummy value, not a secret
+  gpu: 0
+  context_size: 16384
+  temperature: 0
+  parallel_requests: 2
+  flash_attention: true
+  kv_cache_type: "q8_0"
+
+embedding:
+  model: "bge-m3"
+  host: "127.0.0.1"
+  port: 8001
+  base_url: "http://127.0.0.1:8001/v1"
+  api_key: "ollama"                  # dummy value, not a secret
+  gpu: 1
+  dimension: 1024
+  parallel_requests: 4
+
+chunking:
+  size_tokens: 1200
+  overlap_tokens: 100
+
+data:
+  corpus_file: "data/raw/novel.json"
+  questions_file: "data/raw/novel_questions.json"
+  documents:
+    - "Novel-4128"
+  question_limit: null                    # use null to run all questions
+
+paths:
+  results_dir: "results"             # final answers and scores
+  index_dir: "outputs"               # rebuildable indexes (git-ignored)
+
+versions:
+  ollama: "0.40.19"
