@@ -37,8 +37,34 @@ data:
   corpus_file: "data/raw/novel.json"
   questions_file: "data/raw/novel_questions.json"
   documents:
+    # - "Novel-30752"
+    # - "Novel-51410"
+    # - "Novel-58553"
+    # - "Novel-10762"
+    # - "Novel-26183"
+    # - "Novel-29973"
+    # - "Novel-10146"
+    # - "Novel-47676"
+    # - "Novel-10321"
+    # - "Novel-8559"
+    # - "Novel-47558"
+    # - "Novel-25646"
+    # - "Novel-5956"
+    # - "Novel-2544"
+    # - "Novel-41603"
+    # - "Novel-54537"
+    # - "Novel-10356"
+    # - "Novel-40700"
     - "Novel-4128"
-  question_limit: null                    # use null to run all questions
+    # - "Novel-44557"
+  question_limit: null     # all questions of each document                   
+
+# data:
+#   corpus_file: "data/raw/medical.json"
+#   questions_file: "data/raw/medical_questions.json"
+#   documents:
+#     - "Medical"
+#   question_limit: null   
 
 paths:
   results_dir: "results"             # final answers and scores

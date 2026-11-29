@@ -1,0 +1,113 @@
+# GraphRAG 3.3.0 settings. Keep the shared values the same as common/config.yaml.
+# Folders below are inside the run folder, e.g. outputs/graphrag/novel/clean/
+
+completion_models:
+  default_completion_model:
+    model_provider: openai            # means "OpenAI-style API"; runs locally
+    model: qwen2.5-14b-16k
+    api_base: http://127.0.0.1:8000/v1
+    auth_method: api_key
+    api_key: ollama                   # dummy value, not a secret
+    call_args:
+      temperature: 0
+      seed: 42
+      timeout: 600                    # seconds; local models can be slow
+    retry:
+      type: exponential_backoff
+
+embedding_models:
+  default_embedding_model:
+    model_provider: openai
+    model: bge-m3
+    api_base: http://127.0.0.1:8001/v1
+    auth_method: api_key
+    api_key: ollama
+    call_args:
+      timeout: 600
+      encoding_format: float
+    retry:
+      type: exponential_backoff
+
+concurrent_requests: 2                # matches the LLM server
+
+input:
+  type: text
+
+chunking:
+  type: tokens
+  size: 1200
+  overlap: 100
+  encoding_model: o200k_base          # tokenizer used to count tokens
+
+input_storage:
+  type: file
+  base_dir: "input"
+
+output_storage:
+  type: file
+  base_dir: "output"
+
+reporting:
+  type: file
+  base_dir: "logs"
+
+cache:
+  type: json
+  storage:
+    type: file
+    base_dir: "cache"
+
+vector_store:
+  type: lancedb
+  db_uri: output/lancedb
+  vector_size: 1024                   # bge-m3 size (default is 3072)
+
+# Indexing. Prompts are GraphRAG's built-in defaults.
+embed_text:
+  embedding_model_id: default_embedding_model
+
+extract_graph:
+  completion_model_id: default_completion_model
+  entity_types: [organization, person, geo, event]
+  max_gleanings: 1
+
+summarize_descriptions:
+  completion_model_id: default_completion_model
+  max_length: 500
+  max_input_tokens: 4000
+
+cluster_graph:
+  max_cluster_size: 10
+  seed: 42
+
+extract_claims:
+  enabled: false
+
+community_reports:
+  completion_model_id: default_completion_model
+  max_length: 2000
+  max_input_length: 8000
+
+snapshots:
+  graphml: true                       # saves the graph for later analysis
+
+# Querying. Context limits leave room inside the 16384-token window.
+local_search:
+  completion_model_id: default_completion_model
+  embedding_model_id: default_embedding_model
+  max_context_tokens: 10000
+
+global_search:
+  completion_model_id: default_completion_model
+  max_context_tokens: 10000
+  data_max_tokens: 10000
+
+drift_search:
+  completion_model_id: default_completion_model
+  embedding_model_id: default_embedding_model
+  data_max_tokens: 10000
+
+basic_search:
+  completion_model_id: default_completion_model
+  embedding_model_id: default_embedding_model
+  max_context_tokens: 10000
