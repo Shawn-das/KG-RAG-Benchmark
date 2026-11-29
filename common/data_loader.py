@@ -1,0 +1,72 @@
+import json
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "data" / "processed"
+
+
+def read(path):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, list) else [data]
+
+
+def write(path, rows):
+    text = json.dumps(rows, ensure_ascii=False, indent=2)
+    path.write_text(text, encoding="utf-8")
+
+
+def as_list(value):
+    """Make text, lists and nested lists into one simple list."""
+    if isinstance(value, list):
+        return [x for item in value for x in as_list(item)]
+    return [value] if value else []
+
+
+def process(name):
+    """Process one dataset: 'novel' or 'medical'."""
+    docs = [{"doc_id": d["corpus_name"], "text": d["context"].strip()}
+            for d in read(RAW / f"{name}.json")]
+
+    questions = [{
+        "uid": f"{q['source']}::{q['id']}",   # unique ID
+        "source": q["source"],                # matches doc_id
+        "question": q["question"].strip(),
+        "answer": q["answer"].strip(),
+        "question_type": q["question_type"],
+        "evidence": as_list(q.get("evidence")),
+        "evidence_relations": as_list(
+            q.get("evidence_triple", q.get("evidence_relations"))),
+    } for q in read(RAW / f"{name}_questions.json")]
+
+    write(OUT / f"{name}.json", docs)
+    write(OUT / f"{name}_questions.json", questions)
+    print(f"{name}: {len(docs)} documents, {len(questions)} questions")
+
+
+def load_data():
+    """Return the documents and questions chosen in config.yaml."""
+    config = ROOT / "common" / "config.yaml"
+    data = yaml.safe_load(config.read_text(encoding="utf-8"))["data"]
+    all_docs = read(OUT / Path(data["corpus_file"]).name)
+    all_questions = read(OUT / Path(data["questions_file"]).name)
+
+    docs, questions = [], []
+    for name in data["documents"]:
+        found = [d for d in all_docs if d["doc_id"] == name]
+        if not found:
+            raise ValueError(f"Document not found: {name}")
+        docs += found
+        matching = [q for q in all_questions if q["source"] == name]
+        questions += matching[:data["question_limit"]]   # null = all
+    return docs, questions
+
+
+if __name__ == "__main__":
+    OUT.mkdir(parents=True, exist_ok=True)
+    process("novel")
+    process("medical")
+    docs, questions = load_data()
+    print(f"Selected: {len(docs)} document(s), {len(questions)} questions")
