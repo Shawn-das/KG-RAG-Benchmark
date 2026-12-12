@@ -1,5 +1,7 @@
-# GraphRAG 3.3.0 settings. Keep the shared values the same as common/config.yaml.
-# Folders below are inside the run folder, e.g. outputs/graphrag/novel/clean/
+# GraphRAG 3.3.0 settings. Keep the shared values the same as common/config.yaml
+# (index.py stops if they differ).
+# Folders below are inside the run folder, e.g.
+# outputs/graphrag/novel/clean__Novel-4128/  (input, output, cache, logs)
 
 completion_models:
   default_completion_model:

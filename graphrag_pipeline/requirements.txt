@@ -1,1 +1,4 @@
 graphrag==3.3.0
+pyyaml
+requests
+pandas
