@@ -1,0 +1,52 @@
+{
+  "taken_from": {
+    "data/processed/novel.json": "588a7082869c2d464fc2c009c48085e18a442d4238ace1ffd5a4cfd22312f4ac",
+    "data/processed/novel_questions.json": "682a88d566f1bc47451d2c6c4bcf18ce192395a1e7fad94da517bfb706767931",
+    "data/raw/novel.json": "068d692f41c93f42914548f63b98d9095b11a898640187dd1e9f197b8549a072",
+    "data/raw/novel_questions.json": "90214823709fc5ff5858e1688c4efd56d64995ebbbcc70f6ab9e8953cc7dc43f"
+  },
+  "documents": {
+    "Novel-47558": {
+      "characters": 143798,
+      "questions": 107,
+      "questions_per_type": {
+        "Complex Reasoning": 34,
+        "Contextual Summarize": 19,
+        "Creative Generation": 5,
+        "Fact Retrieval": 49
+      }
+    },
+    "Novel-25646": {
+      "characters": 99073,
+      "questions": 104,
+      "questions_per_type": {
+        "Complex Reasoning": 30,
+        "Contextual Summarize": 21,
+        "Creative Generation": 5,
+        "Fact Retrieval": 48
+      }
+    },
+    "Novel-4128": {
+      "characters": 92794,
+      "questions": 72,
+      "questions_per_type": {
+        "Complex Reasoning": 15,
+        "Contextual Summarize": 16,
+        "Creative Generation": 1,
+        "Fact Retrieval": 40
+      }
+    }
+  },
+  "total_questions": 283,
+  "total_before_dropping": 284,
+  "dropped_questions": [
+    {
+      "uid": "Novel-47558::Novel-55f0c0e2",
+      "reason": "duplicate id Novel-55f0c0e2; its evidence does not match its own question/answer (only 0% of the evidence words appear in them); Novel-4128::Novel-55f0c0e2 fits (100%) and was kept"
+    }
+  ],
+  "output_files": {
+    "documents.json": "c551b33a44688cfece600d1728ebbe9c57ee4bd99e2deed78856a15a20d3d372",
+    "questions.json": "673b548f68ec2f90bca063ecd8426efc10580599bc2d755b19f5648aa0b29e4c"
+  }
+}

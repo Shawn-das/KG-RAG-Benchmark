@@ -1,0 +1,4415 @@
+[
+  {
+    "uid": "Novel-47558::Novel-1295f7a6",
+    "source": "Novel-47558",
+    "question": "What natural features, specifically the river and the cane-brake, were located near the cabin as described in the narrative?",
+    "answer": "the river and the cane-brake",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The river was located near the cabin.",
+      "The cane-brake was located near the cabin."
+    ],
+    "evidence_relations": [
+      "(river,was near,cabin)",
+      "(cane-brake,was near,cabin)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b3af6970",
+    "source": "Novel-47558",
+    "question": "In the novel, what liquid was the stone jug, found in a character's cabin, half full of?",
+    "answer": "The stone jug was half full of whisky.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The stone jug was half full of whisky."
+    ],
+    "evidence_relations": [
+      "(stone jug,was half full of,whisky)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-5025010a",
+    "source": "Novel-47558",
+    "question": "With whom was Cole Conway traveling or keeping company, according to the events described in the story?",
+    "answer": "Cole Conway was in company with Steve Sharp.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cole Conway was in company with Steve Sharp."
+    ],
+    "evidence_relations": [
+      "(Cole Conway,was in company with,Steve Sharp)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f61e2128",
+    "source": "Novel-47558",
+    "question": "To whom did Aunt Katy leave her possessions in her will, as detailed in the story's account of her relationship to the orphaned Suza Fairfield?",
+    "answer": "Aunt Katy bequeathed her possessions to Suza Fairfield.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Aunt Katy bequeathed her possessions to Suza Fairfield."
+    ],
+    "evidence_relations": [
+      "(Aunt Katy,bequeathed to,Suza Fairfield)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-abe5fc71",
+    "source": "Novel-47558",
+    "question": "After completing its journey, at which city did the steamboat Enterprise land according to the narrative?",
+    "answer": "The Enterprise landed at Louisville.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Enterprise landed at Louisville."
+    ],
+    "evidence_relations": [
+      "(Enterprise,landed at,Louisville)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-1f290988",
+    "source": "Novel-47558",
+    "question": "In which U.S. state is the city of Louisville, as identified in the events of the story?",
+    "answer": "Louisville is located in Kentucky.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Louisville is located in Kentucky."
+    ],
+    "evidence_relations": [
+      "(Louisville,was located in,Kentucky)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-3d21bfb3",
+    "source": "Novel-47558",
+    "question": "With whom did Don Carlo share a business partnership in the wood yard operations at Shirt-Tail Bend?",
+    "answer": "Don Carlo was a partner of Dan Carlo.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Don Carlo was a partner of Dan Carlo."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was a partner of,Dan Carlo)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e354dbd2",
+    "source": "Novel-47558",
+    "question": "On which river is the location known as Shirt-Tail Bend, where woodcutters such as Don Carlo worked?",
+    "answer": "Shirt-Tail Bend is on the Mississippi.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Shirt-Tail Bend is on the Mississippi."
+    ],
+    "evidence_relations": [
+      "(Shirt-Tail Bend,is on,Mississippi)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-33142c97",
+    "source": "Novel-47558",
+    "question": "Who was the antagonist that physically fought against Don Carlo during the conflict at Shirt-Tail Bend?",
+    "answer": "Brindle Bill fought Don Carlo.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Brindle Bill fought Don Carlo."
+    ],
+    "evidence_relations": [
+      "(Brindle Bill,fought,Don Carlo)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-34a94dcc",
+    "source": "Novel-47558",
+    "question": "In which town did Brindle Bill, the woodcutter and gambler, reside during the events of the story?",
+    "answer": "Brindle Bill lived in Port William.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Brindle Bill lived in Port William."
+    ],
+    "evidence_relations": [
+      "(Brindle Bill, lived in, Port William)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-c421a232",
+    "source": "Novel-47558",
+    "question": "After leaving his business at Shirt-Tail Bend, to which state did Don Carlo return?",
+    "answer": "Don Carlo went back to Kentucky.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Don Carlo returned to Kentucky."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,went back to,Kentucky)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0d21d2d6",
+    "source": "Novel-47558",
+    "question": "Which character did Brindle Bill express disbelief toward during the discussion about the inheritance and family matters?",
+    "answer": "Brindle Bill did not believe Rose.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Brindle Bill expressed disbelief toward Rose."
+    ],
+    "evidence_relations": [
+      "(Brindle Bill,did not believe,Rose)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-bfa9a27b",
+    "source": "Novel-47558",
+    "question": "In which city did Roxie Daymon, previously known as Roxie Fairfield and Daymon's wife, reside before moving to Chicago?",
+    "answer": "Roxie Daymon lived in Louisville.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Roxie Daymon lived in Louisville before moving to Chicago."
+    ],
+    "evidence_relations": [
+      "(Roxie Daymon,lived in,Louisville)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-eac1c791",
+    "source": "Novel-47558",
+    "question": "To which town did Aunt Katy move, bringing Suza Fairfield with her after leaving the Demitt estate?",
+    "answer": "Aunt Katy moved to Port William.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Aunt Katy moved to Port William.",
+      "Aunt Katy brought Suza Fairfield with her."
+    ],
+    "evidence_relations": [
+      "(Aunt Katy,moved to,Port William)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-909f9360",
+    "source": "Novel-47558",
+    "question": "Which character left Price's Confederate army without permission during the events following the battle, and for what personal reason?",
+    "answer": "Cæsar Simon stole away from Price's army.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cæsar Simon left Price's Confederate army without permission.",
+      "Cæsar Simon stole away from Price's army."
+    ],
+    "evidence_relations": [
+      "(Cæsar Simon,stole away from,Price's army)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f10f3bc4",
+    "source": "Novel-47558",
+    "question": "During their encounter after the battle, did Cousin Cæsar recognize his old acquaintance Steve Brindle, and what was the outcome of their meeting?",
+    "answer": "No, Cousin Cæsar did not recognize Steve Brindle.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cousin Cæsar did not recognize Steve Brindle."
+    ],
+    "evidence_relations": [
+      "(Steve Brindle,was not recognized by,Cousin Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-2a0d5063",
+    "source": "Novel-47558",
+    "question": "Whom did Daymon, the laborer and husband, abuse during their troubled marriage as described in the narrative?",
+    "answer": "Daymon abused his wife.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Daymon abused his wife."
+    ],
+    "evidence_relations": [
+      "(Daymon,abused,Daymon's wife)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-ff41533a",
+    "source": "Novel-47558",
+    "question": "At which location did a portion of Price's Confederate army demonstrate cowardice, referred to as showing the white feather, during a battle in the Civil War?",
+    "answer": "A portion of Price's army showed the white feather at Iuka.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "A portion of Price's army showed the white feather at Iuka."
+    ],
+    "evidence_relations": [
+      "(A portion of Price's army,showed the white feather at,Iuka)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-3e2b82f5",
+    "source": "Novel-47558",
+    "question": "What military position did Steve Brindle hold in General Pearce's army during the Civil War events depicted in the novel?",
+    "answer": "Steve Brindle was a private in the army of General Pearce.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Steve Brindle was a private in the army of General Pearce."
+    ],
+    "evidence_relations": [
+      "(Steve Brindle,was private in army of,General Pearce)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e49be454",
+    "source": "Novel-47558",
+    "question": "In which state was Aunt Patsy Perkins's dear brother buried, as mentioned during discussions of family in the narrative?",
+    "answer": "Aunt Patsy's dear brother was buried in Indiana.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Aunt Patsy's dear brother was buried in Indiana."
+    ],
+    "evidence_relations": [
+      "(Aunt Patsy's dear brother,was buried in,Indiana)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-c97b2e2b",
+    "source": "Novel-47558",
+    "question": "Who was the character that received a letter from Indiana, which became a topic of conversation regarding family and visitors?",
+    "answer": "Old Perkins received a letter from Indiana.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Old Perkins received a letter from Indiana."
+    ],
+    "evidence_relations": [
+      "(Old Perkins,received a letter from,Indiana)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e5676a79",
+    "source": "Novel-47558",
+    "question": "Who taught Roxie Fairfield, later known as Roxie Daymon, the art of penmanship during her upbringing?",
+    "answer": "Old Ben Robertson taught Roxie the art of penmanship.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Old Ben Robertson taught Roxie the art of penmanship."
+    ],
+    "evidence_relations": [
+      "(Roxie,was taught the art of penmanship by,Old Ben Robertson)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-9fb94929",
+    "source": "Novel-47558",
+    "question": "To which country did Susan Lasco, the sister of John A. Lasco, emigrate with her father after losing hope of recovering the family fortune?",
+    "answer": "Susan Lasco emigrated to America.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Susan Lasco emigrated to America."
+    ],
+    "evidence_relations": [
+      "(Susan Lasco,emigrated to,America)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b3eac8b2",
+    "source": "Novel-47558",
+    "question": "According to the narrative's historical references, who is credited with the discovery of America?",
+    "answer": "Columbus discovered America.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Columbus discovered America."
+    ],
+    "evidence_relations": [
+      "(Columbus,discovered,America)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0429f83c",
+    "source": "Novel-47558",
+    "question": "In which state is Bush Bayou, the location where the narrator began his surveying journey before crossing the Mississippi River, situated?",
+    "answer": "Bush Bayou is located in Arkansas.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Bush Bayou is located in Arkansas."
+    ],
+    "evidence_relations": [
+      "(Bush Bayou,located in,Arkansas)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-152bec6a",
+    "source": "Novel-47558",
+    "question": "Who offered to arrange the legal testimony for Roxie Daymon in her attempt to secure her inheritance during the estate dispute?",
+    "answer": "Governor Morock offered to arrange the testimony for Roxie Daymon.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Governor Morock offered to arrange the testimony for Roxie Daymon."
+    ],
+    "evidence_relations": [
+      "(Governor Morock,offered to arrange the testimony for,Roxie Daymon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-84c55f8a",
+    "source": "Novel-47558",
+    "question": "Who sat with Roxie Daymon during her riverboat journey, particularly during the conversation about her family background?",
+    "answer": "Simon sat with Roxie Daymon.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Simon sat with Roxie Daymon during her riverboat journey."
+    ],
+    "evidence_relations": [
+      "(Simon,sat with,Roxie Daymon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0c2f999d",
+    "source": "Novel-47558",
+    "question": "To whom did Don Carlo appeal for help or understanding when facing difficulties in their wood yard partnership at Shirt-Tail Bend?",
+    "answer": "Don Carlo appealed to Dan Carlo.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Don Carlo appealed to Dan Carlo for help."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,appealed to,Dan Carlo)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b6dc1118",
+    "source": "Novel-47558",
+    "question": "On which steamboat did the Englishman lose his life in a fire, leading to the revelation about Susan Lasco's inheritance?",
+    "answer": "The Englishman went up in Brandywine.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Englishman went up in Brandywine."
+    ],
+    "evidence_relations": [
+      "(Englishman,went up in,Brandywine)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-ba2c8007",
+    "source": "Novel-47558",
+    "question": "Who was a contending candidate to become the foster parent of Rose, one of Tom Fairfield's orphaned daughters, after their separation?",
+    "answer": "Mrs. Evaline Estep was a contending candidate for Rose.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mrs. Evaline Estep was a contending candidate for Rose."
+    ],
+    "evidence_relations": [
+      "(Mrs. Evaline Estep,was a contending candidate for,Rose)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-5c30dd24",
+    "source": "Novel-47558",
+    "question": "Which character consistently obeyed Tom Ditamus, particularly as they traveled in the covered wagon with their children?",
+    "answer": "Tom's wife obeyed Tom Ditamus.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Tom's wife obeyed Tom Ditamus.",
+      "Tom's wife traveled in the covered wagon with their children."
+    ],
+    "evidence_relations": [
+      "(Tom's wife,obeyed,Tom Ditamus)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8622e4cc",
+    "source": "Novel-47558",
+    "question": "In which state was Conway, later known as Cole Conway, born according to the story's account of his early life?",
+    "answer": "Conway was born in Tennessee.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Conway was born in Tennessee."
+    ],
+    "evidence_relations": [
+      "(Conway,was born in,Tennessee)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b4916c72",
+    "source": "Novel-47558",
+    "question": "Who discovered the wounded Cousin Cæsar on the battlefield and assisted him after the conflict at Oak Hill (Springfield)?",
+    "answer": "The Cherokee Indian found Cousin Cæsar.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Cherokee Indian found Cousin Cæsar.",
+      "Cousin Cæsar was wounded on the battlefield."
+    ],
+    "evidence_relations": [
+      "(Cherokee Indian,found,Cousin Cæsar)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-90704d0a",
+    "source": "Novel-47558",
+    "question": "Who was the character that 'rose like a spirit from the dead' to come and stand by Daymon during his darkest hour, as described in the story?",
+    "answer": "Roxie rose like a spirit from the dead to come and stand by Daymon.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Roxie rose like a spirit from the dead.",
+      "Roxie stood by Daymon during his darkest hour."
+    ],
+    "evidence_relations": [
+      "(Roxie,rose like a spirit from the dead to come and stand by,Daymon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-941c0004",
+    "source": "Novel-47558",
+    "question": "To which city did cousin Cæsar travel after his early years, as he sought new opportunities and adventures?",
+    "answer": "Cousin Cæsar went to Paducah.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cousin Cæsar went to Paducah.",
+      "Cousin Cæsar sought new opportunities and adventures."
+    ],
+    "evidence_relations": [
+      "(cousin Cæsar,went to,Paducah)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-4bb300c3",
+    "source": "Novel-47558",
+    "question": "Who gave Cousin Cæsar his first lesson in the rewards of imagination, shaping his outlook and ambitions during childhood?",
+    "answer": "Cousin Cæsar received the first lesson of reward for imagination from big-sis.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cousin Cæsar received the first lesson of reward for imagination from big-sis.",
+      "Big-sis shaped Cousin Cæsar's outlook and ambitions during childhood."
+    ],
+    "evidence_relations": [
+      "(Cousin Cæsar,received first lesson of reward for imagination from,big-sis)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-acec9fa2",
+    "source": "Novel-47558",
+    "question": "Who was the character that made a proposition to Conway, prompting an exchange of personal histories while they shared a straw shed?",
+    "answer": "Sharp made a proposition to Conway.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Sharp made a proposition to Conway.",
+      "Conway and Sharp shared a straw shed."
+    ],
+    "evidence_relations": [
+      "(Sharp,made proposition to,Conway)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-7c81f966",
+    "source": "Novel-47558",
+    "question": "According to the narrative, in which U.S. state was the city of Louisville located?",
+    "answer": "Louisville was located in Kentucky.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Louisville was located in Kentucky."
+    ],
+    "evidence_relations": [
+      "(Louisville,was located in,Kentucky)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f6b5155a",
+    "source": "Novel-47558",
+    "question": "With whom was Don Carlo a business partner in the wood yard enterprise at Shirt-Tail Bend?",
+    "answer": "Don Carlo was a partner of Dan Carlo.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Don Carlo was a partner of Dan Carlo.",
+      "Don Carlo was involved in the wood yard enterprise at Shirt-Tail Bend."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was a partner of,Dan Carlo)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-14c841bc",
+    "source": "Novel-47558",
+    "question": "During the legal and inheritance discussions, to which character did Roxie speak regarding the arrangements and challenges she faced?",
+    "answer": "Roxie spoke to Governor Morock.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Roxie spoke to Governor Morock.",
+      "Roxie discussed arrangements and challenges she faced."
+    ],
+    "evidence_relations": [
+      "(Roxie, said to, Governor Morock)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-651ea4b6",
+    "source": "Novel-47558",
+    "question": "Which child did Tom Ditamus capture and attempt to remove from Port William in his covered wagon, as part of a scheme involving Aunt Katy's estate?",
+    "answer": "Suza Fairfield was captured by Tom Ditamus.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Tom Ditamus captured Suza Fairfield.",
+      "Tom Ditamus attempted to remove Suza Fairfield from Port William."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield,was captured by,Tom Ditamus)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-16bc9e87",
+    "source": "Novel-47558",
+    "question": "From which state did General Pearce's army originate during the Civil War events described in the novel?",
+    "answer": "General Pearce had his army from Arkansas.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "General Pearce's army originated from Arkansas."
+    ],
+    "evidence_relations": [
+      "(General Pearce,had army from,Arkansas)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8a166224",
+    "source": "Novel-47558",
+    "question": "Who taught Roxie the art of penmanship during her youth, a skill that later played a role in her correspondence?",
+    "answer": "Old Ben Robertson taught Roxie the art of penmanship.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Old Ben Robertson taught Roxie the art of penmanship."
+    ],
+    "evidence_relations": [
+      "(Roxie,was taught the art of penmanship by,Old Ben Robertson)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-cb249d9b",
+    "source": "Novel-47558",
+    "question": "Who was the character that saw Steve Brindle during the events following a battle, leading to an encounter between two old acquaintances?",
+    "answer": "Cousin Cæsar saw Steve Brindle.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cousin Cæsar saw Steve Brindle."
+    ],
+    "evidence_relations": [
+      "(Cousin Cæsar,saw,Steve Brindle)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-3d95a5f2",
+    "source": "Novel-47558",
+    "question": "In which state did Tom Fairfield learn to read and write before migrating to Kentucky, as recounted in his family's early history?",
+    "answer": "Tom Fairfield learned to read and write in Virginia.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Tom Fairfield learned to read and write in Virginia."
+    ],
+    "evidence_relations": [
+      "(Tom Fairfield,learned to read and write in,Virginia)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b73b866c",
+    "source": "Novel-47558",
+    "question": "Who was responsible for admitting Aunt Patsy Perkins into the room when she visited Roxie Daymon in Chicago?",
+    "answer": "Roxie admitted Aunt Patsy Perkins.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Roxie admitted Aunt Patsy Perkins into the room."
+    ],
+    "evidence_relations": [
+      "(Roxie,admitted,Aunt Patsy Perkins)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-4eb4395b",
+    "source": "Novel-47558",
+    "question": "Who was a contending candidate to become the foster parent of Roxie Fairfield after the separation of the Fairfield sisters?",
+    "answer": "Aunt Fillis Foster was a contending candidate for Roxie.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Aunt Fillis Foster was a contending candidate for Roxie."
+    ],
+    "evidence_relations": [
+      "(Aunt Fillis Foster,was a contending candidate for,Roxie)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-11483e85",
+    "source": "Novel-47558",
+    "question": "At which location did General Van Dorn make a rash military attack during the Civil War, as described in the narrative?",
+    "answer": "Gen. Van Dorn made a rash attack at Corinth.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Gen. Van Dorn made a rash attack at Corinth."
+    ],
+    "evidence_relations": [
+      "(Gen. Van Dorn,made a rash attack at,Corinth)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-efd1af00",
+    "source": "Novel-47558",
+    "question": "In the narrative set in Shirt-Tail Bend on the Mississippi River, what was the relationship between Don Carlo and Dan Carlo, and with whom was Dan Carlo associated among the woodchoppers and local figures?",
+    "answer": "Don Carlo and Dan Carlo were partners, and Dan Carlo was also associated with Brindle Bill.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo and Dan Carlo were partners.",
+      "Dan Carlo was associated with Brindle Bill."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was a partner of,Dan Carlo)",
+      "(Dan Carlo,was with,Brindle Bill)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e0c754c6",
+    "source": "Novel-47558",
+    "question": "Why is Shirt-Tail Bend, a location on the Mississippi River, significant to Don Carlo, and what events led to him being known as its hero before he eventually returned to Kentucky?",
+    "answer": "Shirt-Tail Bend is significant to Don Carlo because he was the hero of Shirt-Tail Bend, which is on the Mississippi river, and he later went back to Kentucky.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Shirt-Tail Bend is significant to Don Carlo.",
+      "Don Carlo was the hero of Shirt-Tail Bend.",
+      "Shirt-Tail Bend is located on the Mississippi River.",
+      "Don Carlo later returned to Kentucky."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was the hero of,Shirt-Tail Bend)",
+      "(Shirt-Tail Bend,is on,Mississippi river)",
+      "(Don Carlo,went back to,Kentucky)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-bd7c7e1a",
+    "source": "Novel-47558",
+    "question": "How is Aunt Katy connected to Port William and Suza Fairfield, considering Aunt Katy moved to Port William, Suza Fairfield returned there after an attempted abduction, and Aunt Katy ultimately bequeathed her possessions to Suza?",
+    "answer": "Aunt Katy is connected to Port William because she moved there and bequeathed her possessions to Suza Fairfield; Suza Fairfield also returned to Port William.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Aunt Katy moved to Port William.",
+      "Aunt Katy bequeathed her possessions to Suza Fairfield.",
+      "Suza Fairfield returned to Port William."
+    ],
+    "evidence_relations": [
+      "(Aunt Katy,moved to,Port William)",
+      "(Suza Fairfield,returned to,Port William)",
+      "(Aunt Katy,bequeathed to,Suza Fairfield)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e2ac8ec4",
+    "source": "Novel-47558",
+    "question": "Within the context of Aunt Patsy Perkins's family in the novel, what is Jim's relationship to Aunt Patsy's dear brother, who was buried in Indiana?",
+    "answer": "Jim is the son of Aunt Patsy's dear brother, who was buried in Indiana.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Jim is the son of Aunt Patsy's dear brother.",
+      "Aunt Patsy's dear brother was buried in Indiana."
+    ],
+    "evidence_relations": [
+      "(Jim,is the son of,Aunt Patsy's dear brother)",
+      "(Aunt Patsy's dear brother,was laid under the dark green sod of,Indiana)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-413d4c7e",
+    "source": "Novel-47558",
+    "question": "During the events surrounding the battle at Iuka, Price's army was said to have 'shown the white feather.' Was Cousin Cæsar present in that division of Price's army that showed cowardice at Iuka?",
+    "answer": "No, Cousin Cæsar was not in the division that showed the white feather at Iuka.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cousin Cæsar was not in the division of Price's army that showed cowardice at Iuka.",
+      "The division of Price's army showed the white feather at Iuka."
+    ],
+    "evidence_relations": [
+      "(Cousin Cæsar,was not in the division that showed the white feather at,Iuka)",
+      "(Price's army,showed the white feather at,Iuka)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f63520dd",
+    "source": "Novel-47558",
+    "question": "In the narrative, how did Roxie Daymon facilitate communication with Cousin Cæsar, particularly in relation to legal matters following Young Simon's death?",
+    "answer": "Roxie facilitated communication with Cæsar by handing him a note.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Roxie facilitated communication with Cousin Cæsar.",
+      "Roxie handed Cousin Cæsar a note."
+    ],
+    "evidence_relations": [
+      "(Roxie,handed a note to,Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8307a348",
+    "source": "Novel-47558",
+    "question": "What actions did Steve Brindle take in relation to Price's army and Cole Conway, including his decision to desert from the army and the proposition he made to Cole Conway?",
+    "answer": "Steve Brindle deserted from Price's army and made a proposition to Cole Conway.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Steve Brindle deserted from Price's army.",
+      "Steve Brindle made a proposition to Cole Conway."
+    ],
+    "evidence_relations": [
+      "(Steve Brindle,deserted from,Price's army)",
+      "(Steve Brindle,made a proposition to,Cole Conway)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-02d254bc",
+    "source": "Novel-47558",
+    "question": "How was Aunt Patsy Perkins's ability to communicate and her conversational style described in the narrative, especially in relation to her social interactions in Chicago and her remarks to Mrs. Daymon?",
+    "answer": "Aunt Patsy Perkins could talk faster and more than any woman west of the Alleghany Mountains.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Aunt Patsy Perkins could talk faster than any woman west of the Alleghany Mountains.",
+      "Aunt Patsy Perkins talked more than any woman west of the Alleghany Mountains."
+    ],
+    "evidence_relations": [
+      "(Aunt Patsy Perkins,could talk faster and more than any woman west of,Alleghany Mountains)",
+      "(Aunt Patsy,said to,Mrs. Daymon)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-83eb6b6b",
+    "source": "Novel-47558",
+    "question": "Why are Cole Conway and Steve Sharp considered important figures in the novel's narrative, and what roles did they play together, particularly regarding their professions and activities such as playing cards?",
+    "answer": "Cole Conway was an engineer who was in company with Steve Sharp, a pilot, and they played cards together.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cole Conway was an engineer.",
+      "Steve Sharp was a pilot.",
+      "Cole Conway and Steve Sharp played cards together."
+    ],
+    "evidence_relations": [
+      "(Cole Conway,was,engineer)",
+      "(Cole Conway,was in company with,Steve Sharp)",
+      "(Steve Sharp,was,pilot)",
+      "(Cole Conway,and Steve Sharp played,cards)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-df78005a",
+    "source": "Novel-47558",
+    "question": "What was cousin Cæsar's involvement with Rob Roy's stone jug, including what was inside it and how Cæsar resolved to play a trick on Rob Roy in the backwoods setting of the novel?",
+    "answer": "Cousin Cæsar stole the stone jug, which was half full of whisky, and resolved to play a trick on Rob Roy.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cousin Cæsar stole the stone jug.",
+      "The stone jug was half full of whisky.",
+      "Cousin Cæsar resolved to play a trick on Rob Roy."
+    ],
+    "evidence_relations": [
+      "(cousin Cæsar,stole,stone jug)",
+      "(stone jug,was half full of,whisky)",
+      "(cousin Cæsar,resolved to play a trick on,Rob Roy)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e0f29bbd",
+    "source": "Novel-47558",
+    "question": "In the legal disputes over Young Simon's estate, what actions did Governor Morock take regarding Roxie Daymon's legal affairs, and how did he use the thousand dollars he obtained from Cousin Cæsar during the process?",
+    "answer": "Governor Morock offered to arrange the testimony for Roxie Daymon and used nearly all of the thousand dollars obtained from Cousin Cæsar.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Governor Morock offered to arrange the testimony for Roxie Daymon.",
+      "Governor Morock used nearly all of the thousand dollars obtained from Cousin Cæsar."
+    ],
+    "evidence_relations": [
+      "(Governor Morock,offered to arrange the testimony for,Roxie Daymon)",
+      "(Governor Morock,used nearly all of the thousand dollars obtained from,Cousin Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8407a0ab",
+    "source": "Novel-47558",
+    "question": "According to the narrative, what was the relationship between Don Carlo and Dan Carlo, and from which location did Don Carlo originate before the events at Shirt-Tail Bend?",
+    "answer": "Don Carlo was a partner of Dan Carlo and was from Shirt-Tail Bend.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo was a partner of Dan Carlo.",
+      "Don Carlo was from Shirt-Tail Bend."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was a partner of,Dan Carlo)",
+      "(Don Carlo,was from,Shirt-Tail Bend)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-7b4429ac",
+    "source": "Novel-47558",
+    "question": "What was the nature of Roxie Daymon's relationship with Simon in the story, and from whom did Simon learn about Roxie's family background?",
+    "answer": "Roxie Daymon was engaged to Simon, and Simon learned about Roxie's family from his cousin Cæsar.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Roxie Daymon was engaged to Simon.",
+      "Simon learned about Roxie's family from his cousin Cæsar."
+    ],
+    "evidence_relations": [
+      "(Roxie Daymon, was engaged to, Simon)",
+      "(Simon, learned about Roxie's family from, cousin Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-6d12f4ff",
+    "source": "Novel-47558",
+    "question": "What was the connection between Steve Brindle and Cousin Cæsar in the context of the war, and what significant action did Steve Brindle take in relation to Price's army?",
+    "answer": "Steve Brindle was an old comrade of Cousin Cæsar and deserted from Price's army.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Steve Brindle was an old comrade of Cousin Cæsar.",
+      "Steve Brindle deserted from Price's army."
+    ],
+    "evidence_relations": [
+      "(Steve Brindle,was an old comrade of,Cousin Cæsar)",
+      "(Steve Brindle,deserted from,Price's army)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-baed6d13",
+    "source": "Novel-47558",
+    "question": "Within the social hierarchy of Chicago described in the novel, what was Aunt Patsy Perkins's social standing, and how did she treat Jim, the son of her dear brother?",
+    "answer": "Aunt Patsy Perkins floated upon the surface of upper-tendom in Chicago and is good to Jim.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Aunt Patsy Perkins floated upon the surface of upper-tendom in Chicago.",
+      "Aunt Patsy Perkins was good to Jim."
+    ],
+    "evidence_relations": [
+      "(Aunt Patsy Perkins,floated upon the surface of upper-tendom in,Chicago)",
+      "(Aunt Patsy,is good to,Jim)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-eb7624ca",
+    "source": "Novel-47558",
+    "question": "What did Cousin Cæsar do with Rob Roy's stone jug in the narrative, and what was inside the jug at the time of the incident?",
+    "answer": "Cousin Cæsar stole a stone jug, which was half full of whisky.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cousin Cæsar stole a stone jug.",
+      "The stone jug was half full of whisky."
+    ],
+    "evidence_relations": [
+      "(cousin Cæsar,stole,stone jug)",
+      "(stone jug,was half full of,whisky)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-2782702e",
+    "source": "Novel-47558",
+    "question": "How did Tom Fairfield become connected to Kentucky in the novel, and what does the narrative reveal about his ancestry and background from Virginia?",
+    "answer": "Tom Fairfield found employment in Kentucky and was descended from Virginia.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Tom Fairfield found employment in Kentucky.",
+      "Tom Fairfield was descended from Virginia."
+    ],
+    "evidence_relations": [
+      "(Tom Fairfield,found employment in,Kentucky)",
+      "(Tom Fairfield,was descended from,Virginia)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-6384e08b",
+    "source": "Novel-47558",
+    "question": "How does the narrative connect Aunt Katy to John A. Lasco's journey to America?",
+    "answer": "Aunt Katy knew Tom Fairfield, who married Susan Lasco, the sister of John A. Lasco, who did not emigrate to America.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Aunt Katy knew Tom Fairfield.",
+      "Tom Fairfield married Susan Lasco.",
+      "Susan Lasco was the sister of John A. Lasco.",
+      "John A. Lasco did not emigrate to America."
+    ],
+    "evidence_relations": [
+      "(Aunt Katy, knew, Tom Fairfield)",
+      "(Tom Fairfield, was married to, Susan Lasco)",
+      "(Susan Lasco, was the sister of, John A. Lasco)",
+      "(John A. Lasco, did not emigrate to, America)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e8c4934c",
+    "source": "Novel-47558",
+    "question": "What is the multi-step relationship from Rose’s disbelief in Brindle Bill to Steve Brindle’s connection to Cousin Cæsar?",
+    "answer": "Rose did not believe Brindle Bill, who was the father of Steve Brindle, who was an old comrade of Cousin Cæsar.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Rose did not believe Brindle Bill.",
+      "Brindle Bill was the father of Steve Brindle.",
+      "Steve Brindle was an old comrade of Cousin Cæsar."
+    ],
+    "evidence_relations": [
+      "(Rose,did not believe,Brindle Bill)",
+      "(Brindle Bill,was father of,Steve Brindle)",
+      "(Steve Brindle,was an old comrade of,Cousin Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e91ba512",
+    "source": "Novel-47558",
+    "question": "How is Suza Fairfield’s movement connected to Aunt Katy’s relocation to Port William?",
+    "answer": "Suza Fairfield lived with Aunt Katy, who moved to Port William.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Suza Fairfield lived with Aunt Katy.",
+      "Aunt Katy moved to Port William."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield,lived with,Aunt Katy)",
+      "(Aunt Katy,moved to,Port William)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-78ac3c0f",
+    "source": "Novel-47558",
+    "question": "Explain how Don Carlo’s partnership with Dan Carlo leads to Don Carlo’s confrontation with Brindle Bill.",
+    "answer": "Dan Carlo was a partner of Don Carlo, who later fought Brindle Bill.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Dan Carlo was a partner of Don Carlo.",
+      "Don Carlo later fought Brindle Bill."
+    ],
+    "evidence_relations": [
+      "(Dan Carlo,was a partner of,Don Carlo)",
+      "(Don Carlo,fought,Brindle Bill)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8b22460c",
+    "source": "Novel-47558",
+    "question": "Trace the chain of events from Roxie’s communication with Aunt-Katy to John A. Lasco’s emigration.",
+    "answer": "Roxie told Aunt-Katy, who knew Tom Fairfield, who married Susan Lasco, whose brother was John A. Lasco, who did not emigrate to America.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Roxie communicated with Aunt-Katy.",
+      "Aunt-Katy knew Tom Fairfield.",
+      "Tom Fairfield married Susan Lasco.",
+      "Susan Lasco had a brother named John A. Lasco.",
+      "John A. Lasco did not emigrate to America."
+    ],
+    "evidence_relations": [
+      "(Roxie,told,Aunt-Katy)",
+      "(Aunt-Katy,knew,Tom Fairfield)",
+      "(Tom Fairfield,was married to,Susan Lasco)",
+      "(Susan Lasco,was the sister of,John A. Lasco)",
+      "(John A. Lasco,emigrated to,America)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-174494d5",
+    "source": "Novel-47558",
+    "question": "How does the family relationship between Cæsar Simon and Young Simon connect to S. S. Simon?",
+    "answer": "Cæsar Simon was cousin of Young Simon, who was the only son of S. S. Simon.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cæsar Simon was a cousin of Young Simon.",
+      "Young Simon was the only son of S. S. Simon."
+    ],
+    "evidence_relations": [
+      "(Cæsar Simon,was cousin of,Young Simon)",
+      "(Young Simon,is the only son of,S. S. Simon)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-3ebe35dc",
+    "source": "Novel-47558",
+    "question": "How is the barque’s destination ultimately linked to the backwoodsmen?",
+    "answer": "The barque was headed for a cabin, which was built by backwoodsmen.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The barque was headed for a cabin.",
+      "The cabin was built by backwoodsmen."
+    ],
+    "evidence_relations": [
+      "(barque,was headed for,cabin)",
+      "(cabin,was built by,backwoodsmen)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-9684639c",
+    "source": "Novel-47558",
+    "question": "What links Don Carlo’s heroism at Shirt-Tail Bend to the Mississippi and the barque?",
+    "answer": "Don Carlo is the hero of Shirt-Tail Bend, which is on the Mississippi, which was crossed with a barque.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo is the hero of Shirt-Tail Bend.",
+      "Shirt-Tail Bend is located on the Mississippi.",
+      "The Mississippi was crossed with a barque."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,is the hero of,Shirt-Tail Bend)",
+      "(Shirt-Tail Bend,is on,Mississippi)",
+      "(Mississippi,was crossed with,barque)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-1e49f181",
+    "source": "Novel-47558",
+    "question": "What is the logical connection between Don Carlo’s partnership with Dan Carlo and Suza Fairfield’s capture by Tom Ditamus?",
+    "answer": "Don Carlo rode side by side toward Port William with Suza Fairfield, who was then captured by Tom Ditamus.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo rode side by side with Suza Fairfield toward Port William.",
+      "Suza Fairfield was captured by Tom Ditamus."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,rode side by side toward Port William with,Suza Fairfield)",
+      "(Suza Fairfield,was captured by,Tom Ditamus)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-c03282ac",
+    "source": "Novel-47558",
+    "question": "How is the movement of Tom Ditamus ultimately associated with the Ohio river?",
+    "answer": "Tom Ditamus moved to the Ohio river.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Tom Ditamus moved to the Ohio river."
+    ],
+    "evidence_relations": [
+      "(Tom Ditamus,moved to,Ohio river)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-6b752e90",
+    "source": "Novel-47558",
+    "question": "What is the chain of connections from big-sis’s influence on Cæsar Simon to Young Simon’s parentage?",
+    "answer": "Big-sis raised Cæsar Simon, who was cousin of Young Simon, who is the only son of S. S. Simon.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Big-sis raised Cæsar Simon.",
+      "Cæsar Simon was a cousin of Young Simon.",
+      "Young Simon is the only son of S. S. Simon."
+    ],
+    "evidence_relations": [
+      "(big-sis,raised,Cæsar Simon)",
+      "(Cæsar Simon,was cousin of,Young Simon)",
+      "(Young Simon,is the only son of,S. S. Simon)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-48cb4128",
+    "source": "Novel-47558",
+    "question": "How is Governor Morock’s offer related to Roxie Daymon’s engagement to Young Simon?",
+    "answer": "Governor Morock offered to arrange the testimony for Roxie Daymon, who was engaged to be married to Young Simon.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Governor Morock offered to arrange testimony for Roxie Daymon.",
+      "Roxie Daymon was engaged to be married to Young Simon."
+    ],
+    "evidence_relations": [
+      "(Governor Morock, offered to arrange the testimony for, Roxie Daymon)",
+      "(Roxie Daymon, was engaged to be married to, Young Simon)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f7192b8f",
+    "source": "Novel-47558",
+    "question": "What is the multi-hop relationship between Don Carlo’s journey to headquarters and Brindle Bill’s interest in Dan Carlo?",
+    "answer": "Don Carlo went to headquarters, which was a resort for Brindle Bill, who wanted to swindle Dan Carlo.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo went to headquarters.",
+      "Headquarters was a resort for Brindle Bill.",
+      "Brindle Bill wanted to swindle Dan Carlo."
+    ],
+    "evidence_relations": [
+      "(Don Carlo, went to, headquarters)",
+      "(headquarters, was a resort for, Brindle Bill)",
+      "(Brindle Bill, wanted to swindle, Dan Carlo)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-28e09b62",
+    "source": "Novel-47558",
+    "question": "How does the narrative link the cabin’s construction to the actions of the barque?",
+    "answer": "The barque was headed for a cabin, which was built by backwoodsmen.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The barque was headed for a cabin.",
+      "The cabin was built by backwoodsmen."
+    ],
+    "evidence_relations": [
+      "(barque,was headed for,cabin)",
+      "(cabin,was built by,backwoodsmen)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f2ebfaaa",
+    "source": "Novel-47558",
+    "question": "Explain the connection from S. S. Simon’s association with Dan Carlo to Don Carlo’s partnership and subsequent confrontation with Brindle Bill.",
+    "answer": "S. S. Simon was with Dan Carlo, who was a partner of Don Carlo, who fought Brindle Bill.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "S. S. Simon was with Dan Carlo.",
+      "Dan Carlo was a partner of Don Carlo.",
+      "Don Carlo fought Brindle Bill."
+    ],
+    "evidence_relations": [
+      "(S. S. Simon,was with,Dan Carlo)",
+      "(Dan Carlo,was a partner of,Don Carlo)",
+      "(Don Carlo,fought,Brindle Bill)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e2b2fca2",
+    "source": "Novel-47558",
+    "question": "How is the movement of Suza Fairfield toward Port William connected to Aunt Katy’s relationship to Suza?",
+    "answer": "Don Carlo rode side by side toward Port William with Suza Fairfield, who lived with Aunt Katy.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo rode side by side toward Port William with Suza Fairfield.",
+      "Suza Fairfield lived with Aunt Katy."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,rode side by side toward Port William with,Suza Fairfield)",
+      "(Suza Fairfield,lived with,Aunt Katy)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-a10c1cfa",
+    "source": "Novel-47558",
+    "question": "How is Don Carlo’s involvement with Suza Fairfield ultimately linked to Tom Ditamus’s move to the Cumberland mountains?",
+    "answer": "Don Carlo rode side by side toward Port William with Suza Fairfield, who was captured by Tom Ditamus, who moved to the Cumberland mountains.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Don Carlo rode side by side toward Port William with Suza Fairfield.",
+      "Suza Fairfield was captured by Tom Ditamus.",
+      "Tom Ditamus moved to the Cumberland mountains."
+    ],
+    "evidence_relations": [
+      "(Don Carlo, rode side by side toward Port William with, Suza Fairfield)",
+      "(Suza Fairfield, was captured by, Tom Ditamus)",
+      "(Tom Ditamus, moved to, Cumberland mountains)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-8c2e2f09",
+    "source": "Novel-47558",
+    "question": "How does the relationship between Suza Fairfield and Aunt Katy relate to Aunt Katy’s feelings toward Suza?",
+    "answer": "Suza Fairfield lived with Aunt Katy, who doted on Suza Fairfield.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Suza Fairfield lived with Aunt Katy.",
+      "Aunt Katy doted on Suza Fairfield."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield, lived with, Aunt Katy)",
+      "(Aunt Katy, doted on, Suza Fairfield)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-fcf87025",
+    "source": "Novel-47558",
+    "question": "Throughout the narrative of 'Pen Pictures,' what relationships does Roxie have with key political figures such as Governor Morock, as well as family or mentor figures like Ben Robertson and Aunt Patsy Perkins? Please detail Roxie's consultation with Gov. Morock regarding her legal and financial affairs, Gov. Morock's promise to 'pick up the crumbs' for her, how Roxie was taught penmanship by Ben Robertson during her schooling, and her interactions and thoughts involving Aunt Patsy Perkins.",
+    "answer": "Roxie consulted Gov. Morock, Gov. Morock was to pick up the crumbs for Roxie, she was taught the art of penmanship by Ben Robertson, was visited by Aunt Patsy Perkins, and thought of Aunt Patsy.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Roxie consulted Gov. Morock regarding her legal and financial affairs.",
+      "Gov. Morock promised to 'pick up the crumbs' for Roxie.",
+      "Ben Robertson taught Roxie the art of penmanship during her schooling.",
+      "Aunt Patsy Perkins visited Roxie.",
+      "Roxie thought of Aunt Patsy."
+    ],
+    "evidence_relations": [
+      "(Roxie, consulted, Gov. Morock)",
+      "(Gov. Morock, will pick up the crumbs for, Roxie)",
+      "(Roxie, was taught the art of penmanship by, Ben Robertson)",
+      "(Roxie, was visited by, Aunt Patsy Perkins)",
+      "(Roxie, thought of, Aunt Patsy)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-024819a8",
+    "source": "Novel-47558",
+    "question": "In the context of the novel 'Pen Pictures,' what is the nature of the relationship between Cole Conway and Steve Sharp, especially as depicted during their time spent together playing cards, being in each other's company, and discovering a steam carriage?",
+    "answer": "Cole Conway and Steve Sharp were in company with each other, found a steam carriage together, and played cards.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Cole Conway and Steve Sharp were in each other's company.",
+      "Cole Conway and Steve Sharp found a steam carriage together.",
+      "Cole Conway and Steve Sharp played cards together."
+    ],
+    "evidence_relations": [
+      "(Cole Conway,was in company with,Steve Sharp).",
+      "(steam carriage,and Steve Sharp found a,Cole Conway).",
+      "(Cole Conway,and Steve Sharp played,cards)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-5cb17774",
+    "source": "Novel-47558",
+    "question": "Within the narrative of 'Pen Pictures,' how is the relationship between Roxie Daymon and Governor Morock depicted, particularly regarding their interactions over legal affairs and the Simon estate in Chicago? Please describe how Governor Morock, known as a fashionable lawyer among the upper-ten, offered to arrange testimony for Roxie Daymon and was later condemned by her, and also include how Roxie Daymon learned about her family background from Aunt Patsy Perkins.",
+    "answer": "Governor Morock offered to arrange the testimony for Roxie Daymon, was a fashionable lawyer among the upper-ten in Chicago, and was condemned by Roxie Daymon. Roxie Daymon was told about her family by Aunt Patsy Perkins.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Governor Morock offered to arrange testimony for Roxie Daymon.",
+      "Governor Morock was a fashionable lawyer among the upper-ten in Chicago.",
+      "Roxie Daymon condemned Governor Morock.",
+      "Roxie Daymon learned about her family background from Aunt Patsy Perkins."
+    ],
+    "evidence_relations": [
+      "(Governor Morock,offered to arrange the testimony for,Roxie Daymon)",
+      "(Governor Morock,was enjoying the reputation of the fashionable lawyer among,upper-ten in Chicago)",
+      "(Roxie Daymon,condemned,Governor Morock)",
+      "(Roxie Daymon,was told about her family by,Aunt Patsy Perkins)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-1d7e42b7",
+    "source": "Novel-47558",
+    "question": "In 'Pen Pictures,' how is Cousin Cæsar's involvement both in military affairs and within his family relationships portrayed? Please include details about his close counsel with Cliff Carlo regarding legal matters, his service under General Price during the Civil War, and the circumstances in which he was ultimately left alone by Steve Brindle.",
+    "answer": "Cousin Cæsar was in close counsel with Cliff Carlo, served under Gen. Price, and was left alone by Steve Brindle.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Cousin Cæsar was in close counsel with Cliff Carlo regarding legal matters.",
+      "Cousin Cæsar served under General Price during the Civil War.",
+      "Cousin Cæsar was left alone by Steve Brindle."
+    ],
+    "evidence_relations": [
+      "(Cousin Cæsar,was in close counsel with,Cliff Carlo)",
+      "(Cousin Cæsar,served under,Gen. Price)",
+      "(Cousin Cæsar,was left alone by,Steve Brindle)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0b161de9",
+    "source": "Novel-47558",
+    "question": "What are the key events that define the life and relationships of Suza Fairfield in 'Pen Pictures'? Please include how she was raised and educated by Aunt Katy Demitt, her engagement to Don Carlo, and her role as the belle of Port William.",
+    "answer": "Suza Fairfield was raised and educated by Aunt Katy Demitt, was engaged to be married to Don Carlo, and was the belle of Port William.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Suza Fairfield was raised and educated by Aunt Katy Demitt.",
+      "Suza Fairfield was engaged to be married to Don Carlo.",
+      "Suza Fairfield was the belle of Port William."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield,was raised and educated by,Aunt Katy Demitt)",
+      "(Suza Fairfield,was engaged to be married to,Don Carlo)",
+      "(Suza Fairfield,was the belle of,Port William)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0dd275c6",
+    "source": "Novel-47558",
+    "question": "What roles and actions does the Cherokee Indian undertake in the events of 'Pen Pictures'? Please describe how the Cherokee Indian served as a camp follower of General McCulloch, played a significant part in saving the life of Cousin Cæsar during battle, and was brought into the war by Albert Pike.",
+    "answer": "The Cherokee Indian was a camp follower of General McCulloch, saved the life of Cousin Cæsar, and was brought upon the stage of war by Albert Pike.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The Cherokee Indian served as a camp follower of General McCulloch.",
+      "The Cherokee Indian played a significant part in saving the life of Cousin Cæsar during battle.",
+      "The Cherokee Indian was brought into the war by Albert Pike."
+    ],
+    "evidence_relations": [
+      "(Cherokee Indian,was a camp follower of,General McCulloch)",
+      "(Cherokee Indian,saved the life of,Cousin Cæsar)",
+      "(Cherokee Indian,was brought upon the stage of war by,Albert Pike)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-5ba676fd",
+    "source": "Novel-47558",
+    "question": "What major military actions and strategic decisions are associated with General Price in 'Pen Pictures'? Please detail General Price's retreat south from the Missouri river, his capture of a Federal force at Lexington, and his overall campaign in Missouri.",
+    "answer": "General Price retreated south from the Missouri river, captured a Federal force at Lexington, and had a campaign in Missouri.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "General Price retreated south from the Missouri river.",
+      "General Price captured a Federal force at Lexington.",
+      "General Price had a campaign in Missouri."
+    ],
+    "evidence_relations": [
+      "(General Price,retreated south from,Missouri river)",
+      "(General Price,captured,Federal force at Lexington)",
+      "(General Price,had a campaign in,Missouri)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-20eb3bc8",
+    "source": "Novel-47558",
+    "question": "How is the conflict and relationship between Don Carlo and Brindle Bill portrayed in the novel 'Pen Pictures'? Please explain how Don Carlo defied and fought Brindle Bill, leading to his identification as the Hero of Shirt-Tail Bend.",
+    "answer": "Don Carlo defied and fought Brindle Bill, and was identified as the Hero of Shirt-Tail Bend.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Don Carlo defied Brindle Bill.",
+      "Don Carlo fought Brindle Bill.",
+      "Don Carlo was identified as the Hero of Shirt-Tail Bend."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,defied,Brindle Bill).",
+      "(Don Carlo,fought,Brindle Bill).",
+      "(Don Carlo,was identified as,Hero of Shirt-Tail Bend)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-3b99f5cd",
+    "source": "Novel-47558",
+    "question": "Within the narrative of 'Pen Pictures,' what are the familial and geographical connections of Don and Dan Carlo? Please elaborate on their partnership, their origin from Shirt-Tail Bend, and Dan Carlo's repeated promises to reform to Don Carlo.",
+    "answer": "Don Carlo was a partner of Dan Carlo, was from Shirt-Tail Bend, and Dan Carlo promised to reform to Don Carlo.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Don Carlo was a partner of Dan Carlo.",
+      "Don Carlo was from Shirt-Tail Bend.",
+      "Dan Carlo promised to reform to Don Carlo."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,was a partner of,Dan Carlo).",
+      "(Don Carlo,was from,Shirt-Tail Bend).",
+      "(Dan Carlo,promised to reform to,Don Carlo)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-0bc96001",
+    "source": "Novel-47558",
+    "question": "In 'Pen Pictures,' what role did Aunt Katy Demitt play in Suza Fairfield's upbringing and inheritance? Please include details on how Aunt Katy raised and educated Suza, doted on her as a foster mother, and ultimately bequeathed her possessions to Suza Fairfield.",
+    "answer": "Aunt Katy Demitt raised and educated Suza Fairfield, doted on her, and bequeathed her possessions to Suza Fairfield.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Aunt Katy Demitt raised Suza Fairfield.",
+      "Aunt Katy Demitt educated Suza Fairfield.",
+      "Aunt Katy Demitt doted on Suza Fairfield.",
+      "Aunt Katy Demitt bequeathed her possessions to Suza Fairfield."
+    ],
+    "evidence_relations": [
+      "(Aunt Katy Demitt, raised and educated, Suza Fairfield)",
+      "(Aunt Katy, doted on, Suza Fairfield)",
+      "(Aunt Katy Demitt, bequeathed to, Suza Fairfield)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-60207b7e",
+    "source": "Novel-47558",
+    "question": "In the narrative, how do the familial and mentorship connections—specifically, Cousin Cæsar Simon receiving his first lesson of reward for imagination from big-sis, who also raised him as the son of S. S. Simon's brother—impact the development of Cæsar Simon's character and his later relationships and actions within the interconnected Simon, Carlo, and Fairfield families?",
+    "answer": "Cousin Cæsar receives his first lesson of reward for imagination from big-sis, who also raises Cæsar Simon. This mentorship and familial link set the foundation for Cæsar Simon's later interactions, including his involvement in delivering important information and being part of a broader network that influences events among the Simon, Carlo, and Fairfield families.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Cousin Cæsar received his first lesson of reward for imagination from big-sis.",
+      "Big-sis raised Cæsar Simon.",
+      "Cæsar Simon is the son of S. S. Simon's brother.",
+      "The mentorship and familial link set the foundation for Cæsar Simon's later interactions.",
+      "Cæsar Simon was involved in delivering important information.",
+      "Cæsar Simon was part of a broader network that influences events among the Simon, Carlo, and Fairfield families."
+    ],
+    "evidence_relations": [
+      "(Cousin Cæsar,received first lesson of reward for imagination from,big-sis).",
+      "(big-sis,raised,Cæsar Simon).",
+      "(Cæsar Simon,was son of brother of,S. S. Simon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-cf31582b",
+    "source": "Novel-47558",
+    "question": "How do Suza Fairfield's family and social ties—such as her close association with Don Carlo while traveling toward Port William, her capture by Tom Ditamus, and her residence with Aunt Katy—shape her fate and the choices she makes throughout the story?",
+    "answer": "Suza Fairfield rode side by side toward Port William with Don Carlo, was captured by Tom Ditamus, and lived with Aunt Katy.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Suza Fairfield rode side by side toward Port William with Don Carlo.",
+      "Suza Fairfield was captured by Tom Ditamus.",
+      "Suza Fairfield lived with Aunt Katy."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,rode side by side toward Port William with,Suza Fairfield).",
+      "(Suza Fairfield,was captured by,Tom Ditamus).",
+      "(Suza Fairfield,lived with,Aunt Katy)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-41396a13",
+    "source": "Novel-47558",
+    "question": "What is the narrative significance of Don Carlo's partnership with Dan Carlo and his status as the hero of Shirt-Tail Bend, a settlement located on the Mississippi River, in shaping the themes of heroism and community within the story?",
+    "answer": "Don Carlo was a partner of Dan Carlo and is the hero of Shirt-Tail Bend, which is on the Mississippi.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Don Carlo was a partner of Dan Carlo.",
+      "Don Carlo is the hero of Shirt-Tail Bend.",
+      "Shirt-Tail Bend is located on the Mississippi River."
+    ],
+    "evidence_relations": [
+      "(Dan Carlo,was a partner of,Don Carlo).",
+      "(Don Carlo,is the hero of,Shirt-Tail Bend).",
+      "(Shirt-Tail Bend,is on,Mississippi)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-63bc945d",
+    "source": "Novel-47558",
+    "question": "How are the legal, familial, and romantic storylines intertwined through the engagement of Roxie Daymon to Simon, Simon's obtaining a promise from Rose Simon, and Governor Morock's offer to arrange testimony for Roxie Daymon?",
+    "answer": "Roxie Daymon was engaged to Simon, Simon obtained a promise from Rose Simon, and Governor Morock offered to arrange the testimony for Roxie Daymon.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Roxie Daymon was engaged to Simon.",
+      "Simon obtained a promise from Rose Simon.",
+      "Governor Morock offered to arrange the testimony for Roxie Daymon."
+    ],
+    "evidence_relations": [
+      "(Roxie Daymon, was engaged to, Simon)",
+      "(Simon, obtained promise from, Rose Simon)",
+      "(Governor Morock, offered to arrange the testimony for, Roxie Daymon)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-a320136c",
+    "source": "Novel-47558",
+    "question": "How do letters and formal inquiries, such as Cliff Carlo writing to Governor Morock—who also offers to arrange testimony for Roxie Daymon—contribute to the unfolding of the plot and the resolution of legal or inheritance matters in the story?",
+    "answer": "Cliff Carlo wrote a letter of inquiry to Governor Morock, who offered to arrange the testimony for Roxie Daymon.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Cliff Carlo wrote a letter of inquiry to Governor Morock.",
+      "Governor Morock offered to arrange the testimony for Roxie Daymon."
+    ],
+    "evidence_relations": [
+      "(Cliff Carlo,wrote a letter of inquiry to,Governor Morock).",
+      "(Governor Morock,offered to arrange the testimony for,Roxie Daymon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-830feb2a",
+    "source": "Novel-47558",
+    "question": "How does the story portray the process of family movement and resettlement, particularly through Aunt Katy moving to Port William and Suza Fairfield coming to live with her?",
+    "answer": "Suza Fairfield lived with Aunt Katy, who moved to Port William.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Suza Fairfield lived with Aunt Katy.",
+      "Aunt Katy moved to Port William."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield,lived with,Aunt Katy).",
+      "(Aunt Katy,moved to,Port William)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f2701a9f",
+    "source": "Novel-47558",
+    "question": "In what ways do both formal and informal promises influence the relationships among Simon, Rose Simon, and Roxie Daymon, as demonstrated by Simon obtaining a promise from Rose Simon and Roxie Daymon consenting to wed Simon?",
+    "answer": "Simon obtained a promise from Rose Simon, and Roxie Daymon consented to wed Simon.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Simon obtained a promise from Rose Simon.",
+      "Roxie Daymon consented to wed Simon."
+    ],
+    "evidence_relations": [
+      "(Simon,obtained promise from,Rose Simon).",
+      "(Roxie Daymon,consented to wed,Simon)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-cbc2a30b",
+    "source": "Novel-47558",
+    "question": "How does the narrative employ the motif of captivity and rescue in the episode where Suza Fairfield is captured by Tom Ditamus, who subsequently moves to the Ohio River, and what impact does this have on Suza's storyline?",
+    "answer": "Suza Fairfield was captured by Tom Ditamus, who moved to the Ohio river.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Suza Fairfield was captured by Tom Ditamus.",
+      "Tom Ditamus moved to the Ohio River."
+    ],
+    "evidence_relations": [
+      "(Suza Fairfield,was captured by,Tom Ditamus).",
+      "(Tom Ditamus,moved to,Ohio river)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-b9736d42",
+    "source": "Novel-47558",
+    "question": "How do the interactions between Rose and Brindle Bill—specifically Rose's disbelief of Brindle Bill—illustrate the roles of belief and skepticism in shaping the dynamics of their characters throughout the novel?",
+    "answer": "Rose did not believe Brindle Bill, illustrating the role of skepticism in their character dynamics.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Rose did not believe Brindle Bill.",
+      "Rose's disbelief illustrates the role of skepticism in their character dynamics."
+    ],
+    "evidence_relations": [
+      "(Rose,did not believe,Brindle Bill)."
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-a4a83818",
+    "source": "Novel-47558",
+    "question": "Rewrite the events surrounding Roxie's charge by Governor Morock as a news article.",
+    "answer": "Governor Morock has officially charged Roxie in connection with recent events, sources confirm. The charge follows the delivery of a note to the Governor by Cousin Cæsar. Roxie, reportedly, conveyed news of the charge to Aunt Katy, a close acquaintance of Tom Fairfield. Fairfield, married to Susan Lasco, is linked by marriage to the Lasco family, whose ties extend to John A. Lasco, an emigrant who remained in the old country. The circumstances leading to the charge remain under investigation.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Governor Morock has officially charged Roxie.",
+      "The charge is in connection with recent events.",
+      "Cousin Cæsar delivered a note to the Governor.",
+      "Roxie conveyed news of the charge to Aunt Katy.",
+      "Aunt Katy is a close acquaintance of Tom Fairfield.",
+      "Tom Fairfield is married to Susan Lasco.",
+      "The Lasco family is linked by marriage to Tom Fairfield.",
+      "John A. Lasco is an emigrant who remained in the old country.",
+      "The circumstances leading to the charge remain under investigation."
+    ],
+    "evidence_relations": [
+      "(Gov. Morock, charged, Roxie)",
+      "(Cæsar, delivered note to, Gov. Morock)",
+      "(Roxie, told, Aunt Katy)",
+      "(Aunt Katy, knew, Tom Fairfield)",
+      "(Tom Fairfield, was married to, Susan Lasco)",
+      "(Susan Lasco, was the sister of, John A. Lasco)",
+      "(John A. Lasco, remained in, the old country)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-e0a374bb",
+    "source": "Novel-47558",
+    "question": "Imagine you are Don Carlo. Narrate the events of traveling to headquarters and your partnership with Dan Carlo, including your encounter with Brindle Bill.",
+    "answer": "I rode alongside my trusted partner, Dan Carlo, heading towards headquarters. The place was known as a resort for the notorious Brindle Bill. Tensions ran high, as Bill had made it clear he wanted Simon. At headquarters, I couldn't avoid a confrontation and ended up fighting Brindle Bill. The partnership with Dan was put to the test, but together, we faced down the trouble that awaited us.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "I rode alongside my trusted partner, Dan Carlo.",
+      "We were heading towards headquarters.",
+      "The place was known as a resort for the notorious Brindle Bill.",
+      "Tensions ran high because Brindle Bill wanted Simon.",
+      "I confronted Brindle Bill at headquarters.",
+      "I ended up fighting Brindle Bill.",
+      "The partnership with Dan was put to the test."
+    ],
+    "evidence_relations": [
+      "(Dan Carlo,was a partner of,Don Carlo)",
+      "(Don Carlo,went to,headquarters)",
+      "(headquarters,was a resort for,Brindle Bill)",
+      "(Brindle Bill,want,Simon)",
+      "(Don Carlo,fought,Brindle Bill)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-11abd566",
+    "source": "Novel-47558",
+    "question": "Rewrite the events of Suza Fairfield's capture and journey as a diary entry from Suza's perspective.",
+    "answer": "Dear Diary, Today was terrifying. I was riding side by side with Don Carlo toward Port William when suddenly, Tom Ditamus captured me. I had been living with Aunt Katy, who had just moved to Port William with me. I don't know what will happen next, but I hope Aunt Katy is safe and that Don Carlo can help me.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Suza Fairfield was riding side by side with Don Carlo toward Port William.",
+      "Tom Ditamus captured Suza Fairfield.",
+      "Suza had been living with Aunt Katy.",
+      "Aunt Katy had just moved to Port William with Suza.",
+      "Suza hopes Aunt Katy is safe.",
+      "Suza hopes Don Carlo can help her."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,rode side by side toward Port William with,Suza Fairfield)",
+      "(Suza Fairfield,was captured by,Tom Ditamus)",
+      "(Suza Fairfield,lived with,Aunt Katy)",
+      "(Aunt Katy,moved to,Port William)",
+      "(Don Carlo,was a partner of,Dan Carlo)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-f847846c",
+    "source": "Novel-47558",
+    "question": "Imagine you are Young Simon. Write a diary entry about your family connections and your feelings about the events involving your cousin Cæsar and Roxie.",
+    "answer": "As the only son of S. S. Simon, I often hear stories about our family. My cousin, Cæsar, has been at the center of recent events, from delivering a note to the Governor to helping Simon learn about Roxie's family. I hear Roxie has been charged, and I worry for her. Our family feels so interconnected, especially with big-sis raising Cæsar and our ties to the Carlow and Brindle families.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "I am the only son of S. S. Simon.",
+      "I often hear stories about my family.",
+      "My cousin, Cæsar, has been at the center of recent events.",
+      "Cæsar delivered a note to the Governor.",
+      "Cæsar helped Simon learn about Roxie's family.",
+      "I hear Roxie has been charged.",
+      "I worry for Roxie.",
+      "Our family feels interconnected.",
+      "Big-sis is raising Cæsar.",
+      "We have ties to the Carlow and Brindle families."
+    ],
+    "evidence_relations": [
+      "(Young Simon,is the only son of,S. S. Simon)",
+      "(Cæsar Simon,was cousin of,Young Simon)",
+      "(Cousin Cæsar,received first lesson of reward for imagination from,big-sis)",
+      "(Cæsar,delivered note to,Gov. Morock)",
+      "(Simon,learned about Roxie's family from,Cæsar)"
+    ]
+  },
+  {
+    "uid": "Novel-47558::Novel-cabc388f",
+    "source": "Novel-47558",
+    "question": "Rewrite the events of Don Carlo as the hero of Shirt-Tail Bend and the crossing of the Mississippi as a newspaper story.",
+    "answer": "Shirt-Tail Bend, a noted landmark on the Mississippi, has found its hero in Don Carlo. Recently, the area saw heightened activity as the barque crossed the Mississippi, heading for a remote cabin built by backwoodsmen. Don Carlo’s actions have drawn praise, though tensions remain with figures like Brindle Bill still at large.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Shirt-Tail Bend is a noted landmark on the Mississippi.",
+      "Don Carlo is considered a hero of Shirt-Tail Bend.",
+      "The area saw heightened activity as the barque crossed the Mississippi.",
+      "The barque was heading for a remote cabin built by backwoodsmen.",
+      "Don Carlo’s actions have drawn praise.",
+      "Tensions remain with figures like Brindle Bill still at large."
+    ],
+    "evidence_relations": [
+      "(Don Carlo,is the hero of,Shirt-Tail Bend)",
+      "(Shirt-Tail Bend,is on,Mississippi)",
+      "(Mississippi,was crossed with,barque)",
+      "(barque,was headed for,cabin)",
+      "(cabin,was built by,backwoodsmen)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-6580dc7a",
+    "source": "Novel-4128",
+    "question": "During the events described in Samuel Pepys's diary, who was the lady that dined with him, as recorded in his daily account?",
+    "answer": "The Lady",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The lady that dined with Samuel Pepys is referred to as 'The Lady'."
+    ],
+    "evidence_relations": [
+      "(Lady,dined with,Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-9a0c1ed4",
+    "source": "Novel-4128",
+    "question": "According to one entry in Samuel Pepys's diary, which individual did Pepys pay a visit to during his daily activities?",
+    "answer": "Greatorex",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys paid a visit to an individual named Greatorex."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,visited,Greatorex)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-0cac50ed",
+    "source": "Novel-4128",
+    "question": "In Samuel Pepys's diary, with whom did Pepys have a conversation during the course of his recorded events?",
+    "answer": "Tom",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys had a conversation with an individual named Tom."
+    ],
+    "evidence_relations": [
+      "(Tom,had talk with,Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-eefdc433",
+    "source": "Novel-4128",
+    "question": "How did the Lady treat Samuel Pepys when he visited her at the Wardrobe, as detailed in his diary account?",
+    "answer": "Kindly",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Lady treated Samuel Pepys kindly when he visited her at the Wardrobe."
+    ],
+    "evidence_relations": [
+      "(Lady,treated me kindly at,Wardrobe)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-6ded047c",
+    "source": "Novel-4128",
+    "question": "For which individuals did Mr. Pepys prepare a special collation, as noted in his diary record of hospitality?",
+    "answer": "Sir Williams",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Pepys prepared a special collation for Sir Williams."
+    ],
+    "evidence_relations": [
+      "(Mr. Pepys,had a collation for,Sir Williams)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-38953b85",
+    "source": "Novel-4128",
+    "question": "To which location did Samuel Pepys travel during the events recorded in his diary, specifically as part of his official duties?",
+    "answer": "Deptford",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys traveled to Deptford during the events recorded in his diary.",
+      "Samuel Pepys traveled to Deptford as part of his official duties."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,went to,Deptford)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-4dc9127d",
+    "source": "Novel-4128",
+    "question": "During a social occasion described in Samuel Pepys's diary, who was the companion that shared a drink with him?",
+    "answer": "Sir W. Pen",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Sir W. Pen shared a drink with Samuel Pepys during a social occasion described in his diary."
+    ],
+    "evidence_relations": [
+      "(Sir W. Pen,had drink with,Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-54b3e97f",
+    "source": "Novel-4128",
+    "question": "According to the diary, which individual drank with Mr. Pepys during one of his social encounters?",
+    "answer": "Mr. Starling",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Starling drank with Mr. Pepys during one of his social encounters."
+    ],
+    "evidence_relations": [
+      "(Mr. Starling,drank with,Mr. Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-142025a5",
+    "source": "Novel-4128",
+    "question": "During the diplomatic events noted in Samuel Pepys's diary, which foreign representative took leave of the King?",
+    "answer": "Portuguese Embassador",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King during the diplomatic events noted in Samuel Pepys's diary."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-0b0c4cf9",
+    "source": "Novel-4128",
+    "question": "In the narrative of Samuel Pepys's diary, with whom was my Lord angry during the preparations for a voyage?",
+    "answer": "W. Howe",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "My Lord was angry with W. Howe during the preparations for a voyage."
+    ],
+    "evidence_relations": [
+      "(my Lord,was angry with,W. Howe)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-712b02a6",
+    "source": "Novel-4128",
+    "question": "Whom did my Lord issue orders to during the organizational matters described in Samuel Pepys's diary?",
+    "answer": "Mr. Creed",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "My Lord issued orders to Mr. Creed during the organizational matters described in Samuel Pepys's diary."
+    ],
+    "evidence_relations": [
+      "(my Lord,ordered,Mr. Creed)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-daac4d33",
+    "source": "Novel-4128",
+    "question": "On the occasion described in Samuel Pepys's diary, with whom did Samuel Pepys share a meal?",
+    "answer": "Samuel Pepys dined with Lady.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys dined with a Lady on the occasion described in his diary."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,dined with,Lady)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-e31f34b7",
+    "source": "Novel-4128",
+    "question": "According to Samuel Pepys's diary, who was the person with whom Pepys had a significant conversation during his daily events?",
+    "answer": "Samuel Pepys had a talk with Tom.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys had a talk with Tom during his daily events."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,had talk with,Tom)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-bff01916",
+    "source": "Novel-4128",
+    "question": "During the time chronicled in the diary, what item did Mr. Holden send, as mentioned in his interaction with Samuel Pepys?",
+    "answer": "Mr. Holden sent Bever.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Holden sent Bever as mentioned in his interaction with Samuel Pepys."
+    ],
+    "evidence_relations": [
+      "(Mr. Holden,sent,bever)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-85d1a489",
+    "source": "Novel-4128",
+    "question": "At which location did the Lady treat Samuel Pepys kindly, as recounted in his diary?",
+    "answer": "Lady treated Samuel Pepys kindly at the Wardrobe.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Lady treated Samuel Pepys kindly at the Wardrobe."
+    ],
+    "evidence_relations": [
+      "(Lady,treated me kindly at,Wardrobe)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-84c4f293",
+    "source": "Novel-4128",
+    "question": "For which guests did Mr. Pepys arrange a special collation during the events described in his diary?",
+    "answer": "Mr. Pepys had a collation for Sir Williams.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Pepys arranged a special collation for Sir Williams."
+    ],
+    "evidence_relations": [
+      "(Mr. Pepys,had a collation for,Sir Williams)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5a7c7b88",
+    "source": "Novel-4128",
+    "question": "To which destination did Samuel Pepys travel in the course of his professional responsibilities, as documented in his diary?",
+    "answer": "Samuel Pepys went to Deptford.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys traveled to Deptford."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,went to,Deptford)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-1d62116d",
+    "source": "Novel-4128",
+    "question": "Which agreement did Mr. Pepys reach regarding payment to Mr. Goodgroome for singing lessons, as recorded in his diary?",
+    "answer": "Mr. Pepys agreed to give Mr. Goodgroome 20s. entrance and 20s. a month to teach him to sing.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Pepys agreed to give Mr. Goodgroome 20s. for entrance.",
+      "Mr. Pepys agreed to give Mr. Goodgroome 20s. a month for singing lessons."
+    ],
+    "evidence_relations": [
+      "(Mr. Pepys,agreed to give Mr. Goodgroome,20s. entrance and 20s. a month to teach him to sing)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5e031204",
+    "source": "Novel-4128",
+    "question": "With whom did Samuel Pepys walk into the City during his daily activities, according to his diary entry?",
+    "answer": "Samuel Pepys walked into the City with Mr. Moore.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys walked into the City with Mr. Moore."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,walked into City with,Mr. Moore)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-0c88cd2e",
+    "source": "Novel-4128",
+    "question": "During a social event described in the diary, who was the person that had a drink with Samuel Pepys?",
+    "answer": "Samuel Pepys had a drink with Sir W. Pen.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys had a drink with Sir W. Pen."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,had drink with,Sir W. Pen)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-4cb346cb",
+    "source": "Novel-4128",
+    "question": "According to the diary, who shared a drinking occasion with Samuel Pepys?",
+    "answer": "Mr. Starling drank with Samuel Pepys.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Starling drank with Samuel Pepys."
+    ],
+    "evidence_relations": [
+      "(Mr. Starling,drank with,Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-0a1eb649",
+    "source": "Novel-4128",
+    "question": "During the events described in the diary, who was the individual that I met with during a particular social occasion?",
+    "answer": "Mr. Pickering met with I.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Mr. Pickering met with I."
+    ],
+    "evidence_relations": [
+      "(Mr. Pickering,met with,I)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-185686b9",
+    "source": "Novel-4128",
+    "question": "According to the diary's account of diplomatic affairs, which ambassador took leave of the King?",
+    "answer": "The Portuguese Embassador took leave of the King.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5d6707ec",
+    "source": "Novel-4128",
+    "question": "In the sequence of events described in the diary, with whom was my Lord angry during the preparations for the fleet's voyage?",
+    "answer": "My Lord was angry with W. Howe.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "My Lord was angry with W. Howe."
+    ],
+    "evidence_relations": [
+      "(my Lord,was angry with,W. Howe)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-d44eb527",
+    "source": "Novel-4128",
+    "question": "In the context of a personal conversation described in the diary, with whom did I, the narrator, have a talk?",
+    "answer": "My Lady talked with I.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "My Lady talked with I."
+    ],
+    "evidence_relations": [
+      "(my Lady,talked with,I)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-7996c42e",
+    "source": "Novel-4128",
+    "question": "During the preparations for official matters, whom did my Lord give instructions to, according to the diary?",
+    "answer": "My Lord ordered Mr. Creed.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "My Lord ordered Mr. Creed."
+    ],
+    "evidence_relations": [
+      "(my Lord,ordered,Mr. Creed)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a8f6fa76",
+    "source": "Novel-4128",
+    "question": "On the occasion described in the diary, who were the Ladies Jemimah that I, the narrator, met with during the festivities?",
+    "answer": "Ladies Jemimah met with I.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Ladies Jemimah met with I."
+    ],
+    "evidence_relations": [
+      "(Ladies Jemimah,met with,I)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-01c7f97c",
+    "source": "Novel-4128",
+    "question": "During the events recorded in Samuel Pepys's diary, who was the person that dined with him, specifically identified as Tom Pepys?",
+    "answer": "Samuel Pepys had dinner with Tom Pepys.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys had dinner with Tom Pepys."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,had dinner with,Tom Pepys)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a8bad1cf",
+    "source": "Novel-4128",
+    "question": "At which location did Lady Sandwich treat Samuel Pepys kindly during his visit, as described in his diary?",
+    "answer": "Lady Sandwich treated Samuel Pepys kindly at the Wardrobe.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Lady Sandwich treated Samuel Pepys kindly.",
+      "Lady Sandwich treated Samuel Pepys kindly at the Wardrobe."
+    ],
+    "evidence_relations": [
+      "(Lady Sandwich,treated me kindly at,Wardrobe)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-6d2a190d",
+    "source": "Novel-4128",
+    "question": "During the diplomatic interactions noted in Samuel Pepys's diary, which foreign envoy took leave of the King?",
+    "answer": "The Portuguese Embassador took leave of the King.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5ad931db",
+    "source": "Novel-4128",
+    "question": "To which place did Samuel Pepys travel during the course of his official duties, as documented in his diary?",
+    "answer": "Samuel Pepys went to Deptford.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys went to Deptford."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,went to,Deptford)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-de0b30b1",
+    "source": "Novel-4128",
+    "question": "During a social gathering described in the diary, who was present with Lady Batten?",
+    "answer": "Sir W. Pen was with Lady Batten.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Sir W. Pen was with Lady Batten."
+    ],
+    "evidence_relations": [
+      "(Sir W. Pen,was with,Lady Batten)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a296a86b",
+    "source": "Novel-4128",
+    "question": "According to the diary, whom did Samuel Pepys meet with during his daily affairs?",
+    "answer": "Samuel Pepys met with Mr. Moore.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys met with Mr. Moore."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,met with,Mr. Moore)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-8d39da2e",
+    "source": "Novel-4128",
+    "question": "At which venue did Samuel Pepys observe the Duke of York during his attendance at a performance?",
+    "answer": "The Duke of York was at the Opera.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Duke of York was at the Opera."
+    ],
+    "evidence_relations": [
+      "(the Duke of York,was at,Opera)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a8ee8ba1",
+    "source": "Novel-4128",
+    "question": "Which location did Sir W. Pen visit as described in the diary's account of the day's activities?",
+    "answer": "Sir W. Pen went to Theatre.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Sir W. Pen went to Theatre."
+    ],
+    "evidence_relations": [
+      "(Sir W. Pen,went,Theatre)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-57375967",
+    "source": "Novel-4128",
+    "question": "From whom did Samuel Pepys borrow money to cover his expenses, as noted in his diary entry?",
+    "answer": "Samuel Pepys borrowed money from Sir W. Batten.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys borrowed money from Sir W. Batten."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,borrowed money from,Sir W. Batten)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-97abee55",
+    "source": "Novel-4128",
+    "question": "Which destination did Samuel Pepys go to for entertainment, as recorded in his diary account?",
+    "answer": "Samuel Pepys went to Theatre.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys went to the Theatre for entertainment."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,went to,Theatre)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-4cf524cb",
+    "source": "Novel-4128",
+    "question": "During a social event described in Samuel Pepys's diary, with whom did he share a drink?",
+    "answer": "Samuel Pepys drank with Mr. Moore.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys drank with Mr. Moore."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,drank with,Mr. Moore)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-17ae12cd",
+    "source": "Novel-4128",
+    "question": "Which theatrical production did Samuel Pepys watch during his leisure time, as described in his diary?",
+    "answer": "Samuel Pepys saw Claracilla.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys saw Claracilla."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,saw,Claracilla)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5175a85e",
+    "source": "Novel-4128",
+    "question": "During his excursions in the City, whom did Samuel Pepys meet according to his diary entry?",
+    "answer": "Samuel Pepys met Mr. Salisbury.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Samuel Pepys met Mr. Salisbury."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,met,Mr. Salisbury)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-68694b91",
+    "source": "Novel-4128",
+    "question": "During his visit to the Wardrobe, how did Lady interact with Samuel Pepys, and what was her manner toward him as described in the narrative?",
+    "answer": "Lady treated Samuel Pepys kindly at the Wardrobe.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Lady treated Samuel Pepys kindly at the Wardrobe."
+    ],
+    "evidence_relations": [
+      "(Lady,treated Samuel Pepys kindly at,Wardrobe)",
+      "(Samuel Pepys,went to,Wardrobe)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-b2a64d4a",
+    "source": "Novel-4128",
+    "question": "What specific social engagements did Samuel Pepys take part in, including his walk into the City with Mr. Moore, drinking with Sir W. Pen, and sitting before Mrs. Palmer, that illustrate his active participation in both professional and social circles?",
+    "answer": "Samuel Pepys walked into the City with Mr. Moore, had a drink with Sir W. Pen, and sat before Mrs. Palmer.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Samuel Pepys walked into the City with Mr. Moore.",
+      "Samuel Pepys had a drink with Sir W. Pen.",
+      "Samuel Pepys sat before Mrs. Palmer."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,walked into City with,Mr. Moore)",
+      "(Sir W. Pen,had drink with,Samuel Pepys)",
+      "(Samuel Pepys,sat before,Mrs. Palmer)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-4b359d87",
+    "source": "Novel-4128",
+    "question": "What actions, such as showing ships to Lady Jemimah and Paulina and visiting Deptford, illustrate Samuel Pepys's involvement in naval or maritime matters during his daily activities?",
+    "answer": "Samuel Pepys showed ships to Lady Jemimah and Paulina and went to Deptford.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Samuel Pepys showed ships to Lady Jemimah.",
+      "Samuel Pepys showed ships to Paulina.",
+      "Samuel Pepys went to Deptford."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,showed ships to,Lady Jemimah and Paulina)",
+      "(Samuel Pepys,went to,Deptford)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-787b9c0b",
+    "source": "Novel-4128",
+    "question": "Why was my Lord present at Whitehall at the time when the King was adjourning Parliament, and what was the purpose of his visit to the King?",
+    "answer": "My Lord was at Whitehall to take leave of the King.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "My Lord was at Whitehall to take leave of the King."
+    ],
+    "evidence_relations": [
+      "(my Lord,took leave of,the King)",
+      "(King,adjourned,Parliament)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a0c1c9cd",
+    "source": "Novel-4128",
+    "question": "What evidence from the narrative indicates that members of the royal family, including the King, the Duke, the Duchess, and the Queen of Bohemia, attended the Opera?",
+    "answer": "The Opera was attended by the King, the Duke, the Duchess, and the Queen of Bohemia.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Opera was attended by the King.",
+      "The Opera was attended by the Duke.",
+      "The Opera was attended by the Duchess.",
+      "The Opera was attended by the Queen of Bohemia."
+    ],
+    "evidence_relations": [
+      "(King,was at,Opera)",
+      "(Duke,was at,Opera)",
+      "(Duchess,was at,Opera)",
+      "(Queen of Bohemia,was at,Opera)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-4744dfa7",
+    "source": "Novel-4128",
+    "question": "In what ways do Samuel Pepys's social and professional activities, such as dining with Captain Poole and showing ships to Lady Jemimah, reflect his involvement with maritime affairs?",
+    "answer": "Samuel Pepys dined with Captain Poole and showed ships to Lady Jemimah.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Samuel Pepys dined with Captain Poole.",
+      "Samuel Pepys showed ships to Lady Jemimah."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys, dined with, Captain Poole)",
+      "(Samuel Pepys, showed ships to, Lady Jemimah)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-55f0c0e2",
+    "source": "Novel-4128",
+    "question": "What incident in the narrative demonstrates Samuel Pepys's professional responsibilities, specifically when the Duke of York sent him an official order?",
+    "answer": "The Duke of York sent an order to Samuel Pepys.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Duke of York sent an order to Samuel Pepys."
+    ],
+    "evidence_relations": [
+      "(Duke of York, sent order to, Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-b7e4be0e",
+    "source": "Novel-4128",
+    "question": "What activities described in the diary show Samuel Pepys's pursuit of learning music, particularly his singing lessons with Mr. Goodgroome?",
+    "answer": "Samuel Pepys learned to sing from Mr. Goodgroome, who taught him.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Samuel Pepys learned to sing from Mr. Goodgroome.",
+      "Mr. Goodgroome taught Samuel Pepys."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys, learned to sing from, Mr. Goodgroome)",
+      "(Mr. Goodgroome, taught, Samuel Pepys)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-20ad1579",
+    "source": "Novel-4128",
+    "question": "How does my Lord’s action of thanking Sir R. Slingsby relate to the Portuguese Embassador’s visit and his appointment as Embassador in the bringing over the Queen?",
+    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador in the bringing over the Queen, who then thanked Sir R. Slingsby.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King.",
+      "The King made my Lord Embassador in the bringing over the Queen.",
+      "My Lord thanked Sir R. Slingsby."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador, took leave of, King)",
+      "(King, made, my Lord Embassador in the bringing over the Queen)",
+      "(my Lord, thanked, Sir R. Slingsby)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-95217448",
+    "source": "Novel-4128",
+    "question": "How does the King's relationship with Mrs. Palmer connect back to the Portuguese Embassador?",
+    "answer": "The Portuguese Embassador took leave of the King, who has mistress Mrs. Palmer.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King.",
+      "The King has mistress Mrs. Palmer."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador, took leave of, King)",
+      "(King, has mistress, Mrs. Palmer)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-1fa634c8",
+    "source": "Novel-4128",
+    "question": "How is the Theatre’s play 'Harry the 4th' logically connected to Madame Palmer’s association with the King?",
+    "answer": "The King has mistress Madame Palmer, who was at the Theatre, which showed 'Harry the 4th'.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The King has mistress Madame Palmer.",
+      "Madame Palmer was at the Theatre.",
+      "The Theatre showed 'Harry the 4th'."
+    ],
+    "evidence_relations": [
+      "(King,has mistress,Madame Palmer)",
+      "(Madame Palmer,was at,Theatre)",
+      "(Theatre,showed,Harry the 4th)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-ce4d7e65",
+    "source": "Novel-4128",
+    "question": "Which events connect the Portuguese Embassador’s leave-taking to my Lord Embassador’s visit to Trinity House?",
+    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador, who went to Trinity House.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King.",
+      "The King made my Lord Embassador.",
+      "My Lord went to Trinity House."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King)",
+      "(King,made,my Lord Embassador)",
+      "(my Lord,went to,Trinity House)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-56cd616e",
+    "source": "Novel-4128",
+    "question": "What is the multi-hop reasoning that explains my Lord Embassador’s visit to Whitehall based on the Portuguese Embassador’s audience?",
+    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador, who went to Whitehall.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Portuguese Embassador took leave of the King.",
+      "The King made my Lord Embassador.",
+      "My Lord went to Whitehall."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King)",
+      "(King,made,my Lord Embassador)",
+      "(my Lord,went to,Whitehall)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-c645ca2b",
+    "source": "Novel-4128",
+    "question": "During the months of June, July, and August 1661, what social interactions and events did Samuel Pepys participate in, such as when he was visited by Greatorex, dined with Lady and Captain Poole, went to Deptford, walked into the City with Mr. Moore, went with Dr. Peirce, attended the Theatre, and walked at Graye's Inn Walk?",
+    "answer": "Samuel Pepys was visited by Greatorex, dined with Lady and Captain Poole, went to Deptford, walked into the City with Mr. Moore, went with Dr. Peirce, went to the Theatre, and walked at Graye's Inn Walk.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Samuel Pepys was visited by Greatorex.",
+      "Samuel Pepys dined with Lady and Captain Poole.",
+      "Samuel Pepys went to Deptford.",
+      "Samuel Pepys walked into the City with Mr. Moore.",
+      "Samuel Pepys went with Dr. Peirce.",
+      "Samuel Pepys attended the Theatre.",
+      "Samuel Pepys walked at Graye's Inn Walk."
+    ],
+    "evidence_relations": [
+      "(Lady,dined with,Samuel Pepys).",
+      "(Greatorex,visited,Samuel Pepys).",
+      "(Samuel Pepys,went to,Deptford).",
+      "(Samuel Pepys,walked into City with,Mr. Moore).",
+      "(Samuel Pepys,went with,Dr. Peirce).",
+      "(Samuel Pepys,went to,Theatre).",
+      "(Samuel Pepys,walked at,Graye's Inn Walk).",
+      "(Samuel Pepys,dined with,Captain Poole)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-13557e84",
+    "source": "Novel-4128",
+    "question": "What significant actions and movements did 'my Lord' undertake during Samuel Pepys's diary entries, including moments when he was angry with W. Howe, ordered Mr. Creed, took leave of the King, went to Whitehall and Trinity House, thanked Sir R. Slingsby, and planned to come back to Lisbon?",
+    "answer": "'My Lord' was angry with W. Howe, ordered Mr. Creed, took leave of the King, went to Whitehall and Trinity House, thanked Sir R. Slingsby, and is to come back to Lisbon.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "'My Lord' was angry with W. Howe.",
+      "'My Lord' ordered Mr. Creed.",
+      "'My Lord' took leave of the King.",
+      "'My Lord' went to Whitehall.",
+      "'My Lord' went to Trinity House.",
+      "'My Lord' thanked Sir R. Slingsby.",
+      "'My Lord' is to come back to Lisbon."
+    ],
+    "evidence_relations": [
+      "(my Lord,was angry with,W. Howe).",
+      "(my Lord,ordered,Mr. Creed).",
+      "(my Lord,took leave of,the King).",
+      "(my Lord,went to,Whitehall).",
+      "(my Lord,went to,Trinity House).",
+      "(my Lord,thanked,Sir R. Slingsby).",
+      "(my Lord,is to come back to,Lisbone)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5fd3c02d",
+    "source": "Novel-4128",
+    "question": "During the period covered in the diary, what specific social interactions did Samuel Pepys have with individuals such as his brother Tom, Ladies Jemimah, and Mr. Moore, including dining with Tom, having supper with Ladies Jemimah, and meeting and drinking with Mr. Moore?",
+    "answer": "Samuel Pepys had dinner with Tom, met with Mr. Moore, and drank with Mr. Moore. He (or the narrator) had supper with Ladies Jemimah.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Samuel Pepys had dinner with Tom.",
+      "Samuel Pepys met with Mr. Moore.",
+      "Samuel Pepys drank with Mr. Moore.",
+      "Samuel Pepys had supper with Ladies Jemimah."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,had dinner with,Tom).",
+      "(I,had supper with,Ladies Jemimah).",
+      "(Samuel Pepys,met with,Mr. Moore).",
+      "(I,drank with,Mr. Moore)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-9c85110b",
+    "source": "Novel-4128",
+    "question": "In the course of his daily activities as recorded in his diary, which specific locations did Samuel Pepys visit, including Deptford, Woolwich, Westminster, and Westminster Hall?",
+    "answer": "Samuel Pepys visited Deptford, Woolwich, Westminster, and Westminster Hall.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Samuel Pepys visited Deptford.",
+      "Samuel Pepys visited Woolwich.",
+      "Samuel Pepys visited Westminster.",
+      "Samuel Pepys visited Westminster Hall."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,went to,Deptford).",
+      "(Samuel Pepys,went to,Woolwich).",
+      "(Mr. Pepys,went to,Westminster).",
+      "(Samuel Pepys,went to,Westminster Hall)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-01f95b27",
+    "source": "Novel-4128",
+    "question": "What cultural activities involving the arts did Samuel Pepys engage in as described in his diary, such as attending theatrical performances like 'The Siege of Rhodes' and 'Bartholomew Fayre', and learning to sing from Mr. Goodgroome?",
+    "answer": "Samuel Pepys saw 'The Siege of Rhodes' and 'Bartholomew Fayre', and learned to sing from Mr. Goodgroome.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Samuel Pepys saw 'The Siege of Rhodes'.",
+      "Samuel Pepys saw 'Bartholomew Fayre'.",
+      "Samuel Pepys learned to sing from Mr. Goodgroome."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,saw,The Siege of Rhodes).",
+      "(Mr. Pepys,saw,Bartholomew Fayre).",
+      "(Mr. Pepys,learned to sing,Mr. Goodgroome)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-915df475",
+    "source": "Novel-4128",
+    "question": "Within the context of Samuel Pepys's diary entries, what were the roles and affiliations of individuals such as Roger Pepys, who is described as a cousin of Samuel and went to Parliament House, and 'my Lord', who took leave of the King and went to Whitehall?",
+    "answer": "Roger Pepys was a cousin of Samuel Pepys and went to Parliament House. 'My Lord' took leave of the King and went to Whitehall.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Roger Pepys was a cousin of Samuel Pepys.",
+      "Roger Pepys went to Parliament House.",
+      "'My Lord' took leave of the King.",
+      "'My Lord' went to Whitehall."
+    ],
+    "evidence_relations": [
+      "(Roger Pepys,is cozen of,Samuel Pepys).",
+      "(Roger Pepys,went to,Parliament House).",
+      "(my Lord,took leave of,the King).",
+      "(my Lord,went to,Whitehall)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-c39fbc42",
+    "source": "Novel-4128",
+    "question": "What personal or familial difficulties did Samuel Pepys record in his diary regarding his brother Tom, as indicated by his expression of having trouble about him?",
+    "answer": "Samuel Pepys had trouble about his brother Tom.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Samuel Pepys had trouble about his brother Tom."
+    ],
+    "evidence_relations": [
+      "(I,have trouble about,my brother Tom)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-16cc57e3",
+    "source": "Novel-4128",
+    "question": "In the context of the King's relationship with his mistress Madame Palmer, how do the events at the Theatre—specifically Madame Palmer's attendance at a performance of Brenoralt—demonstrate an intersection between royal relationships and cultural activities?",
+    "answer": "The King has Madame Palmer as a mistress; Madame Palmer was at the Theatre, and the Theatre showed Brenoralt. This shows a connection between royal relationships and events at the Theatre.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The King has Madame Palmer as a mistress.",
+      "Madame Palmer was at the Theatre.",
+      "The Theatre showed Brenoralt.",
+      "There is a connection between royal relationships and events at the Theatre."
+    ],
+    "evidence_relations": [
+      "(King,has mistress,Madame Palmer)",
+      "(Madame Palmer,was at,Theatre)",
+      "(Theatre,showed,Brenoralt)"
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a92f5660",
+    "source": "Novel-4128",
+    "question": "How does my Lord's appointment as Embassador by the King, followed by his planned journey to Algier, reflect the progression from diplomatic responsibilities to overseas or military planning within the narrative?",
+    "answer": "The King made my Lord Embassador, and my Lord is to go to Algier, representing a progression from royal appointment to overseas planning.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The King made my Lord Embassador.",
+      "My Lord is to go to Algier.",
+      "This represents a progression from royal appointment to overseas planning."
+    ],
+    "evidence_relations": [
+      "(King,made,my Lord Embassador).",
+      "(my Lord,is to go to,Algier)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-a96fad7e",
+    "source": "Novel-4128",
+    "question": "After the King's appointment of my Lord as Embassador, how do my Lord's subsequent actions—such as thanking Sir R. Slingsby and issuing orders to Mr. Creed—illustrate the distribution of royal favor and delegation of responsibilities within the court?",
+    "answer": "After the King made my Lord Embassador, my Lord thanked Sir R. Slingsby and ordered Mr. Creed, illustrating the distribution of royal responsibilities.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "After the King made my Lord Embassador, my Lord thanked Sir R. Slingsby.",
+      "My Lord ordered Mr. Creed.",
+      "This illustrates the distribution of royal responsibilities."
+    ],
+    "evidence_relations": [
+      "(King,made,my Lord Embassador).",
+      "(my Lord,thanked,Sir R. Slingsby).",
+      "(my Lord,ordered,Mr. Creed)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-710f8505",
+    "source": "Novel-4128",
+    "question": "What does Madame Palmer's presence at the Theatre, where the play Harry the 4th was performed and she is known to be the King's mistress, suggest about the King's interests in both personal relationships and cultural events beyond his official royal duties?",
+    "answer": "The King's mistress, Madame Palmer, was at the Theatre where Harry the 4th was shown, suggesting the King's interests include personal relationships and cultural events.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Madame Palmer was at the Theatre where Harry the 4th was shown.",
+      "Madame Palmer is known to be the King's mistress.",
+      "This suggests the King's interests include personal relationships and cultural events."
+    ],
+    "evidence_relations": [
+      "(King,has mistress,Madame Palmer).",
+      "(Madame Palmer,was at,Theatre).",
+      "(Theatre,showed,Harry the 4th)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-feba1552",
+    "source": "Novel-4128",
+    "question": "How does the sequence of events in which my Lord is made Embassador by the King, gives orders to Mr. Creed, expresses anger with W. Howe, and prepares to go to Algier, reflect the structure of command and influence in the narrative?",
+    "answer": "My Lord Embassador, after being made by the King, ordered Mr. Creed, was angry with W. Howe, and is to go to Algier, reflecting his authority and active role.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "My Lord was made Embassador by the King.",
+      "My Lord ordered Mr. Creed.",
+      "My Lord was angry with W. Howe.",
+      "My Lord is to go to Algier.",
+      "This reflects his authority and active role."
+    ],
+    "evidence_relations": [
+      "(King,made,my Lord Embassador).",
+      "(my Lord,ordered,Mr. Creed).",
+      "(my Lord,was angry with,W. Howe).",
+      "(my Lord,is to go to,Algier)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-ac09bece",
+    "source": "Novel-4128",
+    "question": "How do ceremonial actions, such as the Portuguese Embassador and my Lord formally taking leave of the King and my Lord expressing thanks to Sir R. Slingsby, serve to structure the narrative events with a sense of ritual and formality?",
+    "answer": "Ceremonial actions such as the Portuguese Embassador and my Lord taking leave of the King, and my Lord thanking Sir R. Slingsby, structure the events with formality.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Ceremonial actions include the Portuguese Embassador taking leave of the King.",
+      "Ceremonial actions include my Lord thanking Sir R. Slingsby.",
+      "Ceremonial actions structure the events with formality."
+    ],
+    "evidence_relations": [
+      "(Portuguese Embassador,took leave of,King).",
+      "(my Lord,took leave of,the King).",
+      "(my Lord,thanked,Sir R. Slingsby)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-5e5e5a5f",
+    "source": "Novel-4128",
+    "question": "In the narrative, how are formal events—such as the King's appointment of my Lord as Embassador and my Lord thanking Sir R. Slingsby—interwoven with personal relationships, for example, the King's connection to his mistress Madame Palmer attending the Theatre?",
+    "answer": "The chains show formal events like the King making my Lord Embassador and my Lord thanking Sir R. Slingsby, alongside personal relationships such as the King's mistress attending the Theatre.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The King appointed my Lord as Embassador.",
+      "My Lord thanked Sir R. Slingsby.",
+      "The King's mistress attended the Theatre.",
+      "Formal events are interwoven with personal relationships."
+    ],
+    "evidence_relations": [
+      "(King,has mistress,Madame Palmer).",
+      "(Madame Palmer,was at,Theatre).",
+      "(King,made,my Lord Embassador).",
+      "(my Lord,thanked,Sir R. Slingsby)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-bf2ee58f",
+    "source": "Novel-4128",
+    "question": "What does my Lord's range of activities—after being appointed Embassador by the King, such as visiting Whitehall and Trinity House and preparing to go to Algier—suggest about the scope and variety of his responsibilities in the narrative?",
+    "answer": "After being made Embassador by the King, my Lord went to Whitehall and Trinity House and is to go to Algier, suggesting a range of responsibilities.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "My Lord was appointed Embassador by the King.",
+      "My Lord visited Whitehall.",
+      "My Lord visited Trinity House.",
+      "My Lord is preparing to go to Algier.",
+      "These activities suggest a range of responsibilities."
+    ],
+    "evidence_relations": [
+      "(King,made,my Lord Embassador).",
+      "(my Lord,went to,Whitehall).",
+      "(my Lord,went to,Trinity House).",
+      "(my Lord,is to go to,Algier)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-6382f43c",
+    "source": "Novel-4128",
+    "question": "How does the depiction of my Lord both thanking Sir R. Slingsby and displaying anger toward W. Howe contribute to the portrayal of my Lord's character as someone who balances formal gratitude with strong personal reactions?",
+    "answer": "My Lord is shown both thanking Sir R. Slingsby and being angry with W. Howe, suggesting a character involved in formalities but also capable of strong personal reactions.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "My Lord thanked Sir R. Slingsby.",
+      "My Lord displayed anger toward W. Howe.",
+      "These actions suggest my Lord balances formal gratitude with strong personal reactions."
+    ],
+    "evidence_relations": [
+      "(my Lord,thanked,Sir R. Slingsby).",
+      "(my Lord,was angry with,W. Howe)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-75d05962",
+    "source": "Novel-4128",
+    "question": "Following the King's decision to appoint my Lord, how do my Lord's subsequent actions—such as taking leave of the King, visiting Whitehall, and preparing for a journey to Algier—reveal his active and multifaceted role within the narrative?",
+    "answer": "After being appointed by the King, my Lord is depicted as taking leave, visiting important places, and preparing for travel, revealing his active and multifaceted role.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "My Lord took leave of the King after being appointed.",
+      "My Lord visited important places.",
+      "My Lord prepared for travel to Algier.",
+      "These actions reveal my Lord's active and multifaceted role."
+    ],
+    "evidence_relations": [
+      "(King,made,my Lord).",
+      "(my Lord,took leave of,the King).",
+      "(my Lord,went to,Whitehall).",
+      "(my Lord,is to go to,Algier)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-53254bcd",
+    "source": "Novel-4128",
+    "question": "How do my Lord's actions of expressing gratitude to Sir R. Slingsby and issuing orders to Mr. Creed demonstrate his leadership qualities and the way he exercises both appreciation and authority in his role?",
+    "answer": "By thanking Sir R. Slingsby and ordering Mr. Creed, my Lord demonstrates both appreciation and authority, underlining his leadership style.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "My Lord expressed gratitude to Sir R. Slingsby.",
+      "My Lord issued orders to Mr. Creed.",
+      "These actions demonstrate my Lord's appreciation and authority.",
+      "These actions underline my Lord's leadership style."
+    ],
+    "evidence_relations": [
+      "(my Lord,thanked,Sir R. Slingsby).",
+      "(my Lord,ordered,Mr. Creed)."
+    ]
+  },
+  {
+    "uid": "Novel-4128::Novel-0d6bcca0",
+    "source": "Novel-4128",
+    "question": "Rewrite the events as a diary entry from Samuel Pepys, focusing on his preparations for the Queen and observations of court drama involving my Lord and W. Howe, including my Lord's new role.",
+    "answer": "Diary Entry — My duties today revolved around preparing certain items to be sent to the Queen, who is soon to be brought to England by my Lord, newly made Embassador by the King. The air at court is charged, with my Lord losing his temper with W. Howe. These tensions seem to reflect the high stakes of the ongoing diplomatic efforts, especially as the Portuguese Embassador took leave of the King.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Samuel Pepys prepared items to be sent to the Queen.",
+      "The Queen is to be brought to England by my Lord.",
+      "My Lord is newly made Embassador by the King.",
+      "The atmosphere at court is charged.",
+      "My Lord lost his temper with W. Howe.",
+      "These tensions reflect the high stakes of ongoing diplomatic efforts.",
+      "The Portuguese Embassador took leave of the King."
+    ],
+    "evidence_relations": [
+      "(Samuel Pepys,is going to send things to,Queen)",
+      "(Portuguese Embassador,took leave of,King)",
+      "(my Lord,was angry with,W. Howe)",
+      "(King,made,my Lord,Embassador to bring over the Queen)",
+      "(Queen,is going to be brought to England by,my Lord)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-db2a494e",
+    "source": "Novel-25646",
+    "question": "In the context of the narrative where the boy is engaged in various activities, what object does the boy play with during his playtime?",
+    "answer": "The boy plays with a ball.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The boy plays with a ball."
+    ],
+    "evidence_relations": [
+      "(boy,plays,ball)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-b2f65835",
+    "source": "Novel-25646",
+    "question": "According to the story, which object does the boy open while performing his daily actions?",
+    "answer": "The boy opens a door.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The boy opens a door."
+    ],
+    "evidence_relations": [
+      "(boy,opens,door)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-86d84a3c",
+    "source": "Novel-25646",
+    "question": "Within the narrative where the boy is described performing different tasks, in which specific location does the boy dig?",
+    "answer": "The boy digs in the garden.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The boy digs in the garden."
+    ],
+    "evidence_relations": [
+      "(boy,digs in,garden)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-4de3d758",
+    "source": "Novel-25646",
+    "question": "In the discussion of nutrition in the CHILD'S HEALTH PRIMER, which part of the human body does milk help to build and strengthen?",
+    "answer": "Milk helps make bones.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Milk helps make bones."
+    ],
+    "evidence_relations": [
+      "(milk,helps make,bones)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-bede5fcf",
+    "source": "Novel-25646",
+    "question": "According to the explanation of body movement in the CHILD'S HEALTH PRIMER, how do some joints in the human body function, particularly in reference to their similarity to door hinges?",
+    "answer": "Some joints in the human body work like hinges.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Some joints in the human body work like hinges."
+    ],
+    "evidence_relations": [
+      "(some joints,work like,hinges)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-96a38eea",
+    "source": "Novel-25646",
+    "question": "In the anatomical description of the human body provided in the CHILD'S HEALTH PRIMER, which bones are said to curve around the spine?",
+    "answer": "The ribs curve around the spine.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The ribs curve around the spine."
+    ],
+    "evidence_relations": [
+      "(ribs,curve around,spine)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-5f1c5e57",
+    "source": "Novel-25646",
+    "question": "As described in the section on the skeletal system, what materials compose the spine in the human body?",
+    "answer": "The spine is composed of bones.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The spine is composed of bones."
+    ],
+    "evidence_relations": [
+      "(spine,is made of,bones)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-e7cb20aa",
+    "source": "Novel-25646",
+    "question": "Within the context of animal nutrition discussed in the CHILD'S HEALTH PRIMER, from what food source are eggs made?",
+    "answer": "Eggs are made from grain.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Eggs are made from grain."
+    ],
+    "evidence_relations": [
+      "(eggs,made from,grain)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-49a9df1d",
+    "source": "Novel-25646",
+    "question": "In the section describing bodily functions, with which part of the body are perspiration tubes associated according to the narrative?",
+    "answer": "The skin has perspiration tubes.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The skin has perspiration tubes."
+    ],
+    "evidence_relations": [
+      "(skin,has,perspiration tubes)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-add1bcd8",
+    "source": "Novel-25646",
+    "question": "As referenced in the discussion on appropriate clothing, on which part of the body are rubber boots meant to be worn?",
+    "answer": "Rubber boots are worn on the feet.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Rubber boots are worn on the feet."
+    ],
+    "evidence_relations": [
+      "(rubber boots,are worn on,feet)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3541e1f7",
+    "source": "Novel-25646",
+    "question": "According to the narrative's cautionary stories about eye safety, what natural source of light can harm the eyes if looked at directly?",
+    "answer": "The sun can hurt the eyes.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The sun can hurt the eyes."
+    ],
+    "evidence_relations": [
+      "(sun,can hurt,eyes)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3d8ab972",
+    "source": "Novel-25646",
+    "question": "Based on the discussion of nutrition and body composition in the CHILD'S HEALTH PRIMER, what type of food will contribute to the formation of fat in the body?",
+    "answer": "Sugar will make fat.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Sugar will make fat."
+    ],
+    "evidence_relations": [
+      "(sugar,will make,fat)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c8928151",
+    "source": "Novel-25646",
+    "question": "During the doctor's experiments described in the CHILD'S HEALTH PRIMER, what substance did he put into the stomach to observe its effects?",
+    "answer": "The doctor put alcohol into the stomach.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The doctor put alcohol into the stomach."
+    ],
+    "evidence_relations": [
+      "(doctor,put into the stomach,alcohol)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3fddf21b",
+    "source": "Novel-25646",
+    "question": "According to the narrative's explanation of bodily needs, from the lack of what essential element must the body suffer?",
+    "answer": "The body must suffer from want of good food.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The body must suffer from want of good food."
+    ],
+    "evidence_relations": [
+      "(body,must suffer from want of,good food)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-b6bddd1e",
+    "source": "Novel-25646",
+    "question": "In the context of the body's internal communication system described in the narrative, what does the brain have to take care of to ensure proper bodily function?",
+    "answer": "The brain has to take care of the rest of the body.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The brain has to take care of the rest of the body."
+    ],
+    "evidence_relations": [
+      "(brain,has to take care of,rest of the body)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-77eddd03",
+    "source": "Novel-25646",
+    "question": "As explained in the section on the properties of alcohol, what does alcohol look like in appearance?",
+    "answer": "Alcohol looks like water.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Alcohol looks like water."
+    ],
+    "evidence_relations": [
+      "(alcohol,looks like,water)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-bfb9683e",
+    "source": "Novel-25646",
+    "question": "Which educational book includes a dedicated section on the topic of TOBACCO as part of its contents?",
+    "answer": "TOBACCO is included as part of the CHILD'S HEALTH PRIMER.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "TOBACCO is included as part of the CHILD'S HEALTH PRIMER."
+    ],
+    "evidence_relations": [
+      "(TOBACCO,is part of,CHILD'S HEALTH PRIMER)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-e68a1c3c",
+    "source": "Novel-25646",
+    "question": "Who are listed as the producers of the book 'CHILD'S HEALTH PRIMER,' according to its publication information?",
+    "answer": "Emmy, Stephen Hope, Joseph Cooper, and the Online Distributed Proofreading Team produced the CHILD'S HEALTH PRIMER.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Emmy produced the CHILD'S HEALTH PRIMER.",
+      "Stephen Hope produced the CHILD'S HEALTH PRIMER.",
+      "Joseph Cooper produced the CHILD'S HEALTH PRIMER.",
+      "The Online Distributed Proofreading Team produced the CHILD'S HEALTH PRIMER."
+    ],
+    "evidence_relations": [
+      "(Emmy,produced,CHILD'S HEALTH PRIMER)",
+      "(Stephen Hope,produced,CHILD'S HEALTH PRIMER)",
+      "(Joseph Cooper,produced,CHILD'S HEALTH PRIMER)",
+      "(Online Distributed Proofreading Team,produced,CHILD'S HEALTH PRIMER)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-95d8f71f",
+    "source": "Novel-25646",
+    "question": "According to the publication details, for which educational levels is the 'CHILD'S HEALTH PRIMER' specifically intended?",
+    "answer": "The CHILD'S HEALTH PRIMER is intended for PRIMARY GRADES and PRIMARY CLASSES.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER is intended for PRIMARY GRADES.",
+      "The CHILD'S HEALTH PRIMER is intended for PRIMARY CLASSES."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY GRADES)",
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY CLASSES)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-5805a9ee",
+    "source": "Novel-25646",
+    "question": "Which organization formally endorsed the 'CHILD'S HEALTH PRIMER' as mentioned in its preface and publication information?",
+    "answer": "The WOMEN'S CHRISTIAN TEMPERANCE UNION endorsed the CHILD'S HEALTH PRIMER.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The WOMEN'S CHRISTIAN TEMPERANCE UNION endorsed the CHILD'S HEALTH PRIMER."
+    ],
+    "evidence_relations": [
+      "(WOMEN'S CHRISTIAN TEMPERANCE UNION,indorsed,CHILD'S HEALTH PRIMER)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-567fb352",
+    "source": "Novel-25646",
+    "question": "What core subjects does the 'CHILD'S HEALTH PRIMER' aim to teach its readers, as described in its content outline?",
+    "answer": "The CHILD'S HEALTH PRIMER teaches ANATOMY, PHYSIOLOGY, and HYGIENE.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER teaches ANATOMY.",
+      "The CHILD'S HEALTH PRIMER teaches PHYSIOLOGY.",
+      "The CHILD'S HEALTH PRIMER teaches HYGIENE."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,teaches,ANATOMY)",
+      "(CHILD'S HEALTH PRIMER,teaches,PHYSIOLOGY)",
+      "(CHILD'S HEALTH PRIMER,teaches,HYGIENE)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-bddc3ecd",
+    "source": "Novel-25646",
+    "question": "In which two cities are the offices of the publisher A. S. BARNES & COMPANY located, as stated in the publication details of the CHILD'S HEALTH PRIMER?",
+    "answer": "A. S. BARNES & COMPANY has offices in NEW YORK and CHICAGO.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "A. S. BARNES & COMPANY has offices in NEW YORK.",
+      "A. S. BARNES & COMPANY has offices in CHICAGO."
+    ],
+    "evidence_relations": [
+      "(A. S. BARNES & COMPANY,has offices in,NEW YORK).",
+      "(A. S. BARNES & COMPANY,has offices in,CHICAGO)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-b0b6408f",
+    "source": "Novel-25646",
+    "question": "Of which larger book series is the 'CHILD'S HEALTH PRIMER' a part, according to the series information provided in the narrative?",
+    "answer": "The CHILD'S HEALTH PRIMER is part of the PATHFINDER SERIES and PATHFINDER PHYSIOLOGY.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER is part of the PATHFINDER SERIES.",
+      "The CHILD'S HEALTH PRIMER is part of PATHFINDER PHYSIOLOGY."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,is part of,PATHFINDER SERIES)",
+      "(CHILD'S HEALTH PRIMER,is part of,PATHFINDER PHYSIOLOGY)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a6bc409b",
+    "source": "Novel-25646",
+    "question": "What are some of the named sections or components included within the 'CHILD'S HEALTH PRIMER,' as listed in its contents and structural outline?",
+    "answer": "Some sections or components of the CHILD'S HEALTH PRIMER include TOBACCO, JOINTS AND BONES, CONTENTS, MUSCLES, NERVES, WASTED MONEY, TITLE-PAGE, ALCOHOL, OPIUM, CHAPTER, PREFACE, and FRONTISPIECE.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Some sections of the CHILD'S HEALTH PRIMER include TOBACCO.",
+      "Some sections of the CHILD'S HEALTH PRIMER include JOINTS AND BONES.",
+      "Some sections of the CHILD'S HEALTH PRIMER include CONTENTS.",
+      "Some sections of the CHILD'S HEALTH PRIMER include MUSCLES.",
+      "Some sections of the CHILD'S HEALTH PRIMER include NERVES.",
+      "Some sections of the CHILD'S HEALTH PRIMER include WASTED MONEY.",
+      "Some sections of the CHILD'S HEALTH PRIMER include TITLE-PAGE.",
+      "Some sections of the CHILD'S HEALTH PRIMER include ALCOHOL.",
+      "Some sections of the CHILD'S HEALTH PRIMER include OPIUM.",
+      "Some sections of the CHILD'S HEALTH PRIMER include CHAPTER.",
+      "Some sections of the CHILD'S HEALTH PRIMER include PREFACE.",
+      "Some sections of the CHILD'S HEALTH PRIMER include FRONTISPIECE."
+    ],
+    "evidence_relations": [
+      "(TOBACCO,is part of,CHILD'S HEALTH PRIMER)",
+      "(JOINTS AND BONES,is part of,CHILD'S HEALTH PRIMER)",
+      "(CONTENTS,is part of,CHILD'S HEALTH PRIMER)",
+      "(MUSCLES,is part of,CHILD'S HEALTH PRIMER)",
+      "(NERVES,is part of,CHILD'S HEALTH PRIMER)",
+      "(WASTED MONEY,is part of,CHILD'S HEALTH PRIMER)",
+      "(TITLE-PAGE,is part of,CHILD'S HEALTH PRIMER)",
+      "(ALCOHOL,is part of,CHILD'S HEALTH PRIMER)",
+      "(OPIUM,is part of,CHILD'S HEALTH PRIMER)",
+      "(CHAPTER,is part of,CHILD'S HEALTH PRIMER)",
+      "(PREFACE,is part of,CHILD'S HEALTH PRIMER)",
+      "(FRONTISPIECE,is part of,CHILD'S HEALTH PRIMER)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8c2d1f5c",
+    "source": "Novel-25646",
+    "question": "In the explanation of the body's circulatory system within the CHILD'S HEALTH PRIMER, which vessels are responsible for carrying blood throughout the body?",
+    "answer": "Veins carry blood.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Veins carry blood."
+    ],
+    "evidence_relations": [
+      "(veins,carry,blood)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c339c7d1",
+    "source": "Novel-25646",
+    "question": "According to the section discussing harmful substances, in what substance is nicotine found as described in the CHILD'S HEALTH PRIMER?",
+    "answer": "Nicotine is contained in tobacco.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Nicotine is contained in tobacco."
+    ],
+    "evidence_relations": [
+      "(nicotine,is contained in,tobacco)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-34a3a099",
+    "source": "Novel-25646",
+    "question": "In the context of food preparation before swallowing, which part of the mouth assists in making food ready for digestion?",
+    "answer": "The mouth helps to prepare food.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The mouth helps to prepare food."
+    ],
+    "evidence_relations": [
+      "(mouth,helps to prepare,food)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-9d403cc6",
+    "source": "Novel-25646",
+    "question": "According to the narrative's discussion of bodily needs, what essential substance does the human body require to function properly?",
+    "answer": "The body needs food to function properly.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The body needs food to function properly."
+    ],
+    "evidence_relations": [
+      "(body,needs,food)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-869b4118",
+    "source": "Novel-25646",
+    "question": "As described in the section on the senses, what specific nerve is responsible for sending an account of what we see to the brain?",
+    "answer": "The nerve of sight sends an account of what we see to the brain.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The nerve of sight sends an account of what we see to the brain."
+    ],
+    "evidence_relations": [
+      "(nerve of sight,sends an account of what we see to,brain)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-cbbc0e25",
+    "source": "Novel-25646",
+    "question": "According to the narrative's account of harmful habits, what substance do boys sometimes become accustomed to after repeated use?",
+    "answer": "Boys sometimes get used to tobacco after repeated use.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Boys sometimes get used to tobacco after repeated use."
+    ],
+    "evidence_relations": [
+      "(boys,get used to,tobacco)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-5c8f25b0",
+    "source": "Novel-25646",
+    "question": "In the anatomical description of teeth within the CHILD'S HEALTH PRIMER, what part of the tooth is made of enamel?",
+    "answer": "Teeth are made of enamel.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Teeth are made of enamel."
+    ],
+    "evidence_relations": [
+      "(teeth,are made of,enamel)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-9b7aadb2",
+    "source": "Novel-25646",
+    "question": "In the discussion of nutrition and body composition, which food item is identified as a contributor to the formation of fat in the body?",
+    "answer": "Cream will make fat.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Cream will make fat."
+    ],
+    "evidence_relations": [
+      "(cream,will make,fat)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a90b6440",
+    "source": "Novel-25646",
+    "question": "In the description of the circulatory system, what substance is pumped out by the heart to supply the body's organs?",
+    "answer": "Blood is pumped out by the heart.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Blood is pumped out by the heart."
+    ],
+    "evidence_relations": [
+      "(blood,is pumped out by,heart)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-e2848d7f",
+    "source": "Novel-25646",
+    "question": "According to the section on the effects of substances on the body, what substance is described as harming the muscles?",
+    "answer": "Alcohol harms muscles.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Alcohol harms muscles."
+    ],
+    "evidence_relations": [
+      "(alcohol,harms,muscles)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-7db5b20d",
+    "source": "Novel-25646",
+    "question": "In the comparison of animal anatomy, which aquatic animal is described as having a backbone?",
+    "answer": "Fish has a backbone.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Fish has a backbone."
+    ],
+    "evidence_relations": [
+      "(fish,has,backbone)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-fa575efc",
+    "source": "Novel-25646",
+    "question": "According to the discussion of alcoholic beverages in the CHILD'S HEALTH PRIMER, what harmful substance is found in wine?",
+    "answer": "Alcohol is in wine.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Alcohol is in wine."
+    ],
+    "evidence_relations": [
+      "(alcohol,is in,wine)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8109c3aa",
+    "source": "Novel-25646",
+    "question": "In the section describing human anatomy, what important structural components do children possess within their bodies?",
+    "answer": "Children have bones.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Children have bones."
+    ],
+    "evidence_relations": [
+      "(children,have,bones)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0576b671",
+    "source": "Novel-25646",
+    "question": "As outlined in the section on harmful substances, what effect does alcohol have on the brain according to the CHILD'S HEALTH PRIMER?",
+    "answer": "Alcohol injures the brain.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Alcohol injures the brain."
+    ],
+    "evidence_relations": [
+      "(alcohol,injures,brain)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-622cb4e3",
+    "source": "Novel-25646",
+    "question": "According to the narrative's explanation of addiction, by drinking which substance are drunkards made as described in the text?",
+    "answer": "Drunkards are made by drinking liquor.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Drunkards are made by drinking liquor."
+    ],
+    "evidence_relations": [
+      "(drunkards,are made by drinking,liquor)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a61abd42",
+    "source": "Novel-25646",
+    "question": "In the context of choosing appropriate apparel, what should be selected to suit the prevailing season according to the guidance in the CHILD'S HEALTH PRIMER?",
+    "answer": "Clothes are suitable for the season.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Clothes are suitable for the season."
+    ],
+    "evidence_relations": [
+      "(clothes,are suitable for,season)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-74016ca7",
+    "source": "Novel-25646",
+    "question": "According to the narrative's discussion on bodily strength, what substance is specifically stated as not providing strength to the body?",
+    "answer": "Alcohol does not give strength.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Alcohol does not give strength."
+    ],
+    "evidence_relations": [
+      "(alcohol,does not give, strength)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-71646b3e",
+    "source": "Novel-25646",
+    "question": "In the anatomical description of the eye, which part is controlled by muscle as described in the CHILD'S HEALTH PRIMER?",
+    "answer": "The pupil is controlled by muscle.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The pupil is controlled by muscle."
+    ],
+    "evidence_relations": [
+      "(pupil,is controlled by,muscle)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3668a63e",
+    "source": "Novel-25646",
+    "question": "According to the narrative's example comparing animal senses, which animal is described as having eyes?",
+    "answer": "The cat has eyes.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The cat has eyes."
+    ],
+    "evidence_relations": [
+      "(cat,has,eyes)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-ee2856ac",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, how does the consumption of alcohol impact the brain's ability to function, specifically in terms of poisoning the mind, preventing clear thinking, and interfering with the nerves that carry the brain's messages?",
+    "answer": "Alcohol poisons the mind and prevents the brain from thinking well by affecting the nerves through which the brain sends messages.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Alcohol poisons the mind.",
+      "Alcohol prevents the brain from thinking well.",
+      "Alcohol affects the nerves that carry the brain's messages."
+    ],
+    "evidence_relations": [
+      "(mind,poisons,alcohol)",
+      "(brain,can not think well,alcohol)",
+      "(brain,sends messages through,nerves)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-249f9880",
+    "source": "Novel-25646",
+    "question": "Who is the primary intended audience for the CHILD'S HEALTH PRIMER?",
+    "answer": "The primary intended audience for the CHILD'S HEALTH PRIMER is students in primary grades and primary classes.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The primary intended audience for the CHILD'S HEALTH PRIMER is students in primary grades.",
+      "The primary intended audience for the CHILD'S HEALTH PRIMER is students in primary classes."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY GRADES)",
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY CLASSES)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-de5fab4c",
+    "source": "Novel-25646",
+    "question": "Who are credited as producers of the CHILD'S HEALTH PRIMER?",
+    "answer": "The producers of the CHILD'S HEALTH PRIMER are Emmy, Stephen Hope, Joseph Cooper, and the Online Distributed Proofreading Team.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The producers of the CHILD'S HEALTH PRIMER are Emmy.",
+      "The producers of the CHILD'S HEALTH PRIMER are Stephen Hope.",
+      "The producers of the CHILD'S HEALTH PRIMER are Joseph Cooper.",
+      "The producers of the CHILD'S HEALTH PRIMER are the Online Distributed Proofreading Team."
+    ],
+    "evidence_relations": [
+      "(Emmy,produced,CHILD'S HEALTH PRIMER)",
+      "(Stephen Hope,produced,CHILD'S HEALTH PRIMER)",
+      "(Joseph Cooper,produced,CHILD'S HEALTH PRIMER)",
+      "(Online Distributed Proofreading Team,produced,CHILD'S HEALTH PRIMER)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8dca36f9",
+    "source": "Novel-25646",
+    "question": "Which subjects are taught in the CHILD'S HEALTH PRIMER?",
+    "answer": "The CHILD'S HEALTH PRIMER teaches anatomy, physiology, and hygiene.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER teaches anatomy.",
+      "The CHILD'S HEALTH PRIMER teaches physiology.",
+      "The CHILD'S HEALTH PRIMER teaches hygiene."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,teaches,ANATOMY)",
+      "(CHILD'S HEALTH PRIMER,teaches,PHYSIOLOGY)",
+      "(CHILD'S HEALTH PRIMER,teaches,HYGIENE)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8f12abe0",
+    "source": "Novel-25646",
+    "question": "In which cities is the publisher of the CHILD'S HEALTH PRIMER, A. S. BARNES & COMPANY, located?",
+    "answer": "The publisher A. S. BARNES & COMPANY is located in New York and Chicago.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The publisher A. S. BARNES & COMPANY is located in New York.",
+      "The publisher A. S. BARNES & COMPANY is located in Chicago."
+    ],
+    "evidence_relations": [
+      "(A. S. BARNES & COMPANY,is located in,NEW YORK)",
+      "(A. S. BARNES & COMPANY,is located in,CHICAGO)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-d21e1494",
+    "source": "Novel-25646",
+    "question": "In the context of the CHILD'S HEALTH PRIMER's explanation of skin and perspiration, why can wearing rubber boots indoors cause the pores on your feet to become clogged, and what effects does this have on comfort and health?",
+    "answer": "Rubber boots can cause the pores on your feet to become clogged.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Rubber boots can cause the pores on your feet to become clogged."
+    ],
+    "evidence_relations": [
+      "(rubber boots, are worn on, feet)",
+      "(pores, get clogged by, rubber boots)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-ebe9d902",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, what role does the skin play in the process of perspiration and the removal of waste matter from the body, particularly through the perspiration tubes located in the skin?",
+    "answer": "Perspiration comes from the skin, and perspiration tubes in the skin throw out waste matter from the body.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Perspiration comes from the skin.",
+      "Perspiration tubes in the skin throw out waste matter from the body."
+    ],
+    "evidence_relations": [
+      "(perspiration, comes from, skin)",
+      "(perspiration tubes, are in, skin)",
+      "(waste matter, is thrown out by, perspiration tubes)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-faf7b3ec",
+    "source": "Novel-25646",
+    "question": "In the CHILD'S HEALTH PRIMER, why is it recommended to use a tooth-pick made of wood or quill, rather than a pin, to clean between your teeth, especially in relation to protecting the enamel from being broken?",
+    "answer": "It is recommended to use a tooth-pick made of wood or quill instead of a pin because a pin might break the enamel.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "It is recommended to use a tooth-pick made of wood or quill instead of a pin.",
+      "A pin might break the enamel."
+    ],
+    "evidence_relations": [
+      "(teeth, should be picked between, mouth)",
+      "(wood, should be used to pick, teeth)",
+      "(quill, should be used to pick, teeth)",
+      "(pin, might break, enamel)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a8f513d8",
+    "source": "Novel-25646",
+    "question": "Based on the CHILD'S HEALTH PRIMER, how do cows contribute to the human diet by turning grass into milk, and how does drinking this milk help in forming and strengthening human bones?",
+    "answer": "Cows turn grass into milk, and milk makes bones.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Cows turn grass into milk.",
+      "Milk makes bones."
+    ],
+    "evidence_relations": [
+      "(cows,turn,milk)",
+      "(milk,makes,bones)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-545149f0",
+    "source": "Novel-25646",
+    "question": "According to the discussion in the CHILD'S HEALTH PRIMER about bone flexibility, why are children's bones more flexible and able to bend easily compared to the bones of old people?",
+    "answer": "Bones bend easily in children, making their bones more flexible than those of old people.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Bones bend easily in children.",
+      "Children's bones are more flexible than those of old people."
+    ],
+    "evidence_relations": [
+      "(bones,bend easily in,children)",
+      "(old people,are generally warmer than,children)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-08939254",
+    "source": "Novel-25646",
+    "question": "In the context of the CHILD'S HEALTH PRIMER's explanation of muscles and movement, which animals, such as chickens and turkeys, are used as examples to illustrate the presence of tendons, and what is the function of these tendons in fastening muscles to bones?",
+    "answer": "Chickens and turkeys have tendons, which fasten to bones.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Chickens have tendons.",
+      "Turkeys have tendons.",
+      "Tendons fasten muscles to bones."
+    ],
+    "evidence_relations": [
+      "(tendons, fasten to, bones)",
+      "(chicken, has, tendons)",
+      "(turkey, has, tendons)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-f9e22272",
+    "source": "Novel-25646",
+    "question": "Within the CHILD'S HEALTH PRIMER's discussion of alcoholic drinks, how is wine produced from grapes, and what is the process by which alcohol is formed in wine?",
+    "answer": "Wine is produced from grapes and contains alcohol.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Wine is produced from grapes.",
+      "Wine contains alcohol."
+    ],
+    "evidence_relations": [
+      "(wine,contains,alcohol)",
+      "(grapes,are used to make,wine)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0c59ed3d",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, what is the function of the stomach in preparing food for the body, and how does the ingestion of alcohol negatively affect this digestive process?",
+    "answer": "The stomach prepares food, and alcohol harms the stomach.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The stomach prepares food.",
+      "Alcohol harms the stomach."
+    ],
+    "evidence_relations": [
+      "(stomach,prepares,food)",
+      "(alcohol,harms,stomach)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-5e3016f9",
+    "source": "Novel-25646",
+    "question": "In the CHILD'S HEALTH PRIMER, what is the relationship between the heart and blood in distributing nutrients, specifically how does the heart pump blood and how does the blood carry food throughout the body?",
+    "answer": "The heart pumps blood, and blood carries food.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The heart pumps blood.",
+      "Blood carries food."
+    ],
+    "evidence_relations": [
+      "(heart,pumps blood,blood)",
+      "(blood,carries,food)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c0a063d3",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, how do the lungs and blood work together to supply the body with oxygen, and in what way is the blood made pure again in the lungs?",
+    "answer": "The lungs breathe air, and blood is made pure in the lungs.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The lungs breathe air.",
+      "Blood is made pure in the lungs."
+    ],
+    "evidence_relations": [
+      "(lungs,breathe,air)",
+      "(blood,is made pure,lungs)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-6ac9b753",
+    "source": "Novel-25646",
+    "question": "In the context of the CHILD'S HEALTH PRIMER, how does alcohol affect the stomach's ability to digest food, particularly with reference to the injury caused to the gastric juice and the stomach's resulting inability to perform its function well?",
+    "answer": "Alcohol injured the gastric juice, and the stomach could not do its work well.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Alcohol injured the gastric juice.",
+      "The stomach could not do its work well."
+    ],
+    "evidence_relations": [
+      "(alcohol,injured,gastric juice)",
+      "(stomach,could not do its work well,body)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-23080670",
+    "source": "Novel-25646",
+    "question": "Based on the CHILD'S HEALTH PRIMER's explanation of fermentation, what happens to sugar during the production of alcoholic beverages like wine, and how does this chemical change lead to the presence of alcohol in the final product?",
+    "answer": "Sugar is changed into alcohol, and wine contains alcohol.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Sugar is changed into alcohol.",
+      "Wine contains alcohol."
+    ],
+    "evidence_relations": [
+      "(sugar,is changed into,alcohol)",
+      "(wine,contains,alcohol)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-bd895d07",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, how does the body process food for use in growth and energy, specifically through the preparation of food by the stomach and the transportation of this food by the blood?",
+    "answer": "The stomach prepares food, and food is carried by blood.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The stomach prepares food.",
+      "Food is carried by blood."
+    ],
+    "evidence_relations": [
+      "(food,is carried by,blood)",
+      "(stomach,prepares,food)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8e5adb89",
+    "source": "Novel-25646",
+    "question": "In the context of the CHILD'S HEALTH PRIMER, why is lime an important component for bones in the human body, and what role does it play in bone health and strength?",
+    "answer": "Bones contain lime and need lime.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Bones contain lime.",
+      "Bones need lime."
+    ],
+    "evidence_relations": [
+      "(bones,contain,lime)",
+      "(bones,need,lime)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-68ea8206",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, in what ways does the skin help protect the body, particularly regarding its role in shielding the body and containing perspiration tubes?",
+    "answer": "The skin protects the body and has perspiration tubes.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The skin protects the body.",
+      "The skin has perspiration tubes."
+    ],
+    "evidence_relations": [
+      "(skin,protects,body)",
+      "(skin,has,perspiration tubes)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-1600bf40",
+    "source": "Novel-25646",
+    "question": "Based on the CHILD'S HEALTH PRIMER, what effect does alcohol have on the function of the brain, especially in terms of injuring the brain and impairing its ability to think clearly?",
+    "answer": "Alcohol injures the brain, and the brain can not think well with alcohol.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Alcohol injures the brain.",
+      "The brain can not think well with alcohol."
+    ],
+    "evidence_relations": [
+      "(alcohol,injures,brain)",
+      "(brain,can not think well,alcohol)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-e1c2dece",
+    "source": "Novel-25646",
+    "question": "Within the explanation provided in the CHILD'S HEALTH PRIMER, how do muscles and bones interact to enable movement in the body, specifically through the movement of the chest by muscles and the fastening of muscles to bones by tendons?",
+    "answer": "Muscles move the chest, and tendons fasten muscles to bones.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Muscles move the chest.",
+      "Tendons fasten muscles to bones."
+    ],
+    "evidence_relations": [
+      "(muscles,move,chest)",
+      "(tendons,fasten to,bones)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-237238e6",
+    "source": "Novel-25646",
+    "question": "How can consuming candy ultimately lead to the presence of alcohol in the body, and what role does sugar play in this process?",
+    "answer": "Candy contains sugar, and sugar is changed into alcohol.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Candy contains sugar.",
+      "Sugar is changed into alcohol."
+    ],
+    "evidence_relations": [
+      "(candy,contains,sugar)",
+      "(sugar,is changed into,alcohol)",
+      "(body,needs,food)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a2673d58",
+    "source": "Novel-25646",
+    "question": "If a child is always outgrowing shoes, what bodily structure allows for this, and how is it connected to the spine?",
+    "answer": "Bones bend easily in children, allowing them to outgrow shoes; the spine is made of bones.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Bones bend easily in children.",
+      "Children can outgrow shoes.",
+      "The spine is made of bones."
+    ],
+    "evidence_relations": [
+      "(bones,bend easily in,children)",
+      "(children,are always out-growing,shoes)",
+      "(spine,is made of,bones)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-a84f815f",
+    "source": "Novel-25646",
+    "question": "Explain how the lungs are involved in the body's process of using food, starting from the stomach.",
+    "answer": "Gastric juice is produced by the stomach; blood carries it to the heart; the heart pumps it out with the blood into the lungs.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Gastric juice is produced by the stomach.",
+      "Blood carries gastric juice to the heart.",
+      "The heart pumps blood into the lungs."
+    ],
+    "evidence_relations": [
+      "(gastric juice,is produced by,stomach)",
+      "(blood,carries it to the heart,heart)",
+      "(heart,pumps it out with the blood into the lungs,lungs)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-b28697c9",
+    "source": "Novel-25646",
+    "question": "How might the use of alcohol affect the body's ability to move the chest, considering its impact on both muscles and the stomach?",
+    "answer": "Alcohol hurts the stomach and puts fat into muscles; muscles move the chest.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Alcohol hurts the stomach.",
+      "Alcohol puts fat into muscles.",
+      "Muscles move the chest."
+    ],
+    "evidence_relations": [
+      "(stomach,is hurt by,alcohol)",
+      "(alcohol,puts fat into,muscles)",
+      "(muscles,move,chest)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c42877c4",
+    "source": "Novel-25646",
+    "question": "How does the composition of bones contribute to the structure of the chest in children?",
+    "answer": "Bones bend easily in children; the spine is made of bones; the chest is made up of the spine.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "Bones bend easily in children.",
+      "The spine is made of bones.",
+      "The chest is made up of the spine."
+    ],
+    "evidence_relations": [
+      "(bones,bend easily in,children)",
+      "(spine,is made of,bones)",
+      "(chest,is made up of,spine)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c1430163",
+    "source": "Novel-25646",
+    "question": "What chain connects a child's preference for candy to the function of the brain?",
+    "answer": "Children like candy; candy contains sugar; sugar is changed into alcohol; the stomach is hurt by alcohol.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Children like candy.",
+      "Candy contains sugar.",
+      "Sugar is changed into alcohol.",
+      "Alcohol hurts the stomach."
+    ],
+    "evidence_relations": [
+      "(children,like,candy)",
+      "(candy,contains,sugar)",
+      "(sugar,is changed into,alcohol)",
+      "(stomach,is hurt by,alcohol)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-e08d2d23",
+    "source": "Novel-25646",
+    "question": "How is the brain's need for blood ultimately tied to the body's need for food?",
+    "answer": "The body needs food; the brain is fed by food; the brain needs blood.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The body needs food.",
+      "The brain is fed by food.",
+      "The brain needs blood."
+    ],
+    "evidence_relations": [
+      "(body, needs, food)",
+      "(brain, is fed by, food)",
+      "(brain, needs, blood)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-05afc4fa",
+    "source": "Novel-25646",
+    "question": "How do nerves enable muscles to move the chest, and what is the ultimate organ responsible for thinking?",
+    "answer": "Muscles know when to move due to nerves; the brain does the thinking through nerves.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Muscles know when to move due to nerves.",
+      "The brain does the thinking through nerves."
+    ],
+    "evidence_relations": [
+      "(muscles, know when to move, nerves)",
+      "(brain, does the thinking, nerves)",
+      "(brain, needs, blood)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-d289989b",
+    "source": "Novel-25646",
+    "question": "How does alcohol indirectly affect the movement of the joints through its impact on both the stomach and muscles?",
+    "answer": "Alcohol hurts the stomach and puts fat into muscles; muscles move joints.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Alcohol hurts the stomach.",
+      "Alcohol puts fat into muscles.",
+      "Muscles move joints."
+    ],
+    "evidence_relations": [
+      "(stomach, is hurt by, alcohol)",
+      "(alcohol, puts fat into, muscles)",
+      "(muscles, move, joints)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-80bf4a8f",
+    "source": "Novel-25646",
+    "question": "How could the process of food mixing with gastric juice ultimately impact the brain's function?",
+    "answer": "Food is mixed with gastric juice; gastric juice is produced by the stomach; the brain needs blood.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Food is mixed with gastric juice.",
+      "Gastric juice is produced by the stomach.",
+      "The brain needs blood."
+    ],
+    "evidence_relations": [
+      "(food,is mixed with,gastric juice)",
+      "(gastric juice,is produced by,stomach)",
+      "(brain,needs,blood)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-cb517a57",
+    "source": "Novel-25646",
+    "question": "Trace the connection from the body’s need for food to the lungs’ location in the chest.",
+    "answer": "The body needs food; food is needed by the brain; the brain needs blood; blood is carried to the heart; the heart pumps it out with the blood into the lungs; lungs are located in the chest.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The body needs food.",
+      "Food is needed by the brain.",
+      "The brain needs blood.",
+      "Blood is carried to the heart.",
+      "The heart pumps blood into the lungs.",
+      "Lungs are located in the chest."
+    ],
+    "evidence_relations": [
+      "(body,needs,food)",
+      "(food,is needed by,brain)",
+      "(brain,needs,blood)",
+      "(blood,carries it to the heart,heart)",
+      "(heart,pumps it out with the blood into the lungs,lungs)",
+      "(lungs,are located in,chest)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-f3df7753",
+    "source": "Novel-25646",
+    "question": "How does the structure of the chest ultimately depend on bones, and what is the significance for children?",
+    "answer": "The chest is made up of ribs, spine, shoulder-blades, and collar-bones; the spine is made of bones; and bones bend easily in children, making the chest flexible in children.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The chest is made up of ribs.",
+      "The chest is made up of the spine.",
+      "The chest is made up of shoulder-blades.",
+      "The chest is made up of collar-bones.",
+      "The spine is made of bones.",
+      "Bones bend easily in children.",
+      "The flexibility of bones makes the chest flexible in children."
+    ],
+    "evidence_relations": [
+      "(chest,is made up of,ribs, spine, shoulder-blades, and collar-bones)",
+      "(spine,is made of,bones)",
+      "(bones,bend easily in,children)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-8cc0478d",
+    "source": "Novel-25646",
+    "question": "Explain how the need for blood by the brain is supported by the heart and the chest’s structure.",
+    "answer": "The brain needs blood; blood is carried to the heart; the heart is made of muscles; muscles move the chest; and the chest is made up of ribs, spine, shoulder-blades, and collar-bones.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The brain needs blood.",
+      "Blood is carried to the heart.",
+      "The heart is made of muscles.",
+      "Muscles move the chest.",
+      "The chest is made up of ribs.",
+      "The chest is made up of the spine.",
+      "The chest is made up of shoulder-blades.",
+      "The chest is made up of collar-bones."
+    ],
+    "evidence_relations": [
+      "(brain,needs,blood)",
+      "(blood,is carried to the heart,heart)",
+      "(heart,is made of,muscles)",
+      "(muscles,move,chest)",
+      "(chest,is made up of,ribs, spine, shoulder-blades, and collar-bones)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-1f8fc3b0",
+    "source": "Novel-25646",
+    "question": "In the CHILD'S HEALTH PRIMER, what specific effects of alcohol on various parts of the human body are described, such as how alcohol poisons the blood, puts the nerves to sleep, harms the muscles and stomach, and impairs the brain's ability to think clearly?",
+    "answer": "Alcohol poisons the blood, puts the nerves to sleep, harms the muscles and stomach, and impairs the brain's ability to think well.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Alcohol poisons the blood.",
+      "Alcohol puts the nerves to sleep.",
+      "Alcohol harms the muscles.",
+      "Alcohol harms the stomach.",
+      "Alcohol impairs the brain's ability to think clearly."
+    ],
+    "evidence_relations": [
+      "(blood,is poisoned by,alcohol).",
+      "(nerves,are put to sleep by,alcohol).",
+      "(muscle,is harmed by,alcohol).",
+      "(stomach,is hurt by,alcohol).",
+      "(brain,can not think well with,alcohol)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-4a723f3f",
+    "source": "Novel-25646",
+    "question": "According to the introductory and publication information in the CHILD'S HEALTH PRIMER, what is its intended purpose, what subjects does it cover, and who were the main individuals and organization involved in its production and publication?",
+    "answer": "The CHILD'S HEALTH PRIMER is for primary grades and classes, teaches anatomy, physiology, and hygiene, was produced by Emmy, Stephen Hope, Joseph Cooper, and the Online Distributed Proofreading Team, and published by A. S. BARNES & COMPANY.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER is for primary grades and classes.",
+      "The CHILD'S HEALTH PRIMER teaches anatomy.",
+      "The CHILD'S HEALTH PRIMER teaches physiology.",
+      "The CHILD'S HEALTH PRIMER teaches hygiene.",
+      "The CHILD'S HEALTH PRIMER was produced by Emmy.",
+      "The CHILD'S HEALTH PRIMER was produced by Stephen Hope.",
+      "The CHILD'S HEALTH PRIMER was produced by Joseph Cooper.",
+      "The CHILD'S HEALTH PRIMER was produced by the Online Distributed Proofreading Team.",
+      "The CHILD'S HEALTH PRIMER was published by A. S. BARNES & COMPANY."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY GRADES).",
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY CLASSES).",
+      "(CHILD'S HEALTH PRIMER,teaches,ANATOMY).",
+      "(CHILD'S HEALTH PRIMER,teaches,PHYSIOLOGY).",
+      "(CHILD'S HEALTH PRIMER,teaches,HYGIENE).",
+      "(Emmy,produced,CHILD'S HEALTH PRIMER).",
+      "(Stephen Hope,produced,CHILD'S HEALTH PRIMER).",
+      "(Joseph Cooper,produced,CHILD'S HEALTH PRIMER).",
+      "(Online Distributed Proofreading Team,produced,CHILD'S HEALTH PRIMER).",
+      "(A. S. BARNES & COMPANY,published,CHILD'S HEALTH PRIMER)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-7544e6ca",
+    "source": "Novel-25646",
+    "question": "In the context of the CHILD'S HEALTH PRIMER, what are identified as the main structural and functional components of the human body—such as the senses, lungs, skin, heart, and organs—and what essential need is emphasized for maintaining the body's health?",
+    "answer": "The main components of the human body include the senses, lungs, skin, heart, and organs. The body needs food.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The main components of the human body include the senses.",
+      "The main components of the human body include the lungs.",
+      "The main components of the human body include the skin.",
+      "The main components of the human body include the heart.",
+      "The main components of the human body include the organs.",
+      "The body needs food."
+    ],
+    "evidence_relations": [
+      "(SENSES,are part of,BODY).",
+      "(LUNGS,is part of,BODY).",
+      "(SKIN,is part of,BODY).",
+      "(HEART,is part of,BODY).",
+      "(ORGANS,are part of,BODY).",
+      "(BODY,needs,FOOD)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c84d2076",
+    "source": "Novel-25646",
+    "question": "Based on the explanations in the CHILD'S HEALTH PRIMER, how do narcotics, stimulants, and alcoholic drinks each affect the human system as discussed in the text?",
+    "answer": "Narcotics, stimulants, and alcoholic drinks affect the human system.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Narcotics affect the human system.",
+      "Stimulants affect the human system.",
+      "Alcoholic drinks affect the human system."
+    ],
+    "evidence_relations": [
+      "(NARCOTICS,affect,HUMAN SYSTEM).",
+      "(STIMULANTS,affect,HUMAN SYSTEM).",
+      "(ALCOHOLIC DRINKS,affect,HUMAN SYSTEM)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-1d670708",
+    "source": "Novel-25646",
+    "question": "According to the descriptions in the CHILD'S HEALTH PRIMER, what are the respective roles and functions of veins and the heart in circulating blood throughout the human body?",
+    "answer": "Veins carry blood, and the heart pumps blood.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Veins carry blood.",
+      "The heart pumps blood."
+    ],
+    "evidence_relations": [
+      "(veins,carry,blood).",
+      "(blood,is pumped out by,heart).",
+      "(blood,is pumped by,heart)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0a568c78",
+    "source": "Novel-25646",
+    "question": "In the CHILD'S HEALTH PRIMER, what are the specific harmful effects of alcohol on the human body as detailed in the text, such as its impact on muscles, the brain, and the blood?",
+    "answer": "Alcohol harms muscles, injures the brain, and injures the blood.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Alcohol harms muscles.",
+      "Alcohol injures the brain.",
+      "Alcohol injures the blood."
+    ],
+    "evidence_relations": [
+      "(alcohol,harms,muscles).",
+      "(alcohol,injures,brain).",
+      "(alcohol,injures,blood)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0a7d95fc",
+    "source": "Novel-25646",
+    "question": "As presented in the CHILD'S HEALTH PRIMER, what negative effects does tobacco have on the human body, especially regarding its impact on the nerves in men, the mind and manners of boys, and its general unsuitability for men?",
+    "answer": "Tobacco puts nerves to sleep in men, affects the mind and manners in boys, and is not good for men.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Tobacco puts nerves to sleep in men.",
+      "Tobacco affects the mind and manners in boys.",
+      "Tobacco is not good for men."
+    ],
+    "evidence_relations": [
+      "(tobacco,puts nerves to sleep,man).",
+      "(tobacco,affects the mind and manners,boy).",
+      "(tobacco,is not good for,men)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-44ff9038",
+    "source": "Novel-25646",
+    "question": "What is the stated purpose and educational significance of the CHILD'S HEALTH PRIMER according to its description in the text, including its intended audience, subject matter, and publisher?",
+    "answer": "The CHILD'S HEALTH PRIMER is for primary grades, teaches anatomy, physiology, and hygiene, and was published by A. S. BARNES & COMPANY.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The CHILD'S HEALTH PRIMER is for primary grades.",
+      "The CHILD'S HEALTH PRIMER teaches anatomy.",
+      "The CHILD'S HEALTH PRIMER teaches physiology.",
+      "The CHILD'S HEALTH PRIMER teaches hygiene.",
+      "The CHILD'S HEALTH PRIMER was published by A. S. BARNES & COMPANY."
+    ],
+    "evidence_relations": [
+      "(CHILD'S HEALTH PRIMER,is for,PRIMARY GRADES).",
+      "(CHILD'S HEALTH PRIMER,teaches,ANATOMY).",
+      "(CHILD'S HEALTH PRIMER,teaches,PHYSIOLOGY).",
+      "(CHILD'S HEALTH PRIMER,teaches,HYGIENE).",
+      "(A. S. BARNES & COMPANY,published,CHILD'S HEALTH PRIMER)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-b55db5c0",
+    "source": "Novel-25646",
+    "question": "According to the CHILD'S HEALTH PRIMER, how do the lungs function within the human body, including their roles in taking in air, breathing out air, and purifying the blood?",
+    "answer": "The lungs take in air, breathe it out, and make blood pure.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The lungs take in air.",
+      "The lungs breathe out air.",
+      "The lungs make blood pure."
+    ],
+    "evidence_relations": [
+      "(lungs,take in,air).",
+      "(air,is breathed out by,lungs).",
+      "(lungs,make blood pure)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-024ef7a1",
+    "source": "Novel-25646",
+    "question": "In the sections of the CHILD'S HEALTH PRIMER describing human anatomy, what are the structural components that make up the chest, and which organs are located within the chest according to the text?",
+    "answer": "The chest is made up of ribs, shoulder-blades, collar-bones, and the spine, and it houses the heart and lungs.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The chest is made up of ribs.",
+      "The chest is made up of shoulder-blades.",
+      "The chest is made up of collar-bones.",
+      "The chest is made up of the spine.",
+      "The chest houses the heart.",
+      "The chest houses the lungs."
+    ],
+    "evidence_relations": [
+      "(chest,is made up of,ribs).",
+      "(chest,is made up of,shoulder-blades).",
+      "(chest,is made up of,collar-bones).",
+      "(chest,is made up of,spine).",
+      "(heart,is located in,chest).",
+      "(lungs,are located in,chest)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c0c6b4fb",
+    "source": "Novel-25646",
+    "question": "How does the CHILD'S HEALTH PRIMER describe the relationship between the spine, spinal cord, and nerves, specifically regarding the location and protection of the spinal cord and the role of nerves in connecting the brain to the rest of the body?",
+    "answer": "The spinal cord lies within and is protected by the spine, and nerves connect the brain to the rest of the body through the spinal cord.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The spinal cord lies within the spine.",
+      "The spinal cord is protected by the spine.",
+      "Nerves connect the brain to the rest of the body.",
+      "Nerves connect the brain to the body through the spinal cord."
+    ],
+    "evidence_relations": [
+      "(spinal cord,lies in,spine).",
+      "(nerves,connect,brain).",
+      "(spine,protects,spinal cord)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3cd90d08",
+    "source": "Novel-25646",
+    "question": "In the context of digestion as explained in the CHILD'S HEALTH PRIMER, what is the role of the stomach in preparing food for the body, including the production of gastric juice and the process by which the stomach works over the food?",
+    "answer": "The stomach prepares food for digestion by producing gastric juice and working the food over.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The stomach prepares food for digestion.",
+      "The stomach produces gastric juice.",
+      "The stomach works the food over."
+    ],
+    "evidence_relations": [
+      "(stomach,prepares,food).",
+      "(gastric juice,is produced by,stomach).",
+      "(stomach,works it over,food)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-324127d5",
+    "source": "Novel-25646",
+    "question": "According to the text's discussion of boys and their health, how do boys' actions—such as looking at the sun—and environmental factors like sunlight potentially harm their eyes, and in what ways can boys themselves cause damage to their vision?",
+    "answer": "Boys are looked at in relation to the sun, which can hurt eyes, and boys can also harm eyes.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Boys are looked at in relation to the sun.",
+      "Looking at the sun can hurt boys' eyes.",
+      "Boys can harm their own eyes."
+    ],
+    "evidence_relations": [
+      "(boys,looked at,sun).",
+      "(sun,can hurt,eyes).",
+      "(boys,can harm,eyes)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c5054385",
+    "source": "Novel-25646",
+    "question": "How does the narrative describe the impact of alcohol—produced from sugar and classified as a narcotic like opium—on various body systems, particularly addressing its harmful effects on the stomach and its role in converting muscle tissue to fat?",
+    "answer": "Alcohol is produced from sugar, is a narcotic like opium, can hurt the stomach, and puts fat into muscles.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Alcohol is produced from sugar.",
+      "Alcohol is classified as a narcotic like opium.",
+      "Alcohol can hurt the stomach.",
+      "Alcohol puts fat into muscles."
+    ],
+    "evidence_relations": [
+      "(sugar, is changed into, alcohol)",
+      "(alcohol, is a narcotic, opium)",
+      "(stomach, is hurt by, alcohol)",
+      "(alcohol, puts fat into, muscles)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-69e1fcfe",
+    "source": "Novel-25646",
+    "question": "In the context of the book's explanation of bodily functions, how are the roles of nerves, muscles, and the brain interconnected—specifically regarding how nerves signal muscles to move, the brain's function as the thinking organ, and the necessity of blood for proper brain activity?",
+    "answer": "Muscles know when to move because of nerves, the brain is the part that thinks, and the brain needs blood.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Nerves signal muscles to move.",
+      "The brain is the part that thinks.",
+      "The brain needs blood for proper activity."
+    ],
+    "evidence_relations": [
+      "(muscles, know when to move, nerves)",
+      "(brain, is the part that, thinks)",
+      "(brain, needs, blood)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-575f0097",
+    "source": "Novel-25646",
+    "question": "As described in the text's overview of digestion, what is the process by which the body uses food, including how food is mixed with gastric juice produced by the stomach, and how does the narrative address the vulnerability of the stomach to harm from alcohol?",
+    "answer": "The body needs food; food is mixed with gastric juice produced by the stomach.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The body needs food.",
+      "Food is mixed with gastric juice produced by the stomach."
+    ],
+    "evidence_relations": [
+      "(body, needs, food)",
+      "(food, is mixed with, gastric juice)",
+      "(gastric juice, is produced by, stomach)",
+      "(stomach, is hurt by, alcohol)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-40f82ea3",
+    "source": "Novel-25646",
+    "question": "Within the narrative's discussion of nutrition and substances, what is the relationship between candy and sugar, and how is sugar ultimately transformed into alcohol according to the text?",
+    "answer": "Candy contains sugar, and sugar is changed into alcohol.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Candy contains sugar.",
+      "Sugar is changed into alcohol."
+    ],
+    "evidence_relations": [
+      "(candy,contains,sugar).",
+      "(sugar,is changed into,alcohol)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0b7bf1b5",
+    "source": "Novel-25646",
+    "question": "How does the text describe the composition and function of the heart, particularly noting that the heart is made of muscles and is responsible for pumping blood into the lungs?",
+    "answer": "The heart is made of muscles and pumps the blood into the lungs.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The heart is made of muscles.",
+      "The heart pumps blood into the lungs."
+    ],
+    "evidence_relations": [
+      "(heart, is made of, muscles)",
+      "(heart, pumps the blood into, lungs)"
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3febb4cd",
+    "source": "Novel-25646",
+    "question": "In the narrative's exploration of skeletal structure and childhood development, how is the spine described in terms of its composition, and what characteristics of children's bones and growth—such as the ease with which bones bend and the tendency for children to outgrow their shoes—are highlighted?",
+    "answer": "The spine is made of bones; bones bend easily in children, who are always out-growing shoes.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The spine is made of bones.",
+      "Bones bend easily in children.",
+      "Children tend to outgrow their shoes."
+    ],
+    "evidence_relations": [
+      "(spine,is made of,bones).",
+      "(bones,bend easily in,children).",
+      "(children,are always out-growing,shoes)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-c8417f74",
+    "source": "Novel-25646",
+    "question": "Based on the text's account of physiological processes, what is the multi-step progression from the body's need for food, through its delivery to the brain and heart via the blood, to the heart pumping blood into the lungs?",
+    "answer": "The body needs food; food is needed by the brain; the brain needs blood; blood carries food to the heart; the heart pumps blood into the lungs.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The body needs food.",
+      "The brain needs food.",
+      "The brain needs blood.",
+      "Blood carries food to the heart.",
+      "The heart pumps blood into the lungs."
+    ],
+    "evidence_relations": [
+      "(body, needs, food).",
+      "(food, is needed by, brain).",
+      "(brain, needs, blood).",
+      "(blood, carries food to, heart).",
+      "(heart, pumps blood into, lungs)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-3ab14f58",
+    "source": "Novel-25646",
+    "question": "How does the text establish the sequence of effects in which sugar is transformed into alcohol, alcohol is classified as a narcotic similar to tobacco, and this alcohol subsequently causes harm to the stomach and contributes to the accumulation of fat in muscles?",
+    "answer": "Sugar is changed into alcohol, which is a narcotic like tobacco, can hurt the stomach, and puts fat into muscles.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Sugar is changed into alcohol.",
+      "Alcohol is classified as a narcotic like tobacco.",
+      "Alcohol can hurt the stomach.",
+      "Alcohol contributes to the accumulation of fat in muscles."
+    ],
+    "evidence_relations": [
+      "(sugar, is changed into, alcohol).",
+      "(alcohol, is a narcotic like, tobacco).",
+      "(stomach, is hurt by, alcohol).",
+      "(alcohol, puts fat into, muscles)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-fbc24d80",
+    "source": "Novel-25646",
+    "question": "Imagine you are blood flowing through the body. Write about your journey and the organs you visit.",
+    "answer": "Today, I started my journey carrying nutrients from the food that the body needs. I made my way to the heart, which pumped me out into the lungs so I could pick up fresh air. Then, I traveled back to the brain, which needs me to keep thinking. Along the way, I passed through muscles and spine, helping every part do its job.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Blood carries nutrients from food that the body needs.",
+      "Blood travels to the heart.",
+      "The heart pumps blood into the lungs.",
+      "Blood picks up fresh air in the lungs.",
+      "Blood travels back to the brain.",
+      "The brain needs blood to keep thinking.",
+      "Blood passes through muscles and spine."
+    ],
+    "evidence_relations": [
+      "(body, needs, food).",
+      "(blood, carries it to the heart, heart).",
+      "(heart, pumps it out with the blood into the lungs, lungs).",
+      "(lungs, are located in, chest).",
+      "(brain, needs, blood)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-0c5272d1",
+    "source": "Novel-25646",
+    "question": "Write a news article about how the body’s organs work together to keep a person healthy.",
+    "answer": "Science News — The human body relies on a coordinated system of organs to maintain health. Food is essential for the body and is needed by the brain. The stomach produces gastric juice to digest food, while blood carries nutrients to the heart. The heart, made of muscles, pumps blood to the lungs, which are located in the chest. Nerves help muscles know when to move, and bones give structure through the spine. This teamwork keeps the body functioning properly.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "The human body relies on a coordinated system of organs to maintain health.",
+      "Food is essential for the body.",
+      "The brain needs food.",
+      "The stomach produces gastric juice to digest food.",
+      "Blood carries nutrients to the heart.",
+      "The heart is made of muscles.",
+      "The heart pumps blood to the lungs.",
+      "The lungs are located in the chest.",
+      "Nerves help muscles know when to move.",
+      "Bones give structure through the spine."
+    ],
+    "evidence_relations": [
+      "(body, needs, food).",
+      "(food, is needed by, brain).",
+      "(gastric juice, is produced by, stomach).",
+      "(blood, carries it to the heart, heart).",
+      "(heart, is made of, muscles).",
+      "(heart, pumps it out with the blood into the lungs, lungs).",
+      "(lungs, are located in, chest).",
+      "(chest, is made up of, spine).",
+      "(spine, is made of, bones).",
+      "(muscles, know when to move, nerves)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-fe4d939e",
+    "source": "Novel-25646",
+    "question": "Rewrite the process of eating candy and its effects on the body as a newspaper article warning parents.",
+    "answer": "Parent Alert — Studies have shown that candy, a favorite among children, contains sugar. Sugar can be changed into alcohol and gas in fruit juice during fermentation. Alcohol can hurt the stomach and add fat to muscles. Experts recommend limiting candy intake and encouraging healthier choices to protect children's health.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Candy contains sugar.",
+      "Sugar can be changed into alcohol during fermentation.",
+      "Alcohol can hurt the stomach.",
+      "Alcohol can add fat to muscles.",
+      "Experts recommend limiting candy intake."
+    ],
+    "evidence_relations": [
+      "(children, like, candy).",
+      "(candy, contains, sugar).",
+      "(sugar, is changed into, alcohol and gas in fruit juice during fermentation).",
+      "(stomach, is hurt by, alcohol).",
+      "(alcohol, puts fat into, muscles)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-5242d398",
+    "source": "Novel-25646",
+    "question": "Imagine you are the spine. Write a diary entry about how you help the body move and grow, especially in children.",
+    "answer": "Dear Diary, As the spine, I form the backbone of the chest and keep everything upright. I'm made of bones, and in children, those bones bend easily as they grow. I work closely with muscles and help support the lungs and heart inside the chest, which is made up of the spine, ribs, shoulder-blades, and collar-bones. It's a big responsibility, but I like helping children grow tall and strong!",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "The spine forms the backbone of the chest.",
+      "The spine keeps everything upright.",
+      "The spine is made of bones.",
+      "Bones in children bend easily as they grow.",
+      "The spine works closely with muscles.",
+      "The spine helps support the lungs and heart.",
+      "The chest is made up of the spine, ribs, shoulder-blades, and collar-bones."
+    ],
+    "evidence_relations": [
+      "(spine, is made of, bones).",
+      "(bones, bend easily in, children).",
+      "(chest, is made up of, spine, ribs, shoulder-blades, and collar-bones).",
+      "(lungs, are located in, chest).",
+      "(heart, is made of, muscles)."
+    ]
+  },
+  {
+    "uid": "Novel-25646::Novel-fb2edc8f",
+    "source": "Novel-25646",
+    "question": "Write a news report about the dangers of alcohol and tobacco for young people.",
+    "answer": "Health News — Medical professionals warn that alcohol and tobacco pose significant risks to young people. Alcohol, which can be produced from sugar, hurts the stomach and puts fat into muscles. Tobacco is classified as a narcotic like alcohol and is considered especially harmful for boys, deadening the nerves of men and impacting overall health.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Alcohol poses significant risks to young people.",
+      "Alcohol can be produced from sugar.",
+      "Alcohol can hurt the stomach.",
+      "Alcohol can put fat into muscles.",
+      "Tobacco is classified as a narcotic like alcohol.",
+      "Tobacco is considered especially harmful for boys.",
+      "Tobacco deadens the nerves of men.",
+      "Tobacco impacts overall health."
+    ],
+    "evidence_relations": [
+      "(alcohol, is a narcotic like, tobacco).",
+      "(tobacco, is worse for, boys).",
+      "(tobacco, deadens the nerves of, man).",
+      "(sugar, is changed into, alcohol).",
+      "(stomach, is hurt by, alcohol).",
+      "(alcohol, puts fat into, muscles)."
+    ]
+  }
+]
