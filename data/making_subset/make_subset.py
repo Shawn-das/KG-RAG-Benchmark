@@ -18,9 +18,9 @@ from pathlib import Path
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "data" / "processed").is_dir())  # works from any folder
 PROCESSED, RAW = ROOT / "data" / "processed", ROOT / "data" / "raw"
 OUT = ROOT / "data" / "clean"  # rename the output folder here
-IDS = ["Novel-25646", "Novel-4128", "Novel-47558"]
-EXPECTED = {"Novel-25646": 104, "Novel-4128": 72, "Novel-47558": 108}  # questions per document, before any drop
-DUPLICATE_IDS = {"Novel-55f0c0e2"}  # one question id that is used in two documents
+IDS = ["Novel-25646", "Novel-40700", "Novel-47558"]  # Novel-4128 was replaced: indexing it kept hanging
+EXPECTED = {"Novel-25646": 104, "Novel-40700": 102, "Novel-47558": 108}  # questions per document, before any drop
+DUPLICATE_IDS = {"Novel-55f0c0e2"}  # one question id used in two documents of processed/ (Novel-4128 and Novel-47558)
 STOP = set("that with from this were have what which their about into".split())
 
 
@@ -73,7 +73,7 @@ def show(a, b, w=48):
 
 def resolve_duplicates(questions):
     """Two records share an id: keep the one whose evidence fits its question, drop the other.
-    If neither (or both) fits, drop both. Returns {uid: reason}."""
+    If neither (or both) fits, drop both. Returns {uid: reason} for the records that are dropped."""
     count = Counter(q["uid"].split("::", 1)[1] for q in questions)
     found = {i for i, n in count.items() if n > 1}
     check("the duplicated ids are exactly the expected ones", found == DUPLICATE_IDS, f"found {sorted(found)}")
@@ -93,7 +93,7 @@ def resolve_duplicates(questions):
                 dropped[q["uid"]] = (f"duplicate id {dup}; its evidence does not match its own question/answer "
                                      f"(only {fits(q):.0%} of the evidence words appear in them); "
                                      f"{good[0]['uid']} fits ({fits(good[0]):.0%}) and was kept")
-    return dropped
+    return {u: r for u, r in dropped.items() if u.split("::")[0] in IDS}  # only the ones that matter for the selected documents
 
 
 # ---------- checks shared by build and --verify ----------
@@ -148,7 +148,7 @@ def build():
     check_against_raw(docs, questions)
 
     print("\n3. Duplicate question ids")
-    dropped = resolve_duplicates(questions)
+    dropped = resolve_duplicates(src_questions)  # looked up in all of processed/, the other copy may be in a document we no longer use
     kept = [q for q in questions if q["uid"] not in dropped]
 
     print("\n4. Check, write, check again")

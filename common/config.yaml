@@ -40,7 +40,7 @@ data:
   questions_file: "data/clean/questions.json"
   documents:                         # indexed in this order
     - "Novel-25646"
-    - "Novel-4128"
+    - "Novel-40700"
     - "Novel-47558"
   question_limit: null               # all questions of each document
 

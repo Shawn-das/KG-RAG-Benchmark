@@ -1633,1089 +1633,1561 @@
     ]
   },
   {
-    "uid": "Novel-4128::Novel-6580dc7a",
-    "source": "Novel-4128",
-    "question": "During the events described in Samuel Pepys's diary, who was the lady that dined with him, as recorded in his daily account?",
-    "answer": "The Lady",
+    "uid": "Novel-40700::Novel-8ee2e2c7",
+    "source": "Novel-40700",
+    "question": "During the events at the Deanery, what specific item does THE DEAN put on, as part of his preparation to visit the stable?",
+    "answer": "THE DEAN puts on the coat.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The lady that dined with Samuel Pepys is referred to as 'The Lady'."
+      "THE DEAN puts on the coat."
     ],
     "evidence_relations": [
-      "(Lady,dined with,Samuel Pepys)"
+      "(THE DEAN,puts on,the coat)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-9a0c1ed4",
-    "source": "Novel-4128",
-    "question": "According to one entry in Samuel Pepys's diary, which individual did Pepys pay a visit to during his daily activities?",
-    "answer": "Greatorex",
+    "uid": "Novel-40700::Novel-459e0a03",
+    "source": "Novel-40700",
+    "question": "Throughout the play 'Dandy Dick', by what other names is THE DEAN, who is also referred to as Augustin and Gus, known by the characters?",
+    "answer": "THE DEAN is also known as Augustin and Gus.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys paid a visit to an individual named Greatorex."
+      "THE DEAN is also known as Augustin.",
+      "THE DEAN is also known as Gus."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,visited,Greatorex)"
+      "(THE DEAN,is also known as,Augustin)",
+      "(Augustin,is also known as,Gus)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-0cac50ed",
-    "source": "Novel-4128",
-    "question": "In Samuel Pepys's diary, with whom did Pepys have a conversation during the course of his recorded events?",
-    "answer": "Tom",
+    "uid": "Novel-40700::Novel-393eabb5",
+    "source": "Novel-40700",
+    "question": "In the Deanery, who inquires about THE DEAN's well-being, demonstrating concern for his health during their visit?",
+    "answer": "Major Tarver asks after THE DEAN.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys had a conversation with an individual named Tom."
+      "Major Tarver asks after THE DEAN."
     ],
     "evidence_relations": [
-      "(Tom,had talk with,Samuel Pepys)"
+      "(Major Tarver,asks after,THE DEAN)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-eefdc433",
-    "source": "Novel-4128",
-    "question": "How did the Lady treat Samuel Pepys when he visited her at the Wardrobe, as detailed in his diary account?",
-    "answer": "Kindly",
+    "uid": "Novel-40700::Novel-70d75840",
+    "source": "Novel-40700",
+    "question": "Where does THE DEAN place the medicine chest when he is preparing a remedy for Dandy Dick in the Deanery?",
+    "answer": "THE DEAN places the medicine chest on the table.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Lady treated Samuel Pepys kindly when he visited her at the Wardrobe."
+      "THE DEAN places the medicine chest on the table."
     ],
     "evidence_relations": [
-      "(Lady,treated me kindly at,Wardrobe)"
+      "(THE DEAN,places the medicine chest on,the table)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-6ded047c",
-    "source": "Novel-4128",
-    "question": "For which individuals did Mr. Pepys prepare a special collation, as noted in his diary record of hospitality?",
-    "answer": "Sir Williams",
+    "uid": "Novel-40700::Novel-99a81ca9",
+    "source": "Novel-40700",
+    "question": "Who is responsible for locking up the Deanery after the events of the evening, ensuring the security of the household?",
+    "answer": "BLORE locks up THE DEANERY.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Pepys prepared a special collation for Sir Williams."
+      "BLORE locks up THE DEANERY."
     ],
     "evidence_relations": [
-      "(Mr. Pepys,had a collation for,Sir Williams)"
+      "(BLORE,locks up,THE DEANERY)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-38953b85",
-    "source": "Novel-4128",
-    "question": "To which location did Samuel Pepys travel during the events recorded in his diary, specifically as part of his official duties?",
-    "answer": "Deptford",
+    "uid": "Novel-40700::Novel-4811934e",
+    "source": "Novel-40700",
+    "question": "What does THE DEAN recall about his earlier life at Oxford, reflecting on the 'old half-forgotten time' during the play?",
+    "answer": "THE DEAN remembers the old half-forgotten time at Oxford.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys traveled to Deptford during the events recorded in his diary.",
-      "Samuel Pepys traveled to Deptford as part of his official duties."
+      "THE DEAN remembers the old half-forgotten time at Oxford."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,went to,Deptford)"
+      "(THE DEAN,remembers the old half-forgotten time,Oxford)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-4dc9127d",
-    "source": "Novel-4128",
-    "question": "During a social occasion described in Samuel Pepys's diary, who was the companion that shared a drink with him?",
-    "answer": "Sir W. Pen",
+    "uid": "Novel-40700::Novel-81e86b6a",
+    "source": "Novel-40700",
+    "question": "During the course of the play, who joins SHEBA, particularly in scenes involving youthful excitement and social events?",
+    "answer": "DARBEY joins SHEBA.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Sir W. Pen shared a drink with Samuel Pepys during a social occasion described in his diary."
+      "DARBEY joins SHEBA."
     ],
     "evidence_relations": [
-      "(Sir W. Pen,had drink with,Samuel Pepys)"
+      "(DARBEY,joins,SHEBA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-54b3e97f",
-    "source": "Novel-4128",
-    "question": "According to the diary, which individual drank with Mr. Pepys during one of his social encounters?",
-    "answer": "Mr. Starling",
+    "uid": "Novel-40700::Novel-ed54bccb",
+    "source": "Novel-40700",
+    "question": "Which character owns the horse Dandy Dick, whose fate is central to the events surrounding the St. Marvells races?",
+    "answer": "Dandy Dick is owned by GEORGIANA.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Starling drank with Mr. Pepys during one of his social encounters."
+      "Dandy Dick is owned by GEORGIANA."
     ],
     "evidence_relations": [
-      "(Mr. Starling,drank with,Mr. Pepys)"
+      "(Dandy Dick,is owned by,GEORGIANA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-142025a5",
-    "source": "Novel-4128",
-    "question": "During the diplomatic events noted in Samuel Pepys's diary, which foreign representative took leave of the King?",
-    "answer": "Portuguese Embassador",
+    "uid": "Novel-40700::Novel-2432d7b4",
+    "source": "Novel-40700",
+    "question": "Who enters the scene together with GEORGIANA, highlighting their close association during their arrival at the Deanery?",
+    "answer": "SALOME enters with GEORGIANA.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Portuguese Embassador took leave of the King during the diplomatic events noted in Samuel Pepys's diary."
+      "SALOME enters with GEORGIANA."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King)"
+      "(SALOME,enter with,GEORGIANA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-0b0c4cf9",
-    "source": "Novel-4128",
-    "question": "In the narrative of Samuel Pepys's diary, with whom was my Lord angry during the preparations for a voyage?",
-    "answer": "W. Howe",
+    "uid": "Novel-40700::Novel-67b8e0a9",
+    "source": "Novel-40700",
+    "question": "Who takes THE DEAN into custody or possession, particularly during the misunderstanding at the police station?",
+    "answer": "NOAH takes THE DEAN.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "My Lord was angry with W. Howe during the preparations for a voyage."
+      "NOAH takes THE DEAN."
     ],
     "evidence_relations": [
-      "(my Lord,was angry with,W. Howe)"
+      "(NOAH,take,THE DEAN)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-712b02a6",
-    "source": "Novel-4128",
-    "question": "Whom did my Lord issue orders to during the organizational matters described in Samuel Pepys's diary?",
-    "answer": "Mr. Creed",
+    "uid": "Novel-40700::Novel-17badae3",
+    "source": "Novel-40700",
+    "question": "During an encounter in the Deanery, who is startled by the unexpected presence of SALOME?",
+    "answer": "Major Tarver is startled by SALOME.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "My Lord issued orders to Mr. Creed during the organizational matters described in Samuel Pepys's diary."
+      "Major Tarver is startled by SALOME."
     ],
     "evidence_relations": [
-      "(my Lord,ordered,Mr. Creed)"
+      "(Major Tarver,is startled by,SALOME)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-daac4d33",
-    "source": "Novel-4128",
-    "question": "On the occasion described in Samuel Pepys's diary, with whom did Samuel Pepys share a meal?",
-    "answer": "Samuel Pepys dined with Lady.",
+    "uid": "Novel-40700::Novel-1a736b11",
+    "source": "Novel-40700",
+    "question": "Who contributed financially to the Restoration Fund for the Minster Spire, demonstrating civic responsibility in the play?",
+    "answer": "Dr. Jedd subscribed to the Restoration Fund.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys dined with a Lady on the occasion described in his diary."
+      "Dr. Jedd subscribed to the Restoration Fund."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,dined with,Lady)"
+      "(Dr. Jedd,subscribed to,Restoration Fund)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-e31f34b7",
-    "source": "Novel-4128",
-    "question": "According to Samuel Pepys's diary, who was the person with whom Pepys had a significant conversation during his daily events?",
-    "answer": "Samuel Pepys had a talk with Tom.",
+    "uid": "Novel-40700::Novel-d8149b81",
+    "source": "Novel-40700",
+    "question": "Which character is depicted as being so devoted to SHEBA that he claims he would die for her during the unfolding events?",
+    "answer": "Nugent Darbey would die for SHEBA.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys had a talk with Tom during his daily events."
+      "Nugent Darbey would die for SHEBA."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,had talk with,Tom)"
+      "(Nugent Darbey,would die for,SHEBA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-bff01916",
-    "source": "Novel-4128",
-    "question": "During the time chronicled in the diary, what item did Mr. Holden send, as mentioned in his interaction with Samuel Pepys?",
-    "answer": "Mr. Holden sent Bever.",
+    "uid": "Novel-40700::Novel-1043deff",
+    "source": "Novel-40700",
+    "question": "Who is the character that wins money at The Races, an event central to the plot's development?",
+    "answer": "SHEBA won money at The Races.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Holden sent Bever as mentioned in his interaction with Samuel Pepys."
+      "SHEBA won money at The Races."
     ],
     "evidence_relations": [
-      "(Mr. Holden,sent,bever)"
+      "(SHEBA,won money at,The Races)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-85d1a489",
-    "source": "Novel-4128",
-    "question": "At which location did the Lady treat Samuel Pepys kindly, as recounted in his diary?",
-    "answer": "Lady treated Samuel Pepys kindly at the Wardrobe.",
+    "uid": "Novel-40700::Novel-cf87aed7",
+    "source": "Novel-40700",
+    "question": "Whom is SALOME shown considering or reflecting upon, especially regarding family dynamics and guidance in the play?",
+    "answer": "SALOME considers Aunt Georgiana.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Lady treated Samuel Pepys kindly at the Wardrobe."
+      "SALOME considers Aunt Georgiana."
     ],
     "evidence_relations": [
-      "(Lady,treated me kindly at,Wardrobe)"
+      "(SALOME,considers,Aunt Georgiana)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-84c4f293",
-    "source": "Novel-4128",
-    "question": "For which guests did Mr. Pepys arrange a special collation during the events described in his diary?",
-    "answer": "Mr. Pepys had a collation for Sir Williams.",
+    "uid": "Novel-40700::Novel-ae9a09e0",
+    "source": "Novel-40700",
+    "question": "During the events at the Deanery, where does BLORE go after being involved in household activities?",
+    "answer": "BLORE goes into the Library.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Pepys arranged a special collation for Sir Williams."
+      "BLORE goes into the Library."
     ],
     "evidence_relations": [
-      "(Mr. Pepys,had a collation for,Sir Williams)"
+      "(BLORE,goes into,Library)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5a7c7b88",
-    "source": "Novel-4128",
-    "question": "To which destination did Samuel Pepys travel in the course of his professional responsibilities, as documented in his diary?",
-    "answer": "Samuel Pepys went to Deptford.",
+    "uid": "Novel-40700::Novel-ba9612df",
+    "source": "Novel-40700",
+    "question": "Who does THE DEAN see during their interaction, particularly in scenes involving social calls at the Deanery?",
+    "answer": "THE DEAN sees Mr. Darbey.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys traveled to Deptford."
+      "THE DEAN sees Mr. Darbey."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,went to,Deptford)"
+      "(THE DEAN,sees,Mr. Darbey)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-1d62116d",
-    "source": "Novel-4128",
-    "question": "Which agreement did Mr. Pepys reach regarding payment to Mr. Goodgroome for singing lessons, as recorded in his diary?",
-    "answer": "Mr. Pepys agreed to give Mr. Goodgroome 20s. entrance and 20s. a month to teach him to sing.",
+    "uid": "Novel-40700::Novel-3e80d395",
+    "source": "Novel-40700",
+    "question": "Who owes a debt to Lewis Isaacs, the costumier, as part of the subplot involving extravagant expenses for the ball?",
+    "answer": "The Dean is debtor to Lewis Isaacs.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Pepys agreed to give Mr. Goodgroome 20s. for entrance.",
-      "Mr. Pepys agreed to give Mr. Goodgroome 20s. a month for singing lessons."
+      "The Dean is debtor to Lewis Isaacs."
     ],
     "evidence_relations": [
-      "(Mr. Pepys,agreed to give Mr. Goodgroome,20s. entrance and 20s. a month to teach him to sing)"
+      "(The Dean,is debtor to,Lewis Isaacs)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5e031204",
-    "source": "Novel-4128",
-    "question": "With whom did Samuel Pepys walk into the City during his daily activities, according to his diary entry?",
-    "answer": "Samuel Pepys walked into the City with Mr. Moore.",
+    "uid": "Novel-40700::Novel-4160eed8",
+    "source": "Novel-40700",
+    "question": "Who took up a man at St. Marvells, performing his duties as a constable during the confusion involving THE DEAN?",
+    "answer": "Noah took up a man at St. Marvells.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys walked into the City with Mr. Moore."
+      "Noah took up a man at St. Marvells."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,walked into City with,Mr. Moore)"
+      "(Noah,took up a man,at St. Marvells)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-0c88cd2e",
-    "source": "Novel-4128",
-    "question": "During a social event described in the diary, who was the person that had a drink with Samuel Pepys?",
-    "answer": "Samuel Pepys had a drink with Sir W. Pen.",
+    "uid": "Novel-40700::Novel-0ce3e959",
+    "source": "Novel-40700",
+    "question": "In which play did John Clayton perform as an actor, taking on a leading role central to its success?",
+    "answer": "John Clayton acted in Dandy Dick.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys had a drink with Sir W. Pen."
+      "John Clayton acted in Dandy Dick."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,had drink with,Sir W. Pen)"
+      "(John Clayton,acted in,Dandy Dick)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-4cb346cb",
-    "source": "Novel-4128",
-    "question": "According to the diary, who shared a drinking occasion with Samuel Pepys?",
-    "answer": "Mr. Starling drank with Samuel Pepys.",
+    "uid": "Novel-40700::Novel-7caf80a1",
+    "source": "Novel-40700",
+    "question": "Who wrote the play 'Dandy Dick', which features the comedic and farcical events at the Deanery?",
+    "answer": "Arthur W. Pinero wrote Dandy Dick.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Starling drank with Samuel Pepys."
+      "Arthur W. Pinero wrote the play 'Dandy Dick'."
     ],
     "evidence_relations": [
-      "(Mr. Starling,drank with,Samuel Pepys)"
+      "(Dandy Dick,was written by,Arthur W. Pinero)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-0a1eb649",
-    "source": "Novel-4128",
-    "question": "During the events described in the diary, who was the individual that I met with during a particular social occasion?",
-    "answer": "Mr. Pickering met with I.",
+    "uid": "Novel-40700::Novel-41491cb3",
+    "source": "Novel-40700",
+    "question": "What is the title of the play authored by Ernest Warren that is performed as a comedietta before 'Dandy Dick'?",
+    "answer": "Ernest Warren wrote The Nettle.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Mr. Pickering met with I."
+      "Ernest Warren wrote the play 'The Nettle'."
     ],
     "evidence_relations": [
-      "(Mr. Pickering,met with,I)"
+      "(Ernest Warren,wrote,The Nettle)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-185686b9",
-    "source": "Novel-4128",
-    "question": "According to the diary's account of diplomatic affairs, which ambassador took leave of the King?",
-    "answer": "The Portuguese Embassador took leave of the King.",
+    "uid": "Novel-40700::Novel-fcbaf737",
+    "source": "Novel-40700",
+    "question": "Who was John Clayton's partner in the joint management of the theatre during the production of 'Dandy Dick'?",
+    "answer": "John Clayton's partner is Arthur Cecil.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Portuguese Embassador took leave of the King."
+      "John Clayton's partner in the joint management of the theatre is Arthur Cecil."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King)"
+      "(John Clayton,partner of,Arthur Cecil)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5d6707ec",
-    "source": "Novel-4128",
-    "question": "In the sequence of events described in the diary, with whom was my Lord angry during the preparations for the fleet's voyage?",
-    "answer": "My Lord was angry with W. Howe.",
+    "uid": "Novel-40700::Novel-6b4b11a7",
+    "source": "Novel-40700",
+    "question": "In which play did Ada Rehan perform, taking on a notable role in an American production?",
+    "answer": "Ada Rehan acted in Dandy Dick.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "My Lord was angry with W. Howe."
+      "Ada Rehan acted in the play 'Dandy Dick'."
     ],
     "evidence_relations": [
-      "(my Lord,was angry with,W. Howe)"
+      "(Ada Rehan,acted in,Dandy Dick)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-d44eb527",
-    "source": "Novel-4128",
-    "question": "In the context of a personal conversation described in the diary, with whom did I, the narrator, have a talk?",
-    "answer": "My Lady talked with I.",
+    "uid": "Novel-40700::Novel-476ca8b6",
+    "source": "Novel-40700",
+    "question": "Where is The Dean afraid to face his children after his misadventures and the risk to his dignity?",
+    "answer": "The Dean is afraid to face his children at the Deanery.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "My Lady talked with I."
+      "The Dean is afraid to face his children at the Deanery."
     ],
     "evidence_relations": [
-      "(my Lady,talked with,I)"
+      "(The Dean,is afraid to face his children,at the Deanery)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-7996c42e",
-    "source": "Novel-4128",
-    "question": "During the preparations for official matters, whom did my Lord give instructions to, according to the diary?",
-    "answer": "My Lord ordered Mr. Creed.",
+    "uid": "Novel-40700::Novel-451efc66",
+    "source": "Novel-40700",
+    "question": "Who mentions John Cox, the author of 'The Horse and its Ailments', in relation to veterinary remedies in the play?",
+    "answer": "The Dean mentions John Cox.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "My Lord ordered Mr. Creed."
+      "The Dean mentions John Cox.",
+      "John Cox is the author of 'The Horse and its Ailments'."
     ],
     "evidence_relations": [
-      "(my Lord,ordered,Mr. Creed)"
+      "(The Dean,mentions,John Cox)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a8f6fa76",
-    "source": "Novel-4128",
-    "question": "On the occasion described in the diary, who were the Ladies Jemimah that I, the narrator, met with during the festivities?",
-    "answer": "Ladies Jemimah met with I.",
+    "uid": "Novel-40700::Novel-fbef0cd8",
+    "source": "Novel-40700",
+    "question": "At which theatre was the original production of 'Dandy Dick' staged, marking its debut performance?",
+    "answer": "Dandy Dick was produced at Court Theatre.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Ladies Jemimah met with I."
+      "'Dandy Dick' was produced at Court Theatre."
     ],
     "evidence_relations": [
-      "(Ladies Jemimah,met with,I)"
+      "(Dandy Dick,was produced at,Court Theatre)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-01c7f97c",
-    "source": "Novel-4128",
-    "question": "During the events recorded in Samuel Pepys's diary, who was the person that dined with him, specifically identified as Tom Pepys?",
-    "answer": "Samuel Pepys had dinner with Tom Pepys.",
+    "uid": "Novel-40700::Novel-adf818a2",
+    "source": "Novel-40700",
+    "question": "In which play did W. H. Denny perform as an actor, contributing to its comic success?",
+    "answer": "Dandy Dick",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys had dinner with Tom Pepys."
+      "W. H. Denny performed as an actor in the play 'Dandy Dick'."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,had dinner with,Tom Pepys)."
+      "(W. H. Denny,acted in,Dandy Dick)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a8bad1cf",
-    "source": "Novel-4128",
-    "question": "At which location did Lady Sandwich treat Samuel Pepys kindly during his visit, as described in his diary?",
-    "answer": "Lady Sandwich treated Samuel Pepys kindly at the Wardrobe.",
+    "uid": "Novel-40700::Novel-218c665a",
+    "source": "Novel-40700",
+    "question": "Where is Hannah, the former Deanery cook and now constable's wife, located during the events of the play?",
+    "answer": "St. Marvells",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Lady Sandwich treated Samuel Pepys kindly.",
-      "Lady Sandwich treated Samuel Pepys kindly at the Wardrobe."
+      "Hannah, the former Deanery cook, is located in St. Marvells."
     ],
     "evidence_relations": [
-      "(Lady Sandwich,treated me kindly at,Wardrobe)."
+      "(Hannah,is in,St. Marvells)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-6d2a190d",
-    "source": "Novel-4128",
-    "question": "During the diplomatic interactions noted in Samuel Pepys's diary, which foreign envoy took leave of the King?",
-    "answer": "The Portuguese Embassador took leave of the King.",
+    "uid": "Novel-40700::Novel-0047c320",
+    "source": "Novel-40700",
+    "question": "Who is the character that recognizes The Dean during his imprisonment in the police station, identifying him despite his disguise?",
+    "answer": "Hannah is the character who recognizes The Dean.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Portuguese Embassador took leave of the King."
+      "Hannah is the character who recognizes The Dean during his imprisonment in the police station.",
+      "Hannah identifies The Dean despite his disguise."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King)."
+      "(Hannah,recognizes,The Dean)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5ad931db",
-    "source": "Novel-4128",
-    "question": "To which place did Samuel Pepys travel during the course of his official duties, as documented in his diary?",
-    "answer": "Samuel Pepys went to Deptford.",
+    "uid": "Novel-40700::Novel-84c13f69",
+    "source": "Novel-40700",
+    "question": "Who provides meals for The Dean during his time in custody, drawing upon her past experience as the Deanery cook?",
+    "answer": "Hannah provides meals for The Dean.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys went to Deptford."
+      "Hannah provides meals for The Dean."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,went to,Deptford)."
+      "(Hannah,cooks for,The Dean)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-de0b30b1",
-    "source": "Novel-4128",
-    "question": "During a social gathering described in the diary, who was present with Lady Batten?",
-    "answer": "Sir W. Pen was with Lady Batten.",
+    "uid": "Novel-40700::Novel-dc9df053",
+    "source": "Novel-40700",
+    "question": "To whom does THE DEAN extend his hand during their interaction, specifically in a social gesture of welcome at the Deanery?",
+    "answer": "THE DEAN extends his hand to DARBEY during their interaction.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Sir W. Pen was with Lady Batten."
+      "THE DEAN extends his hand to DARBEY during their interaction."
     ],
     "evidence_relations": [
-      "(Sir W. Pen,was with,Lady Batten)."
+      "(THE DEAN,extends hand to,DARBEY)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a296a86b",
-    "source": "Novel-4128",
-    "question": "According to the diary, whom did Samuel Pepys meet with during his daily affairs?",
-    "answer": "Samuel Pepys met with Mr. Moore.",
+    "uid": "Novel-40700::Novel-4f1779a5",
+    "source": "Novel-40700",
+    "question": "In which play did W. H. Denny perform as an actor, taking on the role of Noah Topping?",
+    "answer": "W. H. Denny performed in the play DANDY DICK.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys met with Mr. Moore."
+      "W. H. Denny performed in the play DANDY DICK.",
+      "W. H. Denny took on the role of Noah Topping."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,met with,Mr. Moore)."
+      "(W. H. Denny,acted in,DANDY DICK)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-8d39da2e",
-    "source": "Novel-4128",
-    "question": "At which venue did Samuel Pepys observe the Duke of York during his attendance at a performance?",
-    "answer": "The Duke of York was at the Opera.",
+    "uid": "Novel-40700::Novel-f0c44705",
+    "source": "Novel-40700",
+    "question": "At what event did SHEBA win money in the story, highlighting her involvement in the excitement of the St. Marvells races?",
+    "answer": "SHEBA won money at The Races.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "The Duke of York was at the Opera."
+      "SHEBA won money at The Races."
     ],
     "evidence_relations": [
-      "(the Duke of York,was at,Opera)."
+      "(SHEBA,won money at,The Races)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a8ee8ba1",
-    "source": "Novel-4128",
-    "question": "Which location did Sir W. Pen visit as described in the diary's account of the day's activities?",
-    "answer": "Sir W. Pen went to Theatre.",
+    "uid": "Novel-40700::Novel-cef34fff",
+    "source": "Novel-40700",
+    "question": "Who is present with DARBEY during the narrative, especially in scenes involving the younger generation at the Deanery?",
+    "answer": "SHEBA is present with DARBEY during the narrative.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Sir W. Pen went to Theatre."
+      "SHEBA is present with DARBEY during the narrative."
     ],
     "evidence_relations": [
-      "(Sir W. Pen,went,Theatre)."
+      "(SHEBA,is with,DARBEY)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-57375967",
-    "source": "Novel-4128",
-    "question": "From whom did Samuel Pepys borrow money to cover his expenses, as noted in his diary entry?",
-    "answer": "Samuel Pepys borrowed money from Sir W. Batten.",
+    "uid": "Novel-40700::Novel-27280ca7",
+    "source": "Novel-40700",
+    "question": "Who proposes to GEORGIANA in the play, initiating a romantic subplot amid the comedic events?",
+    "answer": "SIR TRISTRAM proposes to GEORGIANA.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys borrowed money from Sir W. Batten."
+      "SIR TRISTRAM proposes to GEORGIANA."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,borrowed money from,Sir W. Batten)."
+      "(SIR TRISTRAM, proposes to, GEORGIANA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-97abee55",
-    "source": "Novel-4128",
-    "question": "Which destination did Samuel Pepys go to for entertainment, as recorded in his diary account?",
-    "answer": "Samuel Pepys went to Theatre.",
+    "uid": "Novel-40700::Novel-f907720b",
+    "source": "Novel-40700",
+    "question": "Who is seen accompanying SIR TRISTRAM during the story's key scenes, particularly regarding the management of Dandy Dick?",
+    "answer": "GEORGIANA is seen accompanying SIR TRISTRAM.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys went to the Theatre for entertainment."
+      "GEORGIANA is seen accompanying SIR TRISTRAM."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,went to,Theatre)."
+      "(SIR TRISTRAM, is accompanied by, GEORGIANA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-4cf524cb",
-    "source": "Novel-4128",
-    "question": "During a social event described in Samuel Pepys's diary, with whom did he share a drink?",
-    "answer": "Samuel Pepys drank with Mr. Moore.",
+    "uid": "Novel-40700::Novel-bb057eb6",
+    "source": "Novel-40700",
+    "question": "Which character is accepted by Salome in the narrative, marking a significant development in the romantic plot?",
+    "answer": "Major Tarver is the character accepted by Salome.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys drank with Mr. Moore."
+      "Major Tarver is the character accepted by Salome."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,drank with,Mr. Moore)."
+      "(Major Tarver,is accepted by,Salome)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-17ae12cd",
-    "source": "Novel-4128",
-    "question": "Which theatrical production did Samuel Pepys watch during his leisure time, as described in his diary?",
-    "answer": "Samuel Pepys saw Claracilla.",
+    "uid": "Novel-40700::Novel-ceb6a99b",
+    "source": "Novel-40700",
+    "question": "What is the residence of The Dean in the play, serving as the main setting for much of the action?",
+    "answer": "The Dean's residence is The Deanery.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys saw Claracilla."
+      "The Dean's residence is The Deanery."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,saw,Claracilla)."
+      "(The Dean,lives at,The Deanery)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5175a85e",
-    "source": "Novel-4128",
-    "question": "During his excursions in the City, whom did Samuel Pepys meet according to his diary entry?",
-    "answer": "Samuel Pepys met Mr. Salisbury.",
+    "uid": "Novel-40700::Novel-bc34a6a1",
+    "source": "Novel-40700",
+    "question": "Who is the character that falls against SIR TRISTRAM, reflecting a moment of vulnerability and connection during the play?",
+    "answer": "GEORGIANA is the character who falls against SIR TRISTRAM.",
     "question_type": "Fact Retrieval",
     "evidence": [
-      "Samuel Pepys met Mr. Salisbury."
+      "GEORGIANA is the character who falls against SIR TRISTRAM."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,met,Mr. Salisbury)."
+      "(GEORGIANA,falls against,SIR TRISTRAM)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-68694b91",
-    "source": "Novel-4128",
-    "question": "During his visit to the Wardrobe, how did Lady interact with Samuel Pepys, and what was her manner toward him as described in the narrative?",
-    "answer": "Lady treated Samuel Pepys kindly at the Wardrobe.",
+    "uid": "Novel-40700::Novel-cdce534a",
+    "source": "Novel-40700",
+    "question": "In the context of the Royal Court Theatre during the production history of 'Dandy Dick', what was the professional relationship between Arthur Cecil and John Clayton, and how did their partnership affect the management of the theatre?",
+    "answer": "Arthur Cecil is the partner of John Clayton.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Lady treated Samuel Pepys kindly at the Wardrobe."
+      "Arthur Cecil is the partner of John Clayton."
     ],
     "evidence_relations": [
-      "(Lady,treated Samuel Pepys kindly at,Wardrobe)",
-      "(Samuel Pepys,went to,Wardrobe)"
+      "(Arthur Cecil,partner of,John Clayton)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-b2a64d4a",
-    "source": "Novel-4128",
-    "question": "What specific social engagements did Samuel Pepys take part in, including his walk into the City with Mr. Moore, drinking with Sir W. Pen, and sitting before Mrs. Palmer, that illustrate his active participation in both professional and social circles?",
-    "answer": "Samuel Pepys walked into the City with Mr. Moore, had a drink with Sir W. Pen, and sat before Mrs. Palmer.",
+    "uid": "Novel-40700::Novel-1f7241a3",
+    "source": "Novel-40700",
+    "question": "Who was the author of the play 'Dandy Dick'?",
+    "answer": "'Dandy Dick' was written by Arthur W. Pinero.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "'Dandy Dick' was written by Arthur W. Pinero."
+    ],
+    "evidence_relations": [
+      "(DANDY DICK,was written by,ARTHUR W. PINERO)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-d186c439",
+    "source": "Novel-40700",
+    "question": "At which venue was the play 'Dandy Dick' performed?",
+    "answer": "DANDY DICK was performed at the ROYAL COURT THEATRE.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "'Dandy Dick' was performed at the Royal Court Theatre."
+    ],
+    "evidence_relations": [
+      "(DANDY DICK,performed at,ROYAL COURT THEATRE)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-c650bba8",
+    "source": "Novel-40700",
+    "question": "Within the events of the play 'Dandy Dick', what is the familial relationship between The Dean, who is also known as Augustin Jedd, and his daughter Sheba?",
+    "answer": "The Dean is the father of Sheba.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Samuel Pepys walked into the City with Mr. Moore.",
-      "Samuel Pepys had a drink with Sir W. Pen.",
-      "Samuel Pepys sat before Mrs. Palmer."
+      "The Dean is the father of Sheba."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,walked into City with,Mr. Moore)",
-      "(Sir W. Pen,had drink with,Samuel Pepys)",
-      "(Samuel Pepys,sat before,Mrs. Palmer)"
+      "(The Dean,is father of,Sheba)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-4b359d87",
-    "source": "Novel-4128",
-    "question": "What actions, such as showing ships to Lady Jemimah and Paulina and visiting Deptford, illustrate Samuel Pepys's involvement in naval or maritime matters during his daily activities?",
-    "answer": "Samuel Pepys showed ships to Lady Jemimah and Paulina and went to Deptford.",
+    "uid": "Novel-40700::Novel-50fe4cfa",
+    "source": "Novel-40700",
+    "question": "During the original production of 'Dandy Dick', who were the individuals responsible for managing the Court Theatre, and what roles did Arthur Cecil and John Clayton play in this management?",
+    "answer": "Arthur Cecil and John Clayton managed the Court Theatre.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Samuel Pepys showed ships to Lady Jemimah.",
-      "Samuel Pepys showed ships to Paulina.",
-      "Samuel Pepys went to Deptford."
+      "Arthur Cecil managed the Court Theatre.",
+      "John Clayton managed the Court Theatre."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,showed ships to,Lady Jemimah and Paulina)",
-      "(Samuel Pepys,went to,Deptford)"
+      "(Court Theatre,managed,Arthur Cecil)",
+      "(Court Theatre,managed,John Clayton)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-787b9c0b",
-    "source": "Novel-4128",
-    "question": "Why was my Lord present at Whitehall at the time when the King was adjourning Parliament, and what was the purpose of his visit to the King?",
-    "answer": "My Lord was at Whitehall to take leave of the King.",
+    "uid": "Novel-40700::Novel-ac73c113",
+    "source": "Novel-40700",
+    "question": "Where is the ROYAL COURT THEATRE located?",
+    "answer": "The ROYAL COURT THEATRE is located in SLOANE SQUARE.",
+    "question_type": "Fact Retrieval",
+    "evidence": [
+      "The Royal Court Theatre is located in Sloane Square."
+    ],
+    "evidence_relations": [
+      "(ROYAL COURT THEATRE,located in,SLOANE SQUARE)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-0bd26353",
+    "source": "Novel-40700",
+    "question": "According to the family dynamics presented in 'Dandy Dick', what is Georgiana Tidman's familial relationship to the two young women, SHEBA and SALOME?",
+    "answer": "Georgiana Tidman is the aunt of both SHEBA and SALOME.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "My Lord was at Whitehall to take leave of the King."
+      "Georgiana Tidman is the aunt of Sheba.",
+      "Georgiana Tidman is the aunt of Salome."
     ],
     "evidence_relations": [
-      "(my Lord,took leave of,the King)",
-      "(King,adjourned,Parliament)"
+      "(Georgiana Tidman,is aunt of,SHEBA)",
+      "(Georgiana Tidman,is aunt of,SALOME)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a0c1c9cd",
-    "source": "Novel-4128",
-    "question": "What evidence from the narrative indicates that members of the royal family, including the King, the Duke, the Duchess, and the Queen of Bohemia, attended the Opera?",
-    "answer": "The Opera was attended by the King, the Duke, the Duchess, and the Queen of Bohemia.",
+    "uid": "Novel-40700::Novel-025c325c",
+    "source": "Novel-40700",
+    "question": "In the narrative of 'Dandy Dick', by what name is THE DEAN also known, and how is this alternate identity referenced in the play?",
+    "answer": "THE DEAN is also known as Augustin Jedd.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Opera was attended by the King.",
-      "The Opera was attended by the Duke.",
-      "The Opera was attended by the Duchess.",
-      "The Opera was attended by the Queen of Bohemia."
+      "The Dean is also known as Augustin Jedd."
     ],
     "evidence_relations": [
-      "(King,was at,Opera)",
-      "(Duke,was at,Opera)",
-      "(Duchess,was at,Opera)",
-      "(Queen of Bohemia,was at,Opera)"
+      "(THE DEAN,is,Augustin Jedd)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-4744dfa7",
-    "source": "Novel-4128",
-    "question": "In what ways do Samuel Pepys's social and professional activities, such as dining with Captain Poole and showing ships to Lady Jemimah, reflect his involvement with maritime affairs?",
-    "answer": "Samuel Pepys dined with Captain Poole and showed ships to Lady Jemimah.",
+    "uid": "Novel-40700::Novel-79d13dd8",
+    "source": "Novel-40700",
+    "question": "What instructions or influences guided BLORE's actions with regard to showing in Major Tarver and being relied upon by THE DEAN at the Deanery, especially during the events leading up to Major Tarver's visit?",
+    "answer": "BLORE was told to show in Major Tarver and is relied upon by THE DEAN, indicating his actions were guided by instructions and the trust placed in him by THE DEAN.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Samuel Pepys dined with Captain Poole.",
-      "Samuel Pepys showed ships to Lady Jemimah."
+      "Blore was told to show in Major Tarver.",
+      "Blore is relied upon by The Dean.",
+      "Blore's actions were guided by instructions from The Dean.",
+      "Blore's actions were influenced by the trust placed in him by The Dean."
     ],
     "evidence_relations": [
-      "(Samuel Pepys, dined with, Captain Poole)",
-      "(Samuel Pepys, showed ships to, Lady Jemimah)"
+      "(BLORE,told to show in,Major Tarver)",
+      "(BLORE,relied upon by,THE DEAN)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-55f0c0e2",
-    "source": "Novel-4128",
-    "question": "What incident in the narrative demonstrates Samuel Pepys's professional responsibilities, specifically when the Duke of York sent him an official order?",
-    "answer": "The Duke of York sent an order to Samuel Pepys.",
+    "uid": "Novel-40700::Novel-a7a91e43",
+    "source": "Novel-40700",
+    "question": "In 'Dandy Dick', how does THE DEAN demonstrate his concern for the welfare of animals, particularly in regard to his trust that the Bolus he prepares will not confer an unfair advantage to the racehorse Dandy Dick?",
+    "answer": "THE DEAN expresses trust that the Bolus will not give the animal an unfair advantage over Dandy Dick, showing his concern for fairness and animal welfare.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Duke of York sent an order to Samuel Pepys."
+      "The Dean expresses trust that the Bolus will not give the animal an unfair advantage over Dandy Dick.",
+      "The Dean shows concern for fairness.",
+      "The Dean shows concern for animal welfare."
     ],
     "evidence_relations": [
-      "(Duke of York, sent order to, Samuel Pepys)"
+      "(THE DEAN,trusts that the Bolus will not give the animal an unfair advantage over,Dandy Dick)",
+      "(THE DEAN,has solicitude for,SHEBA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-b7e4be0e",
-    "source": "Novel-4128",
-    "question": "What activities described in the diary show Samuel Pepys's pursuit of learning music, particularly his singing lessons with Mr. Goodgroome?",
-    "answer": "Samuel Pepys learned to sing from Mr. Goodgroome, who taught him.",
+    "uid": "Novel-40700::Novel-2a5688d0",
+    "source": "Novel-40700",
+    "question": "What is the marital relationship between NOAH TOPPING and HANNAH?",
+    "answer": "NOAH is the husband of HANNAH.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Samuel Pepys learned to sing from Mr. Goodgroome.",
-      "Mr. Goodgroome taught Samuel Pepys."
+      "NOAH is the husband of HANNAH."
     ],
     "evidence_relations": [
-      "(Samuel Pepys, learned to sing from, Mr. Goodgroome)",
-      "(Mr. Goodgroome, taught, Samuel Pepys)"
+      "(NOAH,is husband of,HANNAH)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-20ad1579",
-    "source": "Novel-4128",
-    "question": "How does my Lord’s action of thanking Sir R. Slingsby relate to the Portuguese Embassador’s visit and his appointment as Embassador in the bringing over the Queen?",
-    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador in the bringing over the Queen, who then thanked Sir R. Slingsby.",
+    "uid": "Novel-40700::Novel-648df362",
+    "source": "Novel-40700",
+    "question": "What is SIR TRISTRAM's ownership status regarding Dandy Dick?",
+    "answer": "SIR TRISTRAM owns half of Dandy Dick.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Portuguese Embassador took leave of the King.",
-      "The King made my Lord Embassador in the bringing over the Queen.",
-      "My Lord thanked Sir R. Slingsby."
+      "SIR TRISTRAM owns half of Dandy Dick."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador, took leave of, King)",
-      "(King, made, my Lord Embassador in the bringing over the Queen)",
-      "(my Lord, thanked, Sir R. Slingsby)"
+      "(SIR TRISTRAM,own half of,Dandy Dick)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-95217448",
-    "source": "Novel-4128",
-    "question": "How does the King's relationship with Mrs. Palmer connect back to the Portuguese Embassador?",
-    "answer": "The Portuguese Embassador took leave of the King, who has mistress Mrs. Palmer.",
+    "uid": "Novel-40700::Novel-a56d528c",
+    "source": "Novel-40700",
+    "question": "How is THE DEAN involved with the Restoration Fund?",
+    "answer": "THE DEAN subscribed to the Restoration Fund.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Portuguese Embassador took leave of the King.",
-      "The King has mistress Mrs. Palmer."
+      "THE DEAN subscribed to the Restoration Fund."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador, took leave of, King)",
-      "(King, has mistress, Mrs. Palmer)"
+      "(THE DEAN,subscribed to,Restoration Fund)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-1fa634c8",
-    "source": "Novel-4128",
-    "question": "How is the Theatre’s play 'Harry the 4th' logically connected to Madame Palmer’s association with the King?",
-    "answer": "The King has mistress Madame Palmer, who was at the Theatre, which showed 'Harry the 4th'.",
+    "uid": "Novel-40700::Novel-fc13ecfe",
+    "source": "Novel-40700",
+    "question": "How does the novel 'Dandy Dick' reveal the relationship between Hannah and The Dean through their interactions, such as Hannah recognizing The Dean, having cooked for him, and having been his servant in the past?",
+    "answer": "Hannah recognizes The Dean, cooked for him, and was his servant, indicating a long-standing relationship between them.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The King has mistress Madame Palmer.",
-      "Madame Palmer was at the Theatre.",
-      "The Theatre showed 'Harry the 4th'."
+      "Hannah recognizes The Dean.",
+      "Hannah cooked for The Dean.",
+      "Hannah was a servant of The Dean.",
+      "Hannah and The Dean have a long-standing relationship."
     ],
     "evidence_relations": [
-      "(King,has mistress,Madame Palmer)",
-      "(Madame Palmer,was at,Theatre)",
-      "(Theatre,showed,Harry the 4th)"
+      "(Hannah, recognizes, The Dean)",
+      "(Hannah, cooked for, The Dean)",
+      "(Hannah, was servant of, The Dean)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-ce4d7e65",
-    "source": "Novel-4128",
-    "question": "Which events connect the Portuguese Embassador’s leave-taking to my Lord Embassador’s visit to Trinity House?",
-    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador, who went to Trinity House.",
+    "uid": "Novel-40700::Novel-3447851a",
+    "source": "Novel-40700",
+    "question": "Within the story of 'Dandy Dick', how is SHEBA related both to GEORGIANA, who is her aunt, and to THE DEAN, who is her father?",
+    "answer": "SHEBA is the niece of GEORGIANA and the daughter of THE DEAN.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Portuguese Embassador took leave of the King.",
-      "The King made my Lord Embassador.",
-      "My Lord went to Trinity House."
+      "SHEBA is the niece of GEORGIANA.",
+      "SHEBA is the daughter of THE DEAN."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King)",
-      "(King,made,my Lord Embassador)",
-      "(my Lord,went to,Trinity House)"
+      "(SHEBA, is niece of, GEORGIANA)",
+      "(THE DEAN, has daughter, SHEBA)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-56cd616e",
-    "source": "Novel-4128",
-    "question": "What is the multi-hop reasoning that explains my Lord Embassador’s visit to Whitehall based on the Portuguese Embassador’s audience?",
-    "answer": "The Portuguese Embassador took leave of the King, who made my Lord Embassador, who went to Whitehall.",
+    "uid": "Novel-40700::Novel-e1ede6d6",
+    "source": "Novel-40700",
+    "question": "What is the relationship between NOAH TOPPING and HANNAH in the story?",
+    "answer": "NOAH TOPPING is the husband of HANNAH, and HANNAH is married to Noah Topping.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "The Portuguese Embassador took leave of the King.",
-      "The King made my Lord Embassador.",
-      "My Lord went to Whitehall."
+      "NOAH TOPPING is the husband of HANNAH.",
+      "HANNAH is married to NOAH TOPPING."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King)",
-      "(King,made,my Lord Embassador)",
-      "(my Lord,went to,Whitehall)"
+      "(NOAH TOPPING,is husband of,HANNAH)",
+      "(Hannah,is married to,Noah Topping)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-c645ca2b",
-    "source": "Novel-4128",
-    "question": "During the months of June, July, and August 1661, what social interactions and events did Samuel Pepys participate in, such as when he was visited by Greatorex, dined with Lady and Captain Poole, went to Deptford, walked into the City with Mr. Moore, went with Dr. Peirce, attended the Theatre, and walked at Graye's Inn Walk?",
-    "answer": "Samuel Pepys was visited by Greatorex, dined with Lady and Captain Poole, went to Deptford, walked into the City with Mr. Moore, went with Dr. Peirce, went to the Theatre, and walked at Graye's Inn Walk.",
-    "question_type": "Contextual Summarize",
-    "evidence": [
-      "Samuel Pepys was visited by Greatorex.",
-      "Samuel Pepys dined with Lady and Captain Poole.",
-      "Samuel Pepys went to Deptford.",
-      "Samuel Pepys walked into the City with Mr. Moore.",
-      "Samuel Pepys went with Dr. Peirce.",
-      "Samuel Pepys attended the Theatre.",
-      "Samuel Pepys walked at Graye's Inn Walk."
-    ],
-    "evidence_relations": [
-      "(Lady,dined with,Samuel Pepys).",
-      "(Greatorex,visited,Samuel Pepys).",
-      "(Samuel Pepys,went to,Deptford).",
-      "(Samuel Pepys,walked into City with,Mr. Moore).",
-      "(Samuel Pepys,went with,Dr. Peirce).",
-      "(Samuel Pepys,went to,Theatre).",
-      "(Samuel Pepys,walked at,Graye's Inn Walk).",
-      "(Samuel Pepys,dined with,Captain Poole)."
-    ]
-  },
-  {
-    "uid": "Novel-4128::Novel-13557e84",
-    "source": "Novel-4128",
-    "question": "What significant actions and movements did 'my Lord' undertake during Samuel Pepys's diary entries, including moments when he was angry with W. Howe, ordered Mr. Creed, took leave of the King, went to Whitehall and Trinity House, thanked Sir R. Slingsby, and planned to come back to Lisbon?",
-    "answer": "'My Lord' was angry with W. Howe, ordered Mr. Creed, took leave of the King, went to Whitehall and Trinity House, thanked Sir R. Slingsby, and is to come back to Lisbon.",
+    "uid": "Novel-40700::Novel-e8957bed",
+    "source": "Novel-40700",
+    "question": "In the plot of 'Dandy Dick', what is the connection between SALOME and MAJOR TARVER, and how does this relate to her being the sister of SHEBA?",
+    "answer": "SALOME is with MAJOR TARVER and is the sister of SHEBA.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "'My Lord' was angry with W. Howe.",
-      "'My Lord' ordered Mr. Creed.",
-      "'My Lord' took leave of the King.",
-      "'My Lord' went to Whitehall.",
-      "'My Lord' went to Trinity House.",
-      "'My Lord' thanked Sir R. Slingsby.",
-      "'My Lord' is to come back to Lisbon."
+      "SALOME is with MAJOR TARVER.",
+      "SALOME is the sister of SHEBA."
     ],
     "evidence_relations": [
-      "(my Lord,was angry with,W. Howe).",
-      "(my Lord,ordered,Mr. Creed).",
-      "(my Lord,took leave of,the King).",
-      "(my Lord,went to,Whitehall).",
-      "(my Lord,went to,Trinity House).",
-      "(my Lord,thanked,Sir R. Slingsby).",
-      "(my Lord,is to come back to,Lisbone)."
+      "(SALOME,is with,TARVER)",
+      "(SHEBA,has sister,SALOME)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5fd3c02d",
-    "source": "Novel-4128",
-    "question": "During the period covered in the diary, what specific social interactions did Samuel Pepys have with individuals such as his brother Tom, Ladies Jemimah, and Mr. Moore, including dining with Tom, having supper with Ladies Jemimah, and meeting and drinking with Mr. Moore?",
-    "answer": "Samuel Pepys had dinner with Tom, met with Mr. Moore, and drank with Mr. Moore. He (or the narrator) had supper with Ladies Jemimah.",
-    "question_type": "Contextual Summarize",
-    "evidence": [
-      "Samuel Pepys had dinner with Tom.",
-      "Samuel Pepys met with Mr. Moore.",
-      "Samuel Pepys drank with Mr. Moore.",
-      "Samuel Pepys had supper with Ladies Jemimah."
-    ],
-    "evidence_relations": [
-      "(Samuel Pepys,had dinner with,Tom).",
-      "(I,had supper with,Ladies Jemimah).",
-      "(Samuel Pepys,met with,Mr. Moore).",
-      "(I,drank with,Mr. Moore)."
-    ]
-  },
-  {
-    "uid": "Novel-4128::Novel-9c85110b",
-    "source": "Novel-4128",
-    "question": "In the course of his daily activities as recorded in his diary, which specific locations did Samuel Pepys visit, including Deptford, Woolwich, Westminster, and Westminster Hall?",
-    "answer": "Samuel Pepys visited Deptford, Woolwich, Westminster, and Westminster Hall.",
-    "question_type": "Contextual Summarize",
-    "evidence": [
-      "Samuel Pepys visited Deptford.",
-      "Samuel Pepys visited Woolwich.",
-      "Samuel Pepys visited Westminster.",
-      "Samuel Pepys visited Westminster Hall."
-    ],
-    "evidence_relations": [
-      "(Samuel Pepys,went to,Deptford).",
-      "(Samuel Pepys,went to,Woolwich).",
-      "(Mr. Pepys,went to,Westminster).",
-      "(Samuel Pepys,went to,Westminster Hall)."
-    ]
-  },
-  {
-    "uid": "Novel-4128::Novel-01f95b27",
-    "source": "Novel-4128",
-    "question": "What cultural activities involving the arts did Samuel Pepys engage in as described in his diary, such as attending theatrical performances like 'The Siege of Rhodes' and 'Bartholomew Fayre', and learning to sing from Mr. Goodgroome?",
-    "answer": "Samuel Pepys saw 'The Siege of Rhodes' and 'Bartholomew Fayre', and learned to sing from Mr. Goodgroome.",
-    "question_type": "Contextual Summarize",
-    "evidence": [
-      "Samuel Pepys saw 'The Siege of Rhodes'.",
-      "Samuel Pepys saw 'Bartholomew Fayre'.",
-      "Samuel Pepys learned to sing from Mr. Goodgroome."
-    ],
-    "evidence_relations": [
-      "(Samuel Pepys,saw,The Siege of Rhodes).",
-      "(Mr. Pepys,saw,Bartholomew Fayre).",
-      "(Mr. Pepys,learned to sing,Mr. Goodgroome)."
-    ]
-  },
-  {
-    "uid": "Novel-4128::Novel-915df475",
-    "source": "Novel-4128",
-    "question": "Within the context of Samuel Pepys's diary entries, what were the roles and affiliations of individuals such as Roger Pepys, who is described as a cousin of Samuel and went to Parliament House, and 'my Lord', who took leave of the King and went to Whitehall?",
-    "answer": "Roger Pepys was a cousin of Samuel Pepys and went to Parliament House. 'My Lord' took leave of the King and went to Whitehall.",
-    "question_type": "Contextual Summarize",
-    "evidence": [
-      "Roger Pepys was a cousin of Samuel Pepys.",
-      "Roger Pepys went to Parliament House.",
-      "'My Lord' took leave of the King.",
-      "'My Lord' went to Whitehall."
-    ],
-    "evidence_relations": [
-      "(Roger Pepys,is cozen of,Samuel Pepys).",
-      "(Roger Pepys,went to,Parliament House).",
-      "(my Lord,took leave of,the King).",
-      "(my Lord,went to,Whitehall)."
-    ]
-  },
-  {
-    "uid": "Novel-4128::Novel-c39fbc42",
-    "source": "Novel-4128",
-    "question": "What personal or familial difficulties did Samuel Pepys record in his diary regarding his brother Tom, as indicated by his expression of having trouble about him?",
-    "answer": "Samuel Pepys had trouble about his brother Tom.",
+    "uid": "Novel-40700::Novel-ea5b1753",
+    "source": "Novel-40700",
+    "question": "What is the relationship between ARTHUR W. PINERO and the play 'DANDY DICK', specifically in terms of authorship as referenced in the production and publication history?",
+    "answer": "ARTHUR W. PINERO is the author of 'DANDY DICK'.",
     "question_type": "Complex Reasoning",
     "evidence": [
-      "Samuel Pepys had trouble about his brother Tom."
+      "ARTHUR W. PINERO is the author of 'DANDY DICK'."
     ],
     "evidence_relations": [
-      "(I,have trouble about,my brother Tom)."
+      "(ARTHUR W. PINERO,author of,DANDY DICK)",
+      "(DANDY DICK,written by,ARTHUR W. PINERO)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-16cc57e3",
-    "source": "Novel-4128",
-    "question": "In the context of the King's relationship with his mistress Madame Palmer, how do the events at the Theatre—specifically Madame Palmer's attendance at a performance of Brenoralt—demonstrate an intersection between royal relationships and cultural activities?",
-    "answer": "The King has Madame Palmer as a mistress; Madame Palmer was at the Theatre, and the Theatre showed Brenoralt. This shows a connection between royal relationships and events at the Theatre.",
+    "uid": "Novel-40700::Novel-deed7841",
+    "source": "Novel-40700",
+    "question": "How is THE DEAN connected to the character of Dr. Jedd in 'Dandy Dick', and in what way is this alternate identity used in the narrative?",
+    "answer": "THE DEAN is also known as Dr. Jedd.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "THE DEAN is also known as Dr. Jedd."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,is also known as,Dr. Jedd)",
+      "(Augustin,is also known as,The Dean)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-99dd217e",
+    "source": "Novel-40700",
+    "question": "What is the connection between THE DEAN and the character of Gus in 'Dandy Dick', and how is this nickname or alternate name used in the story?",
+    "answer": "THE DEAN is also known as Gus.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "THE DEAN is also known as Gus."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,is also known as,Gus)",
+      "(Augustin,is also known as,Gus)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-9ae6bb32",
+    "source": "Novel-40700",
+    "question": "In the narrative of 'Dandy Dick', how is GEORGIANA related to the character of George Tidd, and in what context does she use this nickname?",
+    "answer": "GEORGIANA is also known as George Tidd.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "GEORGIANA is also known as George Tidd."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman,uses nickname,George Tidd)",
+      "(GEORGIANA,is also known as,George Tidd)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-48cb097c",
+    "source": "Novel-40700",
+    "question": "How is THE DEAN identified with the character of Augustin in the story 'Dandy Dick', and how does this alternate name appear in the text?",
+    "answer": "THE DEAN is also known as Augustin.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "THE DEAN is also known as Augustin."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,is also known as,Augustin)",
+      "(Augustin,is also known as,The Dean)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-aee32351",
+    "source": "Novel-40700",
+    "question": "What is the sequence of interactions that link The Dean to Major Tarver through the involvement of Blore and Sheba?",
+    "answer": "The Dean is father of Sheba, Sheba hushes The Dean, Blore shows in Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Dean is the father of Sheba.",
+      "Sheba hushes The Dean.",
+      "Blore shows in Major Tarver."
+    ],
+    "evidence_relations": [
+      "(The Dean,is father of,Sheba)",
+      "(SHEBA,hushes,THE DEAN)",
+      "(BLORE,shows in,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-c8a565dd",
+    "source": "Novel-40700",
+    "question": "Which nicknames used by Georgiana Tidman are connected to her interaction with Sir Tristram?",
+    "answer": "Georgiana Tidman uses the nickname George Tidd, George Tidd is Georgiana Tidman, Georgiana Tidman speaks to Sir Tristram.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Georgiana Tidman uses the nickname George Tidd.",
+      "George Tidd is Georgiana Tidman.",
+      "Georgiana Tidman speaks to Sir Tristram."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman,uses nickname,George Tidd)",
+      "(George Tidd,is,Georgiana Tidman)",
+      "(Georgiana Tidman,speaks to,Sir Tristram)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-cc3953aa",
+    "source": "Novel-40700",
+    "question": "How does Mr. Darbey's status as an officer of the Hussars relate to his being seen by The Dean and spoken to by Sheba?",
+    "answer": "The Dean sees Darbey, Mr. Darbey is an officer of the Hussars, Sheba speaks to Mr. Darbey.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Dean sees Mr. Darbey.",
+      "Mr. Darbey is an officer of the Hussars.",
+      "Sheba speaks to Mr. Darbey."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,sees,DARBEY)",
+      "(Mr. Darbey,is an officer of,Hussars)",
+      "(Sheba,speaks to,Mr. Darbey)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-b1844c62",
+    "source": "Novel-40700",
+    "question": "Describe the chain of events linking Sir Tristram, The Dean, and Augustin.",
+    "answer": "Sir Tristram pulled the horse's nose-bag over The Dean, Augustin is also known as The Dean.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Sir Tristram pulled the horse's nose-bag over The Dean.",
+      "Augustin is also known as The Dean."
+    ],
+    "evidence_relations": [
+      "(Sir Tristram,pulled the horse's nose-bag over,The Dean)",
+      "(Augustin,is also known as,The Dean)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-951ee1b5",
+    "source": "Novel-40700",
+    "question": "Through which sequence does Major Tarver become accepted by Salome, starting from The Dean?",
+    "answer": "The Dean sees Darbey, Darbey glances at Tarver, Salome accepts Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Dean sees Mr. Darbey.",
+      "Mr. Darbey glances at Major Tarver.",
+      "Salome accepts Major Tarver."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,sees,DARBEY)",
+      "(DARBEY,glances at,TARVER)",
+      "(Salome,accepts,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-f62470b5",
+    "source": "Novel-40700",
+    "question": "What links Sheba's interaction with The Dean to Salome’s acceptance of Major Tarver?",
+    "answer": "Sheba hushes The Dean, Blore shows in Major Tarver, Salome accepts Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Sheba hushes The Dean.",
+      "Blore shows in Major Tarver.",
+      "Salome accepts Major Tarver."
+    ],
+    "evidence_relations": [
+      "(SHEBA,hushes,THE DEAN)",
+      "(BLORE,shows in,Major Tarver)",
+      "(Salome,accepts,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-100048f7",
+    "source": "Novel-40700",
+    "question": "How is the character of Augustin involved in the sequence between Sir Tristram and The Dean’s family?",
+    "answer": "Sir Tristram pulled the horse's nose-bag over The Dean, Augustin is also known as The Dean, The Dean is father of Sheba.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Sir Tristram pulled the horse's nose-bag over The Dean.",
+      "Augustin is also known as The Dean.",
+      "The Dean is the father of Sheba."
+    ],
+    "evidence_relations": [
+      "(Sir Tristram,pulled the horse's nose-bag over,The Dean)",
+      "(Augustin,is also known as,The Dean)",
+      "(The Dean,is father of,Sheba)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-8544d6cc",
+    "source": "Novel-40700",
+    "question": "What is the sequence that links Blore’s employment to The Dean and Sheba’s actions?",
+    "answer": "Blore works for The Dean, The Dean is father of Sheba, Sheba hushes Blore.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Blore works for The Dean.",
+      "The Dean is the father of Sheba.",
+      "Sheba hushes Blore."
+    ],
+    "evidence_relations": [
+      "(Blore,works for,The Dean)",
+      "(The Dean,is father of,Sheba)",
+      "(Sheba,hushes,Blore)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-480fe22e",
+    "source": "Novel-40700",
+    "question": "Through which interactions does Georgiana Tidman’s nickname become associated with Sir Tristram?",
+    "answer": "Georgiana Tidman uses the nickname George Tidd, George Tidd is Georgiana Tidman, Georgiana Tidman spoke to Sir Tristram.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Georgiana Tidman uses the nickname George Tidd.",
+      "George Tidd is another name for Georgiana Tidman.",
+      "Georgiana Tidman spoke to Sir Tristram."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman,uses nickname,George Tidd)",
+      "(George Tidd,is,Georgiana Tidman)",
+      "(Georgiana Tidman,spoke to,Sir Tristram)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-cb0049d1",
+    "source": "Novel-40700",
+    "question": "How do the interactions involving Georgiana Tidman, Salome, and Sheba lead to Blore's instructions regarding Major Tarver?",
+    "answer": "Georgiana Tidman enters with Salome, Salome pointed to Sheba, Sheba hushes Blore, Blore is told to show in Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Georgiana Tidman enters with Salome.",
+      "Salome pointed to Sheba.",
+      "Sheba hushes Blore.",
+      "Blore is told to show in Major Tarver."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman,enters with,Salome)",
+      "(Salome,pointed to,Sheba)",
+      "(Sheba,hushes,Blore)",
+      "(Blore,told to show in,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-fcce94b3",
+    "source": "Novel-40700",
+    "question": "How is the nickname 'George Tidd' associated with Georgiana Tidman and her interactions in the context of Salome?",
+    "answer": "Georgiana Tidman uses nickname George Tidd, George Tidd was Georgiana, Salome is niece of Georgiana Tidman.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Georgiana Tidman uses the nickname George Tidd.",
+      "George Tidd is another name for Georgiana Tidman.",
+      "Salome is the niece of Georgiana Tidman."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman,uses nickname,George Tidd)",
+      "(George Tidd,was,Georgiana)",
+      "(Salome,is niece of,Georgiana Tidman)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-97f17817",
+    "source": "Novel-40700",
+    "question": "How do the roles of John Clayton and Arthur Cecil relate to the production of 'Dandy Dick' via Arthur W. Pinero?",
+    "answer": "Arthur W. Pinero was under contract to John Clayton, John Clayton was partner of Arthur Cecil, Dandy Dick was written by Arthur W. Pinero.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Arthur W. Pinero was under contract to John Clayton.",
+      "John Clayton was a partner of Arthur Cecil.",
+      "Dandy Dick was written by Arthur W. Pinero."
+    ],
+    "evidence_relations": [
+      "(ARTHUR W. PINERO,under contract to,John Clayton)",
+      "(John Clayton,partner of,Arthur Cecil)",
+      "(DANDY DICK,written by,ARTHUR W. PINERO)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-324913d8",
+    "source": "Novel-40700",
+    "question": "In what way does Blore’s relationship to The Dean and Sheba influence his role with Major Tarver?",
+    "answer": "Blore works for The Dean, The Dean is father of Sheba, Blore is told to show Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Blore works for The Dean.",
+      "The Dean is the father of Sheba.",
+      "Blore is told to show Major Tarver."
+    ],
+    "evidence_relations": [
+      "(Blore,works for,The Dean)",
+      "(The Dean,is father of,Sheba)",
+      "(BLORE,told to show,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-50522d07",
+    "source": "Novel-40700",
+    "question": "How does the sequence of events involving Sir Tristram, Augustin Jedd, and The Dean connect to Sheba?",
+    "answer": "Sir Tristram pulled the horse's nose-bag over Augustin Jedd, Augustin Jedd is also known as The Dean, The Dean is father of Sheba.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Sir Tristram pulled the horse's nose-bag over Augustin Jedd.",
+      "Augustin Jedd is also known as The Dean.",
+      "The Dean is the father of Sheba."
+    ],
+    "evidence_relations": [
+      "(Sir Tristram, pulled the horse's nose-bag over, Augustin Jedd)",
+      "(Augustin Jedd, is also known as, The Dean)",
+      "(The Dean, is father of, Sheba)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-860ef6ea",
+    "source": "Novel-40700",
+    "question": "Describe the multi-hop path from The Dean to Tarver via Darbey and Salome.",
+    "answer": "The Dean sees Darbey, Darbey glances at Tarver, Tarver speaks to Salome.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "The Dean sees Darbey.",
+      "Darbey glances at Tarver.",
+      "Tarver speaks to Salome."
+    ],
+    "evidence_relations": [
+      "(THE DEAN,sees,DARBEY)",
+      "(DARBEY,glances at,TARVER)",
+      "(TARVER,speaks,SALOME)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-3c27ebed",
+    "source": "Novel-40700",
+    "question": "How is Blore’s professional connection to The Dean relevant to the actions involving Sheba and Major Tarver?",
+    "answer": "Blore works for The Dean, The Dean is father of Sheba, Blore is told to show Major Tarver.",
+    "question_type": "Complex Reasoning",
+    "evidence": [
+      "Blore works for The Dean.",
+      "The Dean is the father of Sheba.",
+      "Blore is told to show Major Tarver."
+    ],
+    "evidence_relations": [
+      "(Blore,works for,The Dean)",
+      "(The Dean,is father of,Sheba)",
+      "(BLORE,told to show,Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-61c0e9bc",
+    "source": "Novel-40700",
+    "question": "In the context of the production of 'DANDY DICK' at the Court Theatre, what was the professional relationship between John Clayton and Arthur Cecil, specifically considering their roles as both actors in the play and as joint managers of the theatre?",
+    "answer": "John Clayton and Arthur Cecil were partners, both acted in 'DANDY DICK', and both managed the Court Theatre.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "The King has Madame Palmer as a mistress.",
-      "Madame Palmer was at the Theatre.",
-      "The Theatre showed Brenoralt.",
-      "There is a connection between royal relationships and events at the Theatre."
+      "John Clayton and Arthur Cecil were partners.",
+      "John Clayton and Arthur Cecil both acted in 'DANDY DICK'.",
+      "John Clayton and Arthur Cecil both managed the Court Theatre."
     ],
     "evidence_relations": [
-      "(King,has mistress,Madame Palmer)",
-      "(Madame Palmer,was at,Theatre)",
-      "(Theatre,showed,Brenoralt)"
+      "(John Clayton,was partner of,Arthur Cecil)",
+      "(John Clayton,acted in,DANDY DICK)",
+      "(Arthur Cecil,acted in,DANDY DICK)",
+      "(Court Theatre,was managed by,Arthur Cecil)",
+      "(Court Theatre,was managed by,John Clayton)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a92f5660",
-    "source": "Novel-4128",
-    "question": "How does my Lord's appointment as Embassador by the King, followed by his planned journey to Algier, reflect the progression from diplomatic responsibilities to overseas or military planning within the narrative?",
-    "answer": "The King made my Lord Embassador, and my Lord is to go to Algier, representing a progression from royal appointment to overseas planning.",
+    "uid": "Novel-40700::Novel-bc92c071",
+    "source": "Novel-40700",
+    "question": "How are the play 'DANDY DICK', its author Arthur W. Pinero, and the Court Theatre connected in the narrative, including details about the play's authorship, its performance at the Royal Court Theatre, and the management and participation of John Clayton and Arthur Cecil?",
+    "answer": "'DANDY DICK' was written by ARTHUR W. PINERO, was performed at the ROYAL COURT THEATRE, and the Court Theatre was managed by John Clayton and Arthur Cecil, both of whom acted in the play.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "The King made my Lord Embassador.",
-      "My Lord is to go to Algier.",
-      "This represents a progression from royal appointment to overseas planning."
+      "'DANDY DICK' was written by Arthur W. Pinero.",
+      "'DANDY DICK' was performed at the Royal Court Theatre.",
+      "The Court Theatre was managed by John Clayton and Arthur Cecil.",
+      "John Clayton and Arthur Cecil both acted in 'DANDY DICK'."
     ],
     "evidence_relations": [
-      "(King,made,my Lord Embassador).",
-      "(my Lord,is to go to,Algier)."
+      "(DANDY DICK,was written by,ARTHUR W. PINERO)",
+      "(DANDY DICK,was performed at,ROYAL COURT THEATRE)",
+      "(Court Theatre,was managed by,Arthur Cecil)",
+      "(Court Theatre,was managed by,John Clayton)",
+      "(John Clayton,acted in,DANDY DICK)",
+      "(Arthur Cecil,acted in,DANDY DICK)"
     ]
   },
   {
-    "uid": "Novel-4128::Novel-a96fad7e",
-    "source": "Novel-4128",
-    "question": "After the King's appointment of my Lord as Embassador, how do my Lord's subsequent actions—such as thanking Sir R. Slingsby and issuing orders to Mr. Creed—illustrate the distribution of royal favor and delegation of responsibilities within the court?",
-    "answer": "After the King made my Lord Embassador, my Lord thanked Sir R. Slingsby and ordered Mr. Creed, illustrating the distribution of royal responsibilities.",
+    "uid": "Novel-40700::Novel-cd32265c",
+    "source": "Novel-40700",
+    "question": "In the early scenes of 'DANDY DICK', how is Sheba's connection to Mr. Darbey depicted, and what is the emotional dynamic between Sheba and her sister Salome as they share their anxieties and discuss their involvement with Darbey?",
+    "answer": "Sheba is with Darbey, mentions Darbey, and shares despondency with Salome.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "After the King made my Lord Embassador, my Lord thanked Sir R. Slingsby.",
-      "My Lord ordered Mr. Creed.",
-      "This illustrates the distribution of royal responsibilities."
+      "Sheba is with Mr. Darbey.",
+      "Sheba mentions Mr. Darbey.",
+      "Sheba shares despondency with her sister Salome."
     ],
     "evidence_relations": [
-      "(King,made,my Lord Embassador).",
-      "(my Lord,thanked,Sir R. Slingsby).",
-      "(my Lord,ordered,Mr. Creed)."
+      "(SHEBA, is with, DARBEY).",
+      "(SHEBA, mentions, DARBEY).",
+      "(SHEBA, shares despondency with, SALOME)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-710f8505",
-    "source": "Novel-4128",
-    "question": "What does Madame Palmer's presence at the Theatre, where the play Harry the 4th was performed and she is known to be the King's mistress, suggest about the King's interests in both personal relationships and cultural events beyond his official royal duties?",
-    "answer": "The King's mistress, Madame Palmer, was at the Theatre where Harry the 4th was shown, suggesting the King's interests include personal relationships and cultural events.",
+    "uid": "Novel-40700::Novel-363f6824",
+    "source": "Novel-40700",
+    "question": "Within the events of 'DANDY DICK', what is the nature of the relationship between Sir Tristram and Georgiana, particularly when Sir Tristram accompanies and offers assistance to Georgiana in her various undertakings?",
+    "answer": "Sir Tristram accompanies Georgiana, offers to help her, and is with her.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "Madame Palmer was at the Theatre where Harry the 4th was shown.",
-      "Madame Palmer is known to be the King's mistress.",
-      "This suggests the King's interests include personal relationships and cultural events."
+      "Sir Tristram accompanies Georgiana.",
+      "Sir Tristram offers to help Georgiana.",
+      "Sir Tristram is with Georgiana."
     ],
     "evidence_relations": [
-      "(King,has mistress,Madame Palmer).",
-      "(Madame Palmer,was at,Theatre).",
-      "(Theatre,showed,Harry the 4th)."
+      "(SIR TRISTRAM, is accompanying, GEORGIANA).",
+      "(SIR TRISTRAM, offers to help, GEORGIANA).",
+      "(SIR TRISTRAM, is with, GEORGIANA)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-feba1552",
-    "source": "Novel-4128",
-    "question": "How does the sequence of events in which my Lord is made Embassador by the King, gives orders to Mr. Creed, expresses anger with W. Howe, and prepares to go to Algier, reflect the structure of command and influence in the narrative?",
-    "answer": "My Lord Embassador, after being made by the King, ordered Mr. Creed, was angry with W. Howe, and is to go to Algier, reflecting his authority and active role.",
+    "uid": "Novel-40700::Novel-da6253bc",
+    "source": "Novel-40700",
+    "question": "How is the relationship between the Dean and his daughter Salome portrayed in the play 'DANDY DICK', especially regarding his paternal care, conversations, and expressions of solicitude toward her?",
+    "answer": "THE DEAN is the parent of SALOME, has solicitude for her, and speaks to her.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "My Lord was made Embassador by the King.",
-      "My Lord ordered Mr. Creed.",
-      "My Lord was angry with W. Howe.",
-      "My Lord is to go to Algier.",
-      "This reflects his authority and active role."
+      "The Dean is the parent of Salome.",
+      "The Dean has solicitude for Salome.",
+      "The Dean speaks to Salome."
     ],
     "evidence_relations": [
-      "(King,made,my Lord Embassador).",
-      "(my Lord,ordered,Mr. Creed).",
-      "(my Lord,was angry with,W. Howe).",
-      "(my Lord,is to go to,Algier)."
+      "(THE DEAN, has solicitude for, SALOME).",
+      "(THE DEAN, speaks to, SALOME).",
+      "(THE DEAN, is parent of, SALOME)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-ac09bece",
-    "source": "Novel-4128",
-    "question": "How do ceremonial actions, such as the Portuguese Embassador and my Lord formally taking leave of the King and my Lord expressing thanks to Sir R. Slingsby, serve to structure the narrative events with a sense of ritual and formality?",
-    "answer": "Ceremonial actions such as the Portuguese Embassador and my Lord taking leave of the King, and my Lord thanking Sir R. Slingsby, structure the events with formality.",
+    "uid": "Novel-40700::Novel-8897e674",
+    "source": "Novel-40700",
+    "question": "In 'DANDY DICK', what is the nature of the relationship between Major Tarver and Salome, particularly focusing on Major Tarver's proposal to Salome, her acceptance, and the ways in which Salome assists him during the narrative?",
+    "answer": "Major Tarver proposed to Salome, was accepted by her, and is helped by her.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "Ceremonial actions include the Portuguese Embassador taking leave of the King.",
-      "Ceremonial actions include my Lord thanking Sir R. Slingsby.",
-      "Ceremonial actions structure the events with formality."
+      "Major Tarver proposed to Salome.",
+      "Salome accepted Major Tarver's proposal.",
+      "Salome helps Major Tarver."
     ],
     "evidence_relations": [
-      "(Portuguese Embassador,took leave of,King).",
-      "(my Lord,took leave of,the King).",
-      "(my Lord,thanked,Sir R. Slingsby)."
+      "(Major Tarver, is accepted by, Salome).",
+      "(Major Tarver, proposed to, SALOME).",
+      "(Major Tarver, is helped by, SALOME)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-5e5e5a5f",
-    "source": "Novel-4128",
-    "question": "In the narrative, how are formal events—such as the King's appointment of my Lord as Embassador and my Lord thanking Sir R. Slingsby—interwoven with personal relationships, for example, the King's connection to his mistress Madame Palmer attending the Theatre?",
-    "answer": "The chains show formal events like the King making my Lord Embassador and my Lord thanking Sir R. Slingsby, alongside personal relationships such as the King's mistress attending the Theatre.",
+    "uid": "Novel-40700::Novel-6e7c77a8",
+    "source": "Novel-40700",
+    "question": "How is Georgiana Tidman related to both the Dean and Salome in the play 'DANDY DICK', specifically in terms of her being the Dean's sister and Salome's aunt?",
+    "answer": "Georgiana Tidman is the sister of THE DEAN and the aunt of SALOME.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "The King appointed my Lord as Embassador.",
-      "My Lord thanked Sir R. Slingsby.",
-      "The King's mistress attended the Theatre.",
-      "Formal events are interwoven with personal relationships."
+      "Georgiana Tidman is the sister of the Dean.",
+      "Georgiana Tidman is the aunt of Salome."
     ],
     "evidence_relations": [
-      "(King,has mistress,Madame Palmer).",
-      "(Madame Palmer,was at,Theatre).",
-      "(King,made,my Lord Embassador).",
-      "(my Lord,thanked,Sir R. Slingsby)."
+      "(Georgiana Tidman, is sister of, THE DEAN).",
+      "(Georgiana Tidman, is aunt of, SALOME)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-bf2ee58f",
-    "source": "Novel-4128",
-    "question": "What does my Lord's range of activities—after being appointed Embassador by the King, such as visiting Whitehall and Trinity House and preparing to go to Algier—suggest about the scope and variety of his responsibilities in the narrative?",
-    "answer": "After being made Embassador by the King, my Lord went to Whitehall and Trinity House and is to go to Algier, suggesting a range of responsibilities.",
+    "uid": "Novel-40700::Novel-404fd7d0",
+    "source": "Novel-40700",
+    "question": "In 'DANDY DICK', what is the marital relationship between Noah Topping and Hannah, including details about their status as husband and wife within the narrative?",
+    "answer": "Noah Topping is Hannah's husband and is married to her.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "My Lord was appointed Embassador by the King.",
-      "My Lord visited Whitehall.",
-      "My Lord visited Trinity House.",
-      "My Lord is preparing to go to Algier.",
-      "These activities suggest a range of responsibilities."
+      "Noah Topping is Hannah's husband.",
+      "Noah Topping is married to Hannah."
     ],
     "evidence_relations": [
-      "(King,made,my Lord Embassador).",
-      "(my Lord,went to,Whitehall).",
-      "(my Lord,went to,Trinity House).",
-      "(my Lord,is to go to,Algier)."
+      "(NOAH TOPPING, is husband of, HANNAH).",
+      "(NOAH, is married to, HANNAH)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-6382f43c",
-    "source": "Novel-4128",
-    "question": "How does the depiction of my Lord both thanking Sir R. Slingsby and displaying anger toward W. Howe contribute to the portrayal of my Lord's character as someone who balances formal gratitude with strong personal reactions?",
-    "answer": "My Lord is shown both thanking Sir R. Slingsby and being angry with W. Howe, suggesting a character involved in formalities but also capable of strong personal reactions.",
+    "uid": "Novel-40700::Novel-7946ea50",
+    "source": "Novel-40700",
+    "question": "In the episodes where familial and social relationships are established, how is Salome's connection as the niece of Georgiana Tidman—who adopts the nickname George Tidd—and Sheba's position as the daughter of the Dean portrayed, and what significance do these connections hold within the context of their interactions?",
+    "answer": "Salome is the niece of Georgiana Tidman, who uses the nickname George Tidd. Sheba is the daughter of the Dean. These facts establish familial and social relationships among the characters.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "My Lord thanked Sir R. Slingsby.",
-      "My Lord displayed anger toward W. Howe.",
-      "These actions suggest my Lord balances formal gratitude with strong personal reactions."
+      "Salome is the niece of Georgiana Tidman.",
+      "Georgiana Tidman uses the nickname George Tidd.",
+      "Sheba is the daughter of the Dean."
     ],
     "evidence_relations": [
-      "(my Lord,thanked,Sir R. Slingsby).",
-      "(my Lord,was angry with,W. Howe)."
+      "(Salome,is niece of,Georgiana Tidman).",
+      "(Georgiana Tidman,uses nickname,George Tidd).",
+      "(The Dean,is father of,Sheba)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-75d05962",
-    "source": "Novel-4128",
-    "question": "Following the King's decision to appoint my Lord, how do my Lord's subsequent actions—such as taking leave of the King, visiting Whitehall, and preparing for a journey to Algier—reveal his active and multifaceted role within the narrative?",
-    "answer": "After being appointed by the King, my Lord is depicted as taking leave, visiting important places, and preparing for travel, revealing his active and multifaceted role.",
+    "uid": "Novel-40700::Novel-0ac97da6",
+    "source": "Novel-40700",
+    "question": "Within the sequence of household events, how do Sheba's act of hushing Blore, Blore's instruction to show in Major Tarver, and Major Tarver ultimately being accepted by Salome illustrate the group's social dynamics and the roles each character plays in introductions and hospitality?",
+    "answer": "Sheba hushes Blore, Blore is told to show Major Tarver, and Major Tarver is accepted by Salome. This sequence shows the roles each character plays in introductions.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "My Lord took leave of the King after being appointed.",
-      "My Lord visited important places.",
-      "My Lord prepared for travel to Algier.",
-      "These actions reveal my Lord's active and multifaceted role."
+      "Sheba hushes Blore.",
+      "Blore is told to show Major Tarver.",
+      "Major Tarver is accepted by Salome."
     ],
     "evidence_relations": [
-      "(King,made,my Lord).",
-      "(my Lord,took leave of,the King).",
-      "(my Lord,went to,Whitehall).",
-      "(my Lord,is to go to,Algier)."
+      "(SHEBA,hushes,BLORE).",
+      "(BLORE,told to show,Major Tarver).",
+      "(Major Tarver,is accepted by,Salome)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-53254bcd",
-    "source": "Novel-4128",
-    "question": "How do my Lord's actions of expressing gratitude to Sir R. Slingsby and issuing orders to Mr. Creed demonstrate his leadership qualities and the way he exercises both appreciation and authority in his role?",
-    "answer": "By thanking Sir R. Slingsby and ordering Mr. Creed, my Lord demonstrates both appreciation and authority, underlining his leadership style.",
+    "uid": "Novel-40700::Novel-c3541cf2",
+    "source": "Novel-40700",
+    "question": "How does the narrative reveal the use of nicknames and alternate identities among the central characters, specifically through Georgiana Tidman's use of the nickname George Tidd and Augustin's role as the Dean, and what impact does this have on the unfolding of their personal and social identities?",
+    "answer": "Georgiana Tidman uses the nickname George Tidd, and Augustin is also known as the Dean, showing the use of alternate identities among the characters.",
     "question_type": "Contextual Summarize",
     "evidence": [
-      "My Lord expressed gratitude to Sir R. Slingsby.",
-      "My Lord issued orders to Mr. Creed.",
-      "These actions demonstrate my Lord's appreciation and authority.",
-      "These actions underline my Lord's leadership style."
+      "Georgiana Tidman uses the nickname George Tidd.",
+      "Augustin is also known as the Dean."
     ],
     "evidence_relations": [
-      "(my Lord,thanked,Sir R. Slingsby).",
-      "(my Lord,ordered,Mr. Creed)."
+      "(Georgiana Tidman,uses nickname,George Tidd).",
+      "(George Tidd,was,Georgiana).",
+      "(Augustin,is also known as,The Dean)."
     ]
   },
   {
-    "uid": "Novel-4128::Novel-0d6bcca0",
-    "source": "Novel-4128",
-    "question": "Rewrite the events as a diary entry from Samuel Pepys, focusing on his preparations for the Queen and observations of court drama involving my Lord and W. Howe, including my Lord's new role.",
-    "answer": "Diary Entry — My duties today revolved around preparing certain items to be sent to the Queen, who is soon to be brought to England by my Lord, newly made Embassador by the King. The air at court is charged, with my Lord losing his temper with W. Howe. These tensions seem to reflect the high stakes of the ongoing diplomatic efforts, especially as the Portuguese Embassador took leave of the King.",
+    "uid": "Novel-40700::Novel-fd4710e5",
+    "source": "Novel-40700",
+    "question": "How are the professional and personal relationships among the principal theater figures involved in the production of 'Dandy Dick' depicted, considering that the play was written by Arthur W. Pinero, who was under contract to John Clayton—Clayton being a partner of Arthur Cecil?",
+    "answer": "DANDY DICK was written by Arthur W. Pinero, who is under contract to John Clayton, who is a partner of Arthur Cecil. This shows interconnected professional relationships in the theater.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Dandy Dick was written by Arthur W. Pinero.",
+      "Arthur W. Pinero is under contract to John Clayton.",
+      "John Clayton is a partner of Arthur Cecil."
+    ],
+    "evidence_relations": [
+      "(DANDY DICK,written by,ARTHUR W. PINERO).",
+      "(ARTHUR W. PINERO,under contract to,John Clayton).",
+      "(John Clayton,partner of,Arthur Cecil)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-9cb17abc",
+    "source": "Novel-40700",
+    "question": "How does Blore's role within the Deanery household manifest through his employment by the Dean, his being hushed by Sheba, and his responsibility to show in Major Tarver, and how do these interactions connect him to other characters and the running of household events?",
+    "answer": "Blore works for the Dean, is hushed by Sheba, and is told to show in Major Tarver, indicating his subordinate role and connections to other characters.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Blore works for the Dean.",
+      "Blore is hushed by Sheba.",
+      "Blore is told to show in Major Tarver.",
+      "Blore's actions indicate his subordinate role.",
+      "Blore's interactions connect him to other characters."
+    ],
+    "evidence_relations": [
+      "(Blore, works for, The Dean)",
+      "(SHEBA, hushes, BLORE)",
+      "(BLORE, told to show in, Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-bc47fd7d",
+    "source": "Novel-40700",
+    "question": "What is the narrative chain of events that begins with Salome being startled by the arrival of Mr. Darbey, who is accompanied by Major Tarver, and culminates in Major Tarver being accepted by Salome, and how do these developments reflect the emotional and interpersonal responses within the scene?",
+    "answer": "Salome is startled by Mr. Darbey, who is accompanied by Major Tarver, and Major Tarver is accepted by Salome. This chain connects Darbey's presence to Salome's response and subsequent events.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Salome is startled by Mr. Darbey.",
+      "Mr. Darbey is accompanied by Major Tarver.",
+      "Major Tarver is accepted by Salome.",
+      "Darby’s presence connects to Salome's response."
+    ],
+    "evidence_relations": [
+      "(SALOME,is startled by,Mr. Darbey).",
+      "(Mr. Darbey,is accompanied by,Major Tarver).",
+      "(Major Tarver,is accepted by,Salome)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-a805ca77",
+    "source": "Novel-40700",
+    "question": "In the context of household management and social introductions at the Deanery, how are character roles and status communicated through Sheba's act of hushing Blore and Blore's subsequent instruction to show in Major Tarver?",
+    "answer": "Sheba hushes Blore, and Blore is told to show in Major Tarver, showing how introductions and household status are managed.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Sheba hushes Blore.",
+      "Blore is told to show in Major Tarver.",
+      "Sheba's action communicates household status.",
+      "Blore's instruction shows how introductions are managed."
+    ],
+    "evidence_relations": [
+      "(SHEBA, hushes, BLORE)",
+      "(BLORE, told to show in, Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-9a3c2c64",
+    "source": "Novel-40700",
+    "question": "How is the identity of the Dean established within the narrative, considering his role as the father of Sheba, his alternate name as Augustin, his interactions with Darbey, and the information he receives from Sir Tristram?",
+    "answer": "The Dean is the father of Sheba, is also known as Augustin, sees Darbey, and is told information by Sir Tristram, establishing his identity and central role.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "The Dean is the father of Sheba.",
+      "The Dean is also known as Augustin.",
+      "The Dean sees Darbey.",
+      "The Dean receives information from Sir Tristram.",
+      "These details establish the Dean's identity."
+    ],
+    "evidence_relations": [
+      "(The Dean,is father of,Sheba).",
+      "(Augustin,is also known as,The Dean).",
+      "(THE DEAN,sees,DARBEY)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-141594cf",
+    "source": "Novel-40700",
+    "question": "How does the narrative depict the integration of new members into the established group at the Deanery, specifically through Blore's action of being told to show in Major Tarver and the process by which Major Tarver is ultimately accepted by Salome?",
+    "answer": "Major Tarver is shown being introduced by Blore and ultimately accepted by Salome, illustrating the process by which new individuals are incorporated into the group.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Major Tarver is introduced by Blore.",
+      "Salome ultimately accepts Major Tarver.",
+      "This process illustrates how new members are incorporated into the group."
+    ],
+    "evidence_relations": [
+      "(BLORE, told to show in, Major Tarver)",
+      "(Major Tarver, is accepted by, Salome)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-8097d8e7",
+    "source": "Novel-40700",
+    "question": "How are subordinate roles and the management of household affairs among the supporting characters illustrated in the narrative, as seen through Blore's employment by the Dean, his being hushed by Sheba, and his task of showing in Major Tarver?",
+    "answer": "Blore is depicted as working for the Dean, being hushed by Sheba, and carrying out instructions to show in Major Tarver, highlighting his role in household management.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Blore works for the Dean.",
+      "Blore is hushed by Sheba.",
+      "Blore carries out instructions to show in Major Tarver.",
+      "These actions highlight Blore's role in household management."
+    ],
+    "evidence_relations": [
+      "(Blore, works for, The Dean)",
+      "(SHEBA, hushes, BLORE)",
+      "(BLORE, told to show in, Major Tarver)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-d7cd1af2",
+    "source": "Novel-40700",
+    "question": "How does the narrative's use of alternate names and nicknames—for example, George Tidd for Georgiana Tidman and Augustin Jedd for the Dean—affect the understanding of character identities and influence their social interactions within the story?",
+    "answer": "The use of George Tidd as an alternate for Georgiana Tidman and Augustin Jedd for the Dean reveals multiple layers to character identities, impacting social interactions.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "George Tidd is an alternate name for Georgiana Tidman.",
+      "Augustin Jedd is an alternate name for the Dean.",
+      "The use of alternate names reveals multiple layers to character identities.",
+      "These layers impact social interactions."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman, uses nickname, George Tidd).",
+      "(George Tidd, is, Georgiana Tidman).",
+      "(Augustin Jedd, is also known as, The Dean)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-d53e3f9c",
+    "source": "Novel-40700",
+    "question": "How is the concept of dual or hidden identities utilized among the characters in the narrative, particularly through Georgiana Tidman's use of the male nickname George Tidd and the Dean's identity as Augustin Jedd, and what narrative functions do these layered identities serve?",
+    "answer": "Characters like Georgiana Tidman using George Tidd and the Dean being known as Augustin Jedd suggest the presence of dual identities, which add complexity to their social roles.",
+    "question_type": "Contextual Summarize",
+    "evidence": [
+      "Georgiana Tidman uses the male nickname George Tidd.",
+      "The Dean is known as Augustin Jedd.",
+      "These characters suggest the presence of dual identities.",
+      "Dual identities add complexity to their social roles."
+    ],
+    "evidence_relations": [
+      "(Georgiana Tidman, uses nickname, George Tidd).",
+      "(George Tidd, is, Georgiana Tidman).",
+      "(Augustin Jedd, is also known as, The Dean)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-6ccdfc50",
+    "source": "Novel-40700",
+    "question": "From Tarver’s point of view, narrate your experience of being introduced to the group, addressed by Georgiana, and accepted by Salome.",
+    "answer": "I arrived somewhat apprehensive, but was quickly put at ease. Georgiana addressed me directly, her manner both lively and welcoming. I was introduced to Salome, who accepted me into the company with grace. Darbey kept glancing my way, and Sheba, The Dean’s daughter, seemed to coordinate the flow of the gathering. The Dean himself observed everything, adding to the sense of occasion.",
     "question_type": "Creative Generation",
     "evidence": [
-      "Samuel Pepys prepared items to be sent to the Queen.",
-      "The Queen is to be brought to England by my Lord.",
-      "My Lord is newly made Embassador by the King.",
-      "The atmosphere at court is charged.",
-      "My Lord lost his temper with W. Howe.",
-      "These tensions reflect the high stakes of ongoing diplomatic efforts.",
-      "The Portuguese Embassador took leave of the King."
+      "Tarver arrived somewhat apprehensive.",
+      "Georgiana addressed Tarver directly.",
+      "Georgiana's manner was lively and welcoming.",
+      "Tarver was introduced to Salome.",
+      "Salome accepted Tarver into the company with grace.",
+      "Darbey kept glancing at Tarver.",
+      "Sheba coordinated the flow of the gathering.",
+      "The Dean observed everything."
     ],
     "evidence_relations": [
-      "(Samuel Pepys,is going to send things to,Queen)",
-      "(Portuguese Embassador,took leave of,King)",
-      "(my Lord,was angry with,W. Howe)",
-      "(King,made,my Lord,Embassador to bring over the Queen)",
-      "(Queen,is going to be brought to England by,my Lord)"
+      "(TARVER,is addressed by,GEORGIANA).",
+      "(Major Tarver,is accepted by,Salome).",
+      "(DARBEY,glances at,TARVER).",
+      "(The Dean,is father of,Sheba).",
+      "(THE DEAN,sees,DARBEY)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-739e0700",
+    "source": "Novel-40700",
+    "question": "Compose a news report on the various aliases and relationships, focusing on The Dean, Augustin, and Georgiana’s nickname.",
+    "answer": "In recent social events, it has come to light that Augustin, also known as The Dean, is the father of Sheba. Meanwhile, Georgiana Tidman is widely recognized by her nickname 'George Tidd.' Salome is identified as Georgiana’s niece. The day’s gathering included interactions among these individuals, highlighting the close-knit yet lively nature of the household.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Augustin is also known as The Dean.",
+      "Augustin is the father of Sheba.",
+      "Georgiana Tidman is recognized by her nickname 'George Tidd.'",
+      "Salome is identified as Georgiana’s niece.",
+      "The gathering included interactions among these individuals."
+    ],
+    "evidence_relations": [
+      "(Augustin,is also known as,The Dean).",
+      "(The Dean,is father of,Sheba).",
+      "(Georgiana Tidman,uses nickname,George Tidd).",
+      "(George Tidd,was,Georgiana).",
+      "(Salome,is niece of,Georgiana Tidman)."
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-75d99a87",
+    "source": "Novel-40700",
+    "question": "Write a newspaper article reporting on the group’s involvement in the play ‘Dandy Dick’, including Darbey’s role and information about the play’s authorship.",
+    "answer": "The household’s engagement with the performing arts was underscored by Mr. Darbey’s participation in ‘Dandy Dick,’ a play written by Arthur W. Pinero. Pinero, under contract to John Clayton, collaborated with his partner Arthur Cecil. The event, observed by The Dean and attended by his daughter Sheba, brought together members of the household, including Georgiana (known as George Tidd), her niece Salome (the daughter of Georgiana Tidman's brother), and Major Tarver.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Mr. Darbey participated in the play 'Dandy Dick.'",
+      "The play 'Dandy Dick' was written by Arthur W. Pinero.",
+      "Arthur W. Pinero was under contract to John Clayton.",
+      "Arthur W. Pinero collaborated with his partner Arthur Cecil.",
+      "The event was observed by The Dean.",
+      "The Dean's daughter, Sheba, attended the event.",
+      "Members of the household included Georgiana, Salome, and Major Tarver.",
+      "Georgiana is known as George Tidd.",
+      "Salome is the daughter of Georgiana Tidman's brother."
+    ],
+    "evidence_relations": [
+      "(Darbey, acted in, DANDY DICK)",
+      "(DANDY DICK, written by, ARTHUR W. PINERO)",
+      "(ARTHUR W. PINERO, under contract to, John Clayton)",
+      "(John Clayton, partner of, Arthur Cecil)",
+      "(The Dean, is father of, Sheba)",
+      "(Salome, is daughter of, Georgiana Tidman's brother)",
+      "(Georgiana Tidman, uses nickname, George Tidd)"
+    ]
+  },
+  {
+    "uid": "Novel-40700::Novel-8fc436d6",
+    "source": "Novel-40700",
+    "question": "Write a diary entry as Mr. Darbey about your role as an officer of the Hussars, your performance in ‘Dandy Dick’, and your experiences during the gathering.",
+    "answer": "Diary Entry — As an officer of the Hussars, I am no stranger to formal events, but today was unique. I sat at the piano with Sheba, whose playing was delightful. My recent performance in 'Dandy Dick' was still mentioned by some, which made me proud. I was accompanied by Major Tarver, who was graciously accepted by Salome. The Dean commanded the household with his usual presence, and Georgiana (or George Tidd) brought her own special energy.",
+    "question_type": "Creative Generation",
+    "evidence": [
+      "Mr. Darbey is an officer of the Hussars.",
+      "Mr. Darbey attended a unique formal event.",
+      "Mr. Darbey sat at the piano with Sheba.",
+      "Sheba's piano playing was delightful.",
+      "Mr. Darbey's performance in 'Dandy Dick' was mentioned by some.",
+      "Mr. Darbey felt proud of his performance in 'Dandy Dick.'",
+      "Major Tarver accompanied Mr. Darbey.",
+      "Salome graciously accepted Major Tarver.",
+      "The Dean commanded the household with his usual presence.",
+      "Georgiana brought her own special energy."
+    ],
+    "evidence_relations": [
+      "(Mr. Darbey,is an officer of,Hussars).",
+      "(Sheba,sits at the piano,Darbey).",
+      "(Darbey,acted in,DANDY DICK).",
+      "(Mr. Darbey,is accompanied by,Major Tarver).",
+      "(Major Tarver,is accepted by,Salome).",
+      "(The Dean,is father of,Sheba).",
+      "(Georgiana Tidman,uses nickname,George Tidd)."
     ]
   },
   {

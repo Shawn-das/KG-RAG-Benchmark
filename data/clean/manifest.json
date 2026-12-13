@@ -26,19 +26,19 @@
         "Fact Retrieval": 48
       }
     },
-    "Novel-4128": {
-      "characters": 92794,
-      "questions": 72,
+    "Novel-40700": {
+      "characters": 137921,
+      "questions": 102,
       "questions_per_type": {
-        "Complex Reasoning": 15,
-        "Contextual Summarize": 16,
-        "Creative Generation": 1,
-        "Fact Retrieval": 40
+        "Complex Reasoning": 35,
+        "Contextual Summarize": 20,
+        "Creative Generation": 4,
+        "Fact Retrieval": 43
       }
     }
   },
-  "total_questions": 283,
-  "total_before_dropping": 284,
+  "total_questions": 313,
+  "total_before_dropping": 314,
   "dropped_questions": [
     {
       "uid": "Novel-47558::Novel-55f0c0e2",
@@ -46,7 +46,7 @@
     }
   ],
   "output_files": {
-    "documents.json": "c551b33a44688cfece600d1728ebbe9c57ee4bd99e2deed78856a15a20d3d372",
-    "questions.json": "673b548f68ec2f90bca063ecd8426efc10580599bc2d755b19f5648aa0b29e4c"
+    "documents.json": "f5d29c2bd279b981e1be6656b829913c6bbefde741d8b06bc5d82a2858401cce",
+    "questions.json": "90cf4db7bd848a4e7df7a41a9c9a25f33b4073ae4e4510e786f045ecdf63bd84"
   }
 }
