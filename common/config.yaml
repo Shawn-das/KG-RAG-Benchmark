@@ -34,14 +34,15 @@ chunking:
   overlap_tokens: 100
 
 data:
-  name: "novel"                      # used in folder and result file names
-  corpus_file: "data/clean/documents.json"      # frozen set, never edit
-  questions_file: "data/clean/questions.json"   # frozen set, never edit
-  documents:                         # one index is built per document
-    - "Novel-4128"
+  # The frozen set made by data/making_subset/make_subset.py (3 novels, 283 questions).
+  name: "novel"                      # used in output folder and file names
+  corpus_file: "data/clean/documents.json"
+  questions_file: "data/clean/questions.json"
+  documents:                         # indexed in this order
     - "Novel-25646"
+    - "Novel-4128"
     - "Novel-47558"
-  question_limit: null               # null = all questions of each document
+  question_limit: null               # all questions of each document
 
 paths:
   results_dir: "results"             # final answers and scores

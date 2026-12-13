@@ -1,4 +1,4 @@
+# Install on Kaggle (after requirements.txt). GraphRAG 3.3.0 brings pandas and pyarrow with it.
 graphrag==3.3.0
 pyyaml
 requests
-pandas

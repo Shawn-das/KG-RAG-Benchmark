@@ -1,7 +1,5 @@
-# GraphRAG 3.3.0 settings. Keep the shared values the same as common/config.yaml
-# (index.py stops if they differ).
-# Folders below are inside the run folder, e.g.
-# outputs/graphrag/novel/clean__Novel-4128/  (input, output, cache, logs)
+# GraphRAG 3.3.0 settings. Keep the shared values the same as common/config.yaml.
+# Folders below are inside the run folder, e.g. outputs/graphrag/novel/clean/
 
 completion_models:
   default_completion_model:
@@ -13,9 +11,10 @@ completion_models:
     call_args:
       temperature: 0
       seed: 42
-      timeout: 600                    # seconds; local models can be slow
+      timeout: 300                    # seconds; a request that takes longer is cancelled
     retry:
       type: exponential_backoff
+      max_retries: 2                  # a hung chunk fails after about 15 minutes, not hours
 
 embedding_models:
   default_embedding_model:

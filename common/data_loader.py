@@ -1,23 +1,21 @@
-"""Load the frozen documents and questions chosen in common/config.yaml.
-
-The files in data/clean/ are frozen (checked by data/making_subset/make_subset.py
---verify). This module only reads them. Running this file only prints what
-would be loaded; it never writes anything.
-"""
 import json
 from pathlib import Path
 
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-CONFIG = ROOT / "common" / "config.yaml"
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "data" / "processed"
 
 
 def read(path):
-    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8"))
     return data if isinstance(data, list) else [data]
+
+
+def write(path, rows):
+    text = json.dumps(rows, ensure_ascii=False, indent=2)
+    path.write_text(text, encoding="utf-8")
 
 
 def as_list(value):
@@ -28,14 +26,10 @@ def as_list(value):
 
 
 def process(name):
-    """How data/processed/ was made from data/raw/ ('novel' or 'medical').
-
-    NOT called anywhere: data/processed/ is frozen because
-    make_subset.py --verify checks its hashes. Kept only as documentation of
-    the cleaning rules.
-    """
+    """Process one dataset: 'novel' or 'medical'."""
     docs = [{"doc_id": d["corpus_name"], "text": d["context"].strip()}
             for d in read(RAW / f"{name}.json")]
+
     questions = [{
         "uid": f"{q['source']}::{q['id']}",   # unique ID
         "source": q["source"],                # matches doc_id
@@ -46,31 +40,32 @@ def process(name):
         "evidence_relations": as_list(
             q.get("evidence_triple", q.get("evidence_relations"))),
     } for q in read(RAW / f"{name}_questions.json")]
-    return docs, questions
+
+    write(OUT / f"{name}.json", docs)
+    write(OUT / f"{name}_questions.json", questions)
+    print(f"{name}: {len(docs)} documents, {len(questions)} questions")
 
 
 def load_data(documents=None):
-    """Return (documents, questions) for the chosen documents.
+    """Return the documents and questions chosen in common/config.yaml.
 
-    documents: a document id, a list of ids, or None for all the documents
-    listed in config.yaml (data.documents). Questions are the ones whose
-    `source` matches a chosen document, at most data.question_limit per document.
+    Reads the files named by data.corpus_file and data.questions_file, which
+    are the frozen files in data/clean/. Every question is returned together
+    with the document named in its `source` field.
+
+    documents: optional list of document ids that replaces data.documents
+    (used to index and query one document at a time).
     """
-    data = yaml.safe_load(CONFIG.read_text(encoding="utf-8"))["data"]
-    if isinstance(documents, str):
-        documents = [documents]
-    names = list(dict.fromkeys(documents or data["documents"]))
-
+    config = ROOT / "common" / "config.yaml"
+    data = yaml.safe_load(config.read_text(encoding="utf-8"))["data"]
     all_docs = read(ROOT / data["corpus_file"])
     all_questions = read(ROOT / data["questions_file"])
-    available = [d["doc_id"] for d in all_docs]
 
     docs, questions = [], []
-    for name in names:
+    for name in (documents or data["documents"]):
         found = [d for d in all_docs if d["doc_id"] == name]
         if not found:
-            raise ValueError(f"Document not found: {name}. "
-                             f"Available in {data['corpus_file']}: {available}")
+            raise ValueError(f"Document not found in {data['corpus_file']}: {name}")
         docs += found
         matching = [q for q in all_questions if q["source"] == name]
         questions += matching[:data["question_limit"]]   # null = all
@@ -78,8 +73,16 @@ def load_data(documents=None):
 
 
 if __name__ == "__main__":
+    import sys
+
+    # Rebuilding data/processed/ is NOT needed for the frozen set in data/clean/
+    # and would change the files whose hashes make_subset.py --verify checks.
+    if "--rebuild-processed" in sys.argv:
+        OUT.mkdir(parents=True, exist_ok=True)
+        process("novel")
+        process("medical")
     docs, questions = load_data()
     print(f"Selected: {len(docs)} document(s), {len(questions)} questions")
     for d in docs:
-        count = sum(q["source"] == d["doc_id"] for q in questions)
-        print(f"  {d['doc_id']}: {len(d['text']):,} characters, {count} questions")
+        n = sum(q["source"] == d["doc_id"] for q in questions)
+        print(f"  {d['doc_id']}: {len(d['text']):,} characters, {n} questions")

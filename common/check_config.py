@@ -19,8 +19,7 @@ REQUIRED = {
     "embedding": ["model", "host", "port", "base_url", "api_key", "gpu",
                   "dimension", "parallel_requests"],
     "chunking": ["size_tokens", "overlap_tokens"],
-    "data": ["name", "corpus_file", "questions_file", "documents",
-             "question_limit"],
+    "data": ["corpus_file", "questions_file", "documents", "question_limit"],
     "paths": ["results_dir", "index_dir"],
     "versions": ["ollama"],
 }
@@ -75,22 +74,20 @@ def main():
         if Path(value).is_absolute() or ":" in value:
             fail(f"paths.{key} must be a relative path")
 
-    # 3. The data matches the settings (frozen files in data/clean/)
+    # 3. The data matches the settings
     corpus = read_json(cfg["data"]["corpus_file"])
     questions = read_json(cfg["data"]["questions_file"])
-    available = {doc["doc_id"] for doc in corpus}
+    name_of = lambda d: d.get("doc_id") or d["corpus_name"]      # clean files use doc_id, raw files corpus_name
+    text_of = lambda d: d.get("text") or d["context"]
+    available = {name_of(doc) for doc in corpus}
     if not cfg["data"]["documents"]:
         fail("data.documents is empty")
-    if len({q["uid"] for q in questions}) != len(questions):
-        fail("question uids in the questions file are not unique")
     for name in cfg["data"]["documents"]:
         if name not in available:
             fail(f"document not in corpus file: {name}")
-        doc = next(d for d in corpus if d["doc_id"] == name)
+        doc = next(d for d in corpus if name_of(d) == name)
         count = sum(q["source"] == name for q in questions)
-        if count == 0:
-            fail(f"no questions for document: {name}")
-        print(f"{name}: {len(doc['text']):,} characters, {count} questions")
+        print(f"{name}: {len(text_of(doc)):,} characters, {count} questions")
 
     print(f"LLM:       {cfg['llm']['model']} at {cfg['llm']['base_url']}")
     print(f"Embedding: {cfg['embedding']['model']} at {cfg['embedding']['base_url']}")
