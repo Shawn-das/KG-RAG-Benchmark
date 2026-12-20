@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze the final selection: 3 novels and all their questions, taken from data/processed/.
+"""Freeze the final selection: 2 novels and all their questions, taken from data/processed/.
 
     python scripts/make_subset.py            build data/clean/
     python scripts/make_subset.py --verify   re-check data/clean/ and write nothing
@@ -8,20 +8,15 @@ data/processed/ and data/raw/ are only read. Any failed check stops the run; not
 """
 import hashlib
 import json
-import re
 import sys
-import textwrap
 from collections import Counter
-from itertools import zip_longest
 from pathlib import Path
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p / "data" / "processed").is_dir())  # works from any folder
 PROCESSED, RAW = ROOT / "data" / "processed", ROOT / "data" / "raw"
 OUT = ROOT / "data" / "clean"  # rename the output folder here
-IDS = ["Novel-25646", "Novel-40700", "Novel-47558"]  # Novel-4128 was replaced: indexing it kept hanging
-EXPECTED = {"Novel-25646": 104, "Novel-40700": 102, "Novel-47558": 108}  # questions per document, before any drop
-DUPLICATE_IDS = {"Novel-55f0c0e2"}  # one question id used in two documents of processed/ (Novel-4128 and Novel-47558)
-STOP = set("that with from this were have what which their about into".split())
+IDS = ["Novel-25646", "Novel-40700"]
+EXPECTED = {"Novel-25646": 104, "Novel-40700": 102}
 
 
 # ---------- helpers ----------
@@ -50,59 +45,13 @@ def fingerprint():
     return {p.relative_to(ROOT).as_posix(): sha(p) for d in (PROCESSED, RAW) for p in sorted(d.glob("*.json"))}
 
 
-# ---------- duplicate question ids ----------
-def words(text):
-    return {w.lower() for w in re.findall(r"[A-Za-z]{4,}", text)} - STOP
-
-
-def fits(q):
-    """Share of the evidence's words that also appear in the question + answer (0 to 1)."""
-    ev = words(" ".join(q["evidence"]))
-    return len(ev & words(q["question"] + " " + q["answer"])) / len(ev) if ev else 0.0
-
-
-def show(a, b, w=48):
-    """Print two records side by side."""
-    fmt = lambda v: v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
-    print(f"  {'':<19}{a['source']:<{w}} | {b['source']}")
-    for key in a:
-        rows = zip_longest(textwrap.wrap(fmt(a[key]), w) or [""], textwrap.wrap(fmt(b[key]), w) or [""], fillvalue="")
-        for i, (left, right) in enumerate(rows):
-            print(f"  {key if i == 0 else '':<19}{left:<{w}} | {right}")
-
-
-def resolve_duplicates(questions):
-    """Two records share an id: keep the one whose evidence fits its question, drop the other.
-    If neither (or both) fits, drop both. Returns {uid: reason} for the records that are dropped."""
-    count = Counter(q["uid"].split("::", 1)[1] for q in questions)
-    found = {i for i, n in count.items() if n > 1}
-    check("the duplicated ids are exactly the expected ones", found == DUPLICATE_IDS, f"found {sorted(found)}")
-    dropped = {}
-    for dup in sorted(found):
-        pair = [q for q in questions if q["uid"].endswith("::" + dup)]
-        check(f"{dup} occurs exactly twice", len(pair) == 2)
-        print(f"\n  Both records with id {dup}:\n")
-        show(*pair)
-        print()
-        good = [q for q in pair if fits(q) >= 0.5]
-        for q in pair:
-            print(f"  {q['uid']}: {fits(q):.0%} of its evidence words appear in its own question+answer")
-            if len(good) != 1:
-                dropped[q["uid"]] = f"duplicate id {dup}; could not tell which record is right, so both were dropped"
-            elif q is not good[0]:
-                dropped[q["uid"]] = (f"duplicate id {dup}; its evidence does not match its own question/answer "
-                                     f"(only {fits(q):.0%} of the evidence words appear in them); "
-                                     f"{good[0]['uid']} fits ({fits(good[0]):.0%}) and was kept")
-    return {u: r for u, r in dropped.items() if u.split("::")[0] in IDS}  # only the ones that matter for the selected documents
-
-
 # ---------- checks shared by build and --verify ----------
 def check_output(docs, questions, src_docs, src_questions, dropped):
     src_doc = {d["doc_id"]: d for d in src_docs}
     src_q = {q["uid"]: q for q in src_questions}
     per_doc, gone = Counter(q["source"] for q in questions), Counter(u.split("::")[0] for u in dropped)
-    check("exactly the three documents", sorted(d["doc_id"] for d in docs) == sorted(IDS))
-    check("every question's source is one of the three", all(q["source"] in IDS for q in questions))
+    check("exactly the selected documents", sorted(d["doc_id"] for d in docs) == sorted(IDS))
+    check("every question's source is one of the selected documents", all(q["source"] in IDS for q in questions))
     check("no uid appears twice", len({q["uid"] for q in questions}) == len(questions))
     check("no question is missing 'answer' or has an empty answer",
           all(isinstance(q.get("answer"), str) and q["answer"].strip() for q in questions))
@@ -139,7 +88,7 @@ def build():
     print("1. Select")
     docs = [d for d in src_docs if d["doc_id"] in IDS]
     questions = [q for q in src_questions if q["source"] in IDS]
-    check("each of the three documents appears once", sorted(d["doc_id"] for d in docs) == sorted(IDS))
+    check("each selected document appears once", sorted(d["doc_id"] for d in docs) == sorted(IDS))
     check("question counts match the expected numbers", dict(Counter(q["source"] for q in questions)) == EXPECTED,
           f"total {len(questions)}")
     check("uids are unique", len({q["uid"] for q in questions}) == len(questions))
@@ -147,11 +96,9 @@ def build():
     print("\n2. Cross-check processed/ against raw/")
     check_against_raw(docs, questions)
 
-    print("\n3. Duplicate question ids")
-    dropped = resolve_duplicates(src_questions)  # looked up in all of processed/, the other copy may be in a document we no longer use
-    kept = [q for q in questions if q["uid"] not in dropped]
+    kept, dropped = questions, {}   # nothing is dropped: no question id is shared between these two documents
 
-    print("\n4. Check, write, check again")
+    print("\n3. Check, write, check again")
     check_output(docs, kept, src_docs, src_questions, dropped)  # nothing is written unless this passes
     save(OUT / "documents.json", docs)
     save(OUT / "questions.json", kept)
