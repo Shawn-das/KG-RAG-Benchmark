@@ -41,7 +41,6 @@ data:
   documents:                         # indexed in this order
     - "Novel-25646"
     - "Novel-40700"
-    - "Novel-47558"
   question_limit: null               # all questions of each document
 
 paths:
