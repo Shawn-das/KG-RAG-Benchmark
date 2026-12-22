@@ -60,6 +60,21 @@ def make_chunks(text, size, overlap):
     return chunks
 
 
+def json_format(key, item):
+    """Force the reply into {key: [...]}. HippoRAG silently ignores any other shape."""
+    schema = {"type": "object", "required": [key],
+              "properties": {key: {"type": "array", "items": item}}}
+    return {"type": "json_schema", "json_schema": {"name": key, "schema": schema}}
+
+
+TEXT = {"type": "string"}
+FORMATS = {
+    "ner": json_format("named_entities", TEXT),
+    "triple_extraction": json_format(
+        "triples", {"type": "array", "items": TEXT, "minItems": 3, "maxItems": 3}),
+}
+
+
 def make_model(cfg, folder, errors):
     llm, emb = cfg["llm"], cfg["embedding"]
     config = BaseConfig(
@@ -80,8 +95,11 @@ def make_model(cfg, folder, errors):
     # Send only as many requests as the server can run, so none time out in a queue
     slots = threading.Semaphore(llm["parallel_requests"])
     infer = model.llm_model.infer
+    current = threading.local()      # which extraction step this thread is running
 
     def limited_infer(*args, **kwargs):
+        if getattr(current, "step", None) in FORMATS:
+            kwargs["response_format"] = FORMATS[current.step]
         with slots:
             return infer(*args, **kwargs)
 
@@ -92,9 +110,12 @@ def make_model(cfg, folder, errors):
         original = getattr(model.openie, name)
 
         def wrapper(*args, **kwargs):
+            current.step = name
             result = original(*args, **kwargs)
             if "error" in result.metadata:
                 errors.append(f"{name} {result.chunk_id}: {result.metadata['error']}")
+            elif name == "ner" and not result.unique_entities:
+                errors.append(f"ner {result.chunk_id}: no entities: {result.response[:120]!r}")
             return result
 
         setattr(model.openie, name, wrapper)
