@@ -40,6 +40,10 @@ def make_rag(cfg, folder):
         kwargs.setdefault("temperature", llm["temperature"])
         kwargs.setdefault("seed", cfg["project"]["seed"])
         kwargs.setdefault("max_tokens", SETTINGS["max_output_tokens"])
+        kwargs.setdefault("timeout", 600)
+        # Optional: add frequency_penalty to settings.yaml only if replies still loop
+        if "frequency_penalty" in SETTINGS:
+            kwargs.setdefault("frequency_penalty", SETTINGS["frequency_penalty"])
         return await openai_complete_if_cache(
             llm["model"], prompt, system_prompt=system_prompt,
             history_messages=history_messages or [],
@@ -62,6 +66,9 @@ def make_rag(cfg, folder):
         tiktoken_model_name="gpt-4o-mini",          # = o200k_base
         entity_extract_max_gleaning=SETTINGS["max_gleaning"],
         max_parallel_insert=1,
+        entity_extraction_use_json=SETTINGS["use_json"],
+        entity_extract_max_records=SETTINGS["max_records"],
+        entity_extract_max_entities=SETTINGS["max_entities"],
     )
 
 

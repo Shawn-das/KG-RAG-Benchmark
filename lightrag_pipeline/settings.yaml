@@ -1,5 +1,7 @@
-# Only LightRAG-specific values. Models and chunking come from common/config.yaml.
-max_gleaning: 1              # same as GraphRAG
-llm_timeout: 900             # seconds
+max_gleaning: 1
+llm_timeout: 900
 max_output_tokens: 4096
-max_extract_input_tokens: 12000   # stays inside the 16384 context
+max_extract_input_tokens: 12000
+use_json: true       
+max_records: 60       
+max_entities: 30     
