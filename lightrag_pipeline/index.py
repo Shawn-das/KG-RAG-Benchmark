@@ -79,6 +79,11 @@ async def save_cache_regularly(rag):
         await rag.llm_response_cache.index_done_callback()
 
 
+def field(record, name):
+    """LightRAG returns a status record as a dict or an object, depending on storage."""
+    return record.get(name) if isinstance(record, dict) else getattr(record, name, None)
+
+
 async def build(cfg, folder, doc, retries):
     rag = make_rag(cfg, folder)
     await rag.initialize_storages()
@@ -86,15 +91,15 @@ async def build(cfg, folder, doc, retries):
     name = doc["doc_id"]
     try:
         for attempt in range(1, retries + 2):
-            found = await rag.aget_docs_by_ids(name)
-            if not found:
+            record = (await rag.aget_docs_by_ids(name)).get(name)
+            if record is None:
                 await rag.ainsert(doc["text"], ids=[name], file_paths=[f"{name}.txt"])
-            elif found[name].status != "processed":
+            elif field(record, "status") != "processed":
                 await rag.apipeline_process_enqueue_documents()   # resume
-            found = await rag.aget_docs_by_ids(name)
-            if found and found[name].status == "processed":
-                return found[name].chunks_count
-            error = found[name].error_msg if found else "document was not stored"
+            record = (await rag.aget_docs_by_ids(name)).get(name)
+            if record and field(record, "status") == "processed":
+                return field(record, "chunks_count")
+            error = field(record, "error_msg") if record else "document was not stored"
             print(f"Attempt {attempt} failed: {error}", flush=True)
         return None
     finally:
