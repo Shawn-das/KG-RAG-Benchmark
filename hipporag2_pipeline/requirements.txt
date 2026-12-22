@@ -1,0 +1,11 @@
+# hipporag itself is installed separately with --no-deps
+python-igraph
+tiktoken
+tenacity
+filelock
+einops
+litellm
+boto3
+openai
+pyyaml
+requests

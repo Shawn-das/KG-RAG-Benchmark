@@ -1,0 +1,6 @@
+lightrag-hku==1.5.8
+openai
+tiktoken
+networkx
+pyyaml
+requests

@@ -1,0 +1,5 @@
+# Only HippoRAG-specific values. Models and chunking come from common/config.yaml.
+embedding_alias: text-embedding-bge-m3
+embedding_batch_size: 16
+max_new_tokens: 4096
+synonymy_edge_sim_threshold: 0.8    # library default
