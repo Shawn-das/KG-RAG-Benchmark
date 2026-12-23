@@ -75,6 +75,14 @@ FORMATS = {
 }
 
 
+# Used only when the normal request fails (for example, a reply that never ends)
+FALLBACKS = [
+    {},
+    {"max_completion_tokens": 2048, "frequency_penalty": 0.3},
+    {"max_completion_tokens": 1024, "frequency_penalty": 0.8},
+]
+
+
 def make_model(cfg, folder, errors):
     llm, emb = cfg["llm"], cfg["embedding"]
     config = BaseConfig(
@@ -94,6 +102,8 @@ def make_model(cfg, folder, errors):
 
     # Send only as many requests as the server can run, so none time out in a queue
     slots = threading.Semaphore(llm["parallel_requests"])
+    # The client's own retries only repeat the same slow request
+    model.llm_model.openai_client = model.llm_model.openai_client.with_options(max_retries=0)
     infer = model.llm_model.infer
     current = threading.local()      # which extraction step this thread is running
 
@@ -101,7 +111,17 @@ def make_model(cfg, folder, errors):
         if getattr(current, "step", None) in FORMATS:
             kwargs["response_format"] = FORMATS[current.step]
         with slots:
-            return infer(*args, **kwargs)
+            for level, change in enumerate(FALLBACKS):
+                try:
+                    result = infer(*args, **{**kwargs, **change})
+                except Exception as error:
+                    if level == len(FALLBACKS) - 1:
+                        raise
+                    print(f"\nRequest failed, trying fallback {level + 1}: {error}", flush=True)
+                    continue
+                if level:
+                    print(f"\nFALLBACK {level} succeeded with {change}", flush=True)
+                return result
 
     model.llm_model.infer = limited_infer
 
@@ -116,6 +136,8 @@ def make_model(cfg, folder, errors):
                 errors.append(f"{name} {result.chunk_id}: {result.metadata['error']}")
             elif name == "ner" and not result.unique_entities:
                 errors.append(f"ner {result.chunk_id}: no entities: {result.response[:120]!r}")
+            elif name == "triple_extraction" and not result.triples:
+                errors.append(f"triples {result.chunk_id}: none: {result.response[:120]!r}")
             return result
 
         setattr(model.openie, name, wrapper)
